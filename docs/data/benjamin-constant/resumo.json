@@ -5,6 +5,12 @@
   "nivel": "alto",
   "passagens_viirs": [
    {
+    "passagem": "2026-11-29T06:08:00Z",
+    "imagem": "2026-11-29T06:00:21Z",
+    "pct": 87.6,
+    "periodo": "noite"
+   },
+   {
     "passagem": "2026-11-28T18:08:00Z",
     "imagem": "2026-11-28T18:00:20Z",
     "pct": 78.7,
@@ -21,27 +27,9 @@
     "imagem": "2026-11-27T18:00:20Z",
     "pct": 80.7,
     "periodo": "dia"
-   },
-   {
-    "passagem": "2026-11-27T06:08:00Z",
-    "imagem": "2026-11-27T06:00:20Z",
-    "pct": 100.0,
-    "periodo": "noite"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-11-26T20:50:20Z",
-    "pct": 77.2
-   },
-   {
-    "hora": "2026-11-26T23:50:20Z",
-    "pct": 98.8
-   },
-   {
-    "hora": "2026-11-27T02:50:20Z",
-    "pct": 100.0
-   },
    {
     "hora": "2026-11-27T05:50:20Z",
     "pct": 100.0
@@ -97,12 +85,24 @@
    {
     "hora": "2026-11-28T20:50:20Z",
     "pct": 29.4
+   },
+   {
+    "hora": "2026-11-28T23:50:20Z",
+    "pct": 28.9
+   },
+   {
+    "hora": "2026-11-29T02:50:20Z",
+    "pct": 65.9
+   },
+   {
+    "hora": "2026-11-29T05:50:21Z",
+    "pct": 86.9
    }
   ],
-  "media_48h": 83.6,
-  "cego_48h_pct": 59.6,
-  "extintos": 1,
-  "extintos_incertos": 1,
+  "media_48h": 78.1,
+  "cego_48h_pct": 50.4,
+  "extintos": 2,
+  "extintos_incertos": 2,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -111,7 +111,7 @@
     -65.2509,
     2.2466
    ],
-   "passagem": "2026-11-28T18:08:00Z"
+   "passagem": "2026-11-29T06:08:00Z"
   }
  },
  "regiao": {
@@ -129,13 +129,13 @@
  },
  "ativos_perto_do_sensor": {
   "25": 0,
-  "50": 1,
-  "100": 1
+  "50": 0,
+  "100": 0
  },
- "gerado_em": "2026-11-28T22:07:23Z",
+ "gerado_em": "2026-11-29T08:08:52Z",
  "dados_de_teste": false,
- "atualizacao": "18h",
- "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
+ "atualizacao": "04h",
+ "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,20 +146,19 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-11-26T22:07:23Z",
- "eventos_ativos": 2,
- "eventos_extintos": 1,
+ "janela_inicio": "2026-11-27T08:08:52Z",
+ "eventos_ativos": 1,
+ "eventos_extintos": 2,
  "eventos_total": 3,
  "deteccoes_total": 4,
- "deteccoes_ativas": 2,
+ "deteccoes_ativas": 1,
  "por_municipio": {
   "São Gabriel da Cachoeira": 1,
   "Benjamin Constant": 1,
   "Tonantins": 1
  },
  "ativos_por_municipio": {
-  "São Gabriel da Cachoeira": 1,
-  "Benjamin Constant": 1
+  "São Gabriel da Cachoeira": 1
  },
  "por_satelite": {
   "NOAA-21": 3,
@@ -229,6 +228,14 @@
    "fim": "2026-11-28T18:10:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 1
+  },
+  {
+   "satelite": "TERRA",
+   "sensor": "MODIS",
+   "inicio": "2026-11-29T00:58:00Z",
+   "fim": "2026-11-29T00:58:00Z",
+   "resolucao_km": 1.0,
+   "deteccoes_na_area": 0
   }
  ],
  "goes_ultima_deteccao_regional": "2026-11-27T19:20:00Z",
@@ -314,10 +321,10 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (623 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (14838 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (8394 detecções)",
-  "GOES-19 nuvens": "ok (57 imagens)"
+  "FIRMS MODIS_NRT": "ok (1108 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (9670 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (6397 detecções)",
+  "GOES-19 nuvens": "ok (59 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

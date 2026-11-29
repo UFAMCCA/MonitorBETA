@@ -2119,3 +2119,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-11-27T17:43:00Z,NOAA-20,-2.4644,-59.6877,Rio Preto da Eva,10.05,nominal,0.45,0.39,dia,FIRMS
 2026-11-27T17:43:00Z,NOAA-20,-1.0590,-60.3287,Presidente Figueiredo,5.76,nominal,0.43,0.38,dia,FIRMS+INPE
 2026-11-27T17:43:00Z,NOAA-20,-1.0560,-60.3331,Presidente Figueiredo,24.88,nominal,0.43,0.38,dia,FIRMS+INPE
+2026-11-29T00:52:00Z,METOP-B,-3.4329,-60.0994,Careiro,,,1.1,1.1,noite,INPE

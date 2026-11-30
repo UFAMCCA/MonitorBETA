@@ -8471,3 +8471,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-11-29T05:10:00Z,NOAA-21,-2.5988,-56.4942,Parintins,3.09,nominal,0.38,0.36,noite,FIRMS
 2026-11-29T17:49:00Z,NOAA-21,-2.8534,-57.9550,Urucurituba,14.44,nominal,0.61,0.53,dia,FIRMS+INPE
 2026-11-29T17:49:00Z,NOAA-21,-2.6151,-56.6156,Parintins,6.31,nominal,0.38,0.59,dia,FIRMS+INPE
+2026-11-29T22:30:00Z,GOES-19,-2.4774,-57.4373,Urucurituba,52.0,,2.2,2.2,noite,INPE
+2026-11-29T22:30:00Z,GOES-19,-2.4774,-57.4178,Urucurituba,73.8,,2.2,2.2,noite,INPE
+2026-11-30T00:31:00Z,METOP-B,-2.6116,-57.4405,Urucurituba,,,1.1,1.1,noite,INPE
+2026-11-30T00:31:00Z,METOP-B,-2.6132,-57.4475,Urucurituba,,,1.1,1.1,noite,INPE
+2026-11-30T00:52:00Z,METOP-C,-2.6070,-57.4359,Barreirinha,,,1.1,1.1,noite,INPE
+2026-11-30T04:50:00Z,NOAA-21,-2.6118,-57.4424,Urucurituba,2.73,nominal,0.42,0.45,noite,FIRMS
+2026-11-30T04:50:00Z,NOAA-21,-2.6098,-57.4425,Urucurituba,2.22,nominal,0.42,0.45,noite,FIRMS

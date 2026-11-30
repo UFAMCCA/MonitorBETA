@@ -4428,3 +4428,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-11-29T17:47:00Z,NOAA-21,-8.6723,-63.8513,Porto Velho (RO),9.33,nominal,0.39,0.36,dia,FIRMS
 2026-11-29T17:47:00Z,NOAA-21,-8.5411,-64.0148,Canutama,1.78,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-11-29T17:47:00Z,NOAA-21,-8.4827,-63.5500,Porto Velho (RO),9.53,baixa,0.39,0.36,dia,FIRMS+INPE
+2026-11-29T20:18:00Z,AQUA,-9.1461,-65.2611,Lábrea,14.43,nominal,1.01,1.0,dia,FIRMS+INPE
+2026-11-29T20:18:00Z,AQUA,-9.1448,-65.2522,Lábrea,9.01,nominal,1.01,1.0,dia,FIRMS

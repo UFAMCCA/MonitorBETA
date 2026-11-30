@@ -8478,3 +8478,14 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-11-30T00:52:00Z,METOP-C,-2.6070,-57.4359,Barreirinha,,,1.1,1.1,noite,INPE
 2026-11-30T04:50:00Z,NOAA-21,-2.6118,-57.4424,Urucurituba,2.73,nominal,0.42,0.45,noite,FIRMS
 2026-11-30T04:50:00Z,NOAA-21,-2.6098,-57.4425,Urucurituba,2.22,nominal,0.42,0.45,noite,FIRMS
+2026-11-30T16:47:00Z,NOAA-20,-3.1142,-58.1355,Urucurituba,6.15,nominal,0.43,0.62,dia,FIRMS+INPE
+2026-11-30T16:47:00Z,NOAA-20,-3.0438,-57.1876,Barreirinha,5.43,nominal,0.37,0.58,dia,FIRMS+INPE
+2026-11-30T16:47:00Z,NOAA-20,-3.0434,-57.1843,Barreirinha,5.66,nominal,0.37,0.58,dia,FIRMS
+2026-11-30T16:47:00Z,NOAA-20,-3.0380,-57.1850,Barreirinha,3.67,nominal,0.37,0.58,dia,FIRMS+INPE
+2026-11-30T16:47:00Z,NOAA-20,-2.8818,-57.6529,Urucurituba,1.85,nominal,0.4,0.6,dia,FIRMS+INPE
+2026-11-30T17:30:00Z,NOAA-21,-3.0412,-57.1866,Barreirinha,5.42,nominal,0.5,0.41,dia,FIRMS+INPE
+2026-11-30T17:30:00Z,NOAA-21,-2.8820,-57.6541,Urucurituba,9.93,nominal,0.47,0.4,dia,FIRMS+INPE
+2026-11-30T17:30:00Z,NOAA-21,-2.9056,-57.0392,Barreirinha,22.27,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-11-30T19:21:00Z,AQUA,-3.0816,-57.1390,Barreirinha,40.97,nominal,1.84,1.33,dia,FIRMS
+2026-11-30T19:21:00Z,AQUA,-3.0794,-57.1230,Barreirinha,24.78,nominal,1.83,1.33,dia,FIRMS
+2026-11-30T19:21:00Z,AQUA,-3.0708,-57.1312,Barreirinha,112.29,alta,1.83,1.33,dia,FIRMS

@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-11-28T05:50:20Z",
-    "pct": 82.0
-   },
-   {
-    "hora": "2026-11-28T08:50:20Z",
-    "pct": 79.0
-   },
-   {
-    "hora": "2026-11-28T11:50:21Z",
-    "pct": 66.0
-   },
-   {
     "hora": "2026-11-28T14:50:21Z",
     "pct": 63.1
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-11-30T05:50:21Z",
     "pct": 92.4
+   },
+   {
+    "hora": "2026-11-30T08:50:21Z",
+    "pct": 83.0
+   },
+   {
+    "hora": "2026-11-30T11:50:21Z",
+    "pct": 65.2
+   },
+   {
+    "hora": "2026-11-30T14:50:21Z",
+    "pct": 68.4
    }
   ],
-  "media_48h": 75.0,
+  "media_48h": 74.4,
   "cego_48h_pct": 39.0,
-  "extintos": 561,
-  "extintos_incertos": 521,
+  "extintos": 683,
+  "extintos_incertos": 637,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -129,13 +129,13 @@
  },
  "ativos_perto_do_sensor": {
   "25": 0,
-  "50": 1,
-  "100": 4
+  "50": 0,
+  "100": 1
  },
- "gerado_em": "2026-11-30T08:08:46Z",
+ "gerado_em": "2026-11-30T16:06:45Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,24 +146,24 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-11-28T08:08:46Z",
- "eventos_ativos": 155,
- "eventos_extintos": 561,
- "eventos_total": 716,
- "deteccoes_total": 6856,
- "deteccoes_ativas": 3752,
+ "janela_inicio": "2026-11-28T16:06:45Z",
+ "eventos_ativos": 39,
+ "eventos_extintos": 683,
+ "eventos_total": 722,
+ "deteccoes_total": 6910,
+ "deteccoes_ativas": 2440,
  "por_municipio": {
-  "Santarém (PA)": 155,
+  "Santarém (PA)": 157,
   "Uruará (PA)": 119,
   "Placas (PA)": 79,
-  "Monte Alegre (PA)": 71,
+  "Monte Alegre (PA)": 72,
   "Alenquer (PA)": 46,
   "Juruti (PA)": 45,
   "Aveiro (PA)": 41,
   "Altamira (PA)": 34,
-  "Oriximiná (PA)": 29,
+  "Oriximiná (PA)": 30,
+  "Belterra (PA)": 20,
   "Rurópolis (PA)": 19,
-  "Belterra (PA)": 18,
   "Parintins": 16,
   "Itaituba (PA)": 16,
   "Urucurituba": 7,
@@ -176,36 +176,25 @@
   "Barreirinha": 1
  },
  "ativos_por_municipio": {
-  "Santarém (PA)": 44,
-  "Uruará (PA)": 36,
-  "Monte Alegre (PA)": 28,
-  "Placas (PA)": 18,
-  "Alenquer (PA)": 11,
-  "Aveiro (PA)": 7,
-  "Altamira (PA)": 4,
-  "Belterra (PA)": 3,
-  "Juruti (PA)": 2,
-  "Rurópolis (PA)": 1,
-  "Urucurituba": 1
+  "Uruará (PA)": 9,
+  "Santarém (PA)": 8,
+  "Alenquer (PA)": 7,
+  "Placas (PA)": 6,
+  "Monte Alegre (PA)": 5,
+  "Belterra (PA)": 2,
+  "Oriximiná (PA)": 1,
+  "Juruti (PA)": 1
  },
  "por_satelite": {
   "NOAA-21": 2530,
-  "GOES-19": 1471,
-  "NOAA-20": 1266,
+  "GOES-19": 1473,
+  "NOAA-20": 1273,
   "METOP-C": 645,
   "METOP-B": 447,
-  "TERRA": 252,
+  "TERRA": 297,
   "AQUA": 245
  },
  "passagens": [
-  {
-   "satelite": "TERRA",
-   "sensor": "MODIS",
-   "inicio": "2026-11-28T12:40:00Z",
-   "fim": "2026-11-28T12:44:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 12
-  },
   {
    "satelite": "NOAA-21",
    "sensor": "VIIRS",
@@ -364,10 +353,18 @@
    "inicio": "2026-11-30T05:46:00Z",
    "fim": "2026-11-30T05:48:00Z",
    "resolucao_km": 0.375,
-   "deteccoes_na_area": 95
+   "deteccoes_na_area": 102
+  },
+  {
+   "satelite": "TERRA",
+   "sensor": "MODIS",
+   "inicio": "2026-11-30T12:18:00Z",
+   "fim": "2026-11-30T12:21:00Z",
+   "resolucao_km": 1.0,
+   "deteccoes_na_area": 57
   }
  ],
- "goes_ultima_deteccao_regional": "2026-11-30T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-11-30T15:00:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -450,8 +447,8 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (597 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (6678 detecções)",
+  "FIRMS MODIS_NRT": "ok (704 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (6744 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (8582 detecções)",
   "GOES-19 nuvens": "ok (55 imagens)"
  },

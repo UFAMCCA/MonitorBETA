@@ -1,14 +1,14 @@
 {
  "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",
  "observacao": "Temperatura da superfície (pele), não do solo em profundidade. Passagem ~10h local.",
- "periodo_inicio": "2026-10-31",
- "periodo_fim": "2026-11-16",
- "gerado_em": "2026-11-16T12:30:12Z",
+ "periodo_inicio": "2026-11-15",
+ "periodo_fim": "2026-12-01",
+ "gerado_em": "2026-12-01T12:28:26Z",
  "resolucao_nativa_m": 100,
  "resolucao_produto_m": 30,
  "resolucao_exibicao_m": 515,
  "composicao": "pixel sem nuvem mais recente do período",
- "cobertura_pct": 37.3,
+ "cobertura_pct": 29.2,
  "bbox": [
   -69.53745,
   -9.81825,
@@ -21,1010 +21,605 @@
  ],
  "estatisticas_c": {
   "min": -123.1,
-  "mediana": 30.6,
-  "max": 60.8
+  "mediana": 35.3,
+  "max": 62.6
  },
  "cenas": [
   {
-   "id": "LC09_L2SP_002058_20261031_02_T1",
+   "id": "LC09_L2SP_002058_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:36:09Z",
-   "hora_local": "31/10/2026 10:36",
+   "data_hora_utc": "2026-11-16T14:36:12Z",
+   "hora_local": "16/11/2026 10:36",
    "orbita_ponto": "002/058",
-   "nuvem_pct": 67.3
+   "nuvem_pct": 15.73
   },
   {
-   "id": "LC09_L2SP_002059_20261031_02_T1",
+   "id": "LC09_L2SP_002059_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:36:33Z",
-   "hora_local": "31/10/2026 10:36",
+   "data_hora_utc": "2026-11-16T14:36:36Z",
+   "hora_local": "16/11/2026 10:36",
    "orbita_ponto": "002/059",
-   "nuvem_pct": 56.28
+   "nuvem_pct": 23.21
   },
   {
-   "id": "LC09_L2SP_002060_20261031_02_T1",
+   "id": "LC09_L2SP_002060_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:36:56Z",
-   "hora_local": "31/10/2026 10:36",
+   "data_hora_utc": "2026-11-16T14:37:00Z",
+   "hora_local": "16/11/2026 10:37",
    "orbita_ponto": "002/060",
-   "nuvem_pct": 16.08
+   "nuvem_pct": 22.1
   },
   {
-   "id": "LC09_L2SP_002061_20261031_02_T1",
+   "id": "LC09_L2SP_002061_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:37:20Z",
-   "hora_local": "31/10/2026 10:37",
+   "data_hora_utc": "2026-11-16T14:37:24Z",
+   "hora_local": "16/11/2026 10:37",
    "orbita_ponto": "002/061",
-   "nuvem_pct": 13.81
-  },
-  {
-   "id": "LC09_L2SP_002062_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:37:44Z",
-   "hora_local": "31/10/2026 10:37",
-   "orbita_ponto": "002/062",
-   "nuvem_pct": 20.54
-  },
-  {
-   "id": "LC09_L2SP_002063_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:08Z",
-   "hora_local": "31/10/2026 10:38",
-   "orbita_ponto": "002/063",
-   "nuvem_pct": 8.01
-  },
-  {
-   "id": "LC09_L2SP_002064_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:32Z",
-   "hora_local": "31/10/2026 10:38",
-   "orbita_ponto": "002/064",
-   "nuvem_pct": 16.35
-  },
-  {
-   "id": "LC09_L2SP_002065_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:56Z",
-   "hora_local": "31/10/2026 10:38",
-   "orbita_ponto": "002/065",
-   "nuvem_pct": 59.61
-  },
-  {
-   "id": "LC09_L2SP_002066_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:39:20Z",
-   "hora_local": "31/10/2026 10:39",
-   "orbita_ponto": "002/066",
-   "nuvem_pct": 66.06
-  },
-  {
-   "id": "LC09_L2SP_002067_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:39:44Z",
-   "hora_local": "31/10/2026 10:39",
-   "orbita_ponto": "002/067",
-   "nuvem_pct": 52.63
-  },
-  {
-   "id": "LC08_L2SP_001058_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:00Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/058",
-   "nuvem_pct": 78.02
-  },
-  {
-   "id": "LC08_L2SP_001059_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:24Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/059",
-   "nuvem_pct": 77.34
-  },
-  {
-   "id": "LC08_L2SP_001060_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:48Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/060",
-   "nuvem_pct": 73.25
-  },
-  {
-   "id": "LC08_L2SP_001061_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:31:12Z",
-   "hora_local": "01/11/2026 10:31",
-   "orbita_ponto": "001/061",
-   "nuvem_pct": 62.49
-  },
-  {
-   "id": "LC08_L2SP_001063_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:00Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/063",
-   "nuvem_pct": 46.36
-  },
-  {
-   "id": "LC08_L2SP_001064_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:24Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/064",
-   "nuvem_pct": 53.99
-  },
-  {
-   "id": "LC08_L2SP_001065_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:48Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/065",
-   "nuvem_pct": 72.11
-  },
-  {
-   "id": "LC08_L2SP_001066_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:33:12Z",
-   "hora_local": "01/11/2026 10:33",
-   "orbita_ponto": "001/066",
-   "nuvem_pct": 28.2
-  },
-  {
-   "id": "LC08_L2SP_001067_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:33:35Z",
-   "hora_local": "01/11/2026 10:33",
-   "orbita_ponto": "001/067",
-   "nuvem_pct": 28.32
-  },
-  {
-   "id": "LC09_L2SP_233058_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:23:48Z",
-   "hora_local": "02/11/2026 10:23",
-   "orbita_ponto": "233/058",
-   "nuvem_pct": 38.97
-  },
-  {
-   "id": "LC09_L2SP_233059_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:24:12Z",
-   "hora_local": "02/11/2026 10:24",
-   "orbita_ponto": "233/059",
-   "nuvem_pct": 53.67
-  },
-  {
-   "id": "LC09_L2SP_233062_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:25:24Z",
-   "hora_local": "02/11/2026 10:25",
-   "orbita_ponto": "233/062",
-   "nuvem_pct": 46.71
-  },
-  {
-   "id": "LC09_L2SP_233063_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:25:48Z",
-   "hora_local": "02/11/2026 10:25",
-   "orbita_ponto": "233/063",
-   "nuvem_pct": 22.64
-  },
-  {
-   "id": "LC09_L2SP_233064_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:26:11Z",
-   "hora_local": "02/11/2026 10:26",
-   "orbita_ponto": "233/064",
-   "nuvem_pct": 52.3
-  },
-  {
-   "id": "LC09_L2SP_233067_20261102_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:27:23Z",
-   "hora_local": "02/11/2026 10:27",
-   "orbita_ponto": "233/067",
-   "nuvem_pct": 64.1
-  },
-  {
-   "id": "LC08_L2SP_232058_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:17:40Z",
-   "hora_local": "03/11/2026 10:17",
-   "orbita_ponto": "232/058",
-   "nuvem_pct": 54.54
-  },
-  {
-   "id": "LC08_L2SP_232063_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:19:39Z",
-   "hora_local": "03/11/2026 10:19",
-   "orbita_ponto": "232/063",
-   "nuvem_pct": 78.49
-  },
-  {
-   "id": "LC08_L2SP_232064_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:03Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/064",
-   "nuvem_pct": 49.07
-  },
-  {
-   "id": "LC08_L2SP_232065_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:27Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/065",
-   "nuvem_pct": 46.4
-  },
-  {
-   "id": "LC08_L2SP_232066_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:51Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/066",
-   "nuvem_pct": 11.11
-  },
-  {
-   "id": "LC08_L2SP_232067_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:21:15Z",
-   "hora_local": "03/11/2026 10:21",
-   "orbita_ponto": "232/067",
    "nuvem_pct": 10.53
   },
   {
-   "id": "LC09_L2SP_005058_20261105_02_T1",
+   "id": "LC09_L2SP_002062_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-05T14:54:43Z",
-   "hora_local": "05/11/2026 10:54",
-   "orbita_ponto": "005/058",
-   "nuvem_pct": 17.02
+   "data_hora_utc": "2026-11-16T14:37:48Z",
+   "hora_local": "16/11/2026 10:37",
+   "orbita_ponto": "002/062",
+   "nuvem_pct": 50.21
   },
   {
-   "id": "LC09_L2SP_005059_20261105_02_T1",
+   "id": "LC09_L2SP_002063_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-05T14:55:07Z",
-   "hora_local": "05/11/2026 10:55",
-   "orbita_ponto": "005/059",
-   "nuvem_pct": 47.84
+   "data_hora_utc": "2026-11-16T14:38:11Z",
+   "hora_local": "16/11/2026 10:38",
+   "orbita_ponto": "002/063",
+   "nuvem_pct": 61.16
   },
   {
-   "id": "LC09_L2SP_229067_20261106_02_T1",
+   "id": "LC09_L2SP_002064_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-06T14:02:42Z",
-   "hora_local": "06/11/2026 10:02",
-   "orbita_ponto": "229/067",
-   "nuvem_pct": 55.28
+   "data_hora_utc": "2026-11-16T14:38:35Z",
+   "hora_local": "16/11/2026 10:38",
+   "orbita_ponto": "002/064",
+   "nuvem_pct": 45.05
   },
   {
-   "id": "LC09_L2SP_003059_20261107_02_T1",
+   "id": "LC09_L2SP_002065_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:42:46Z",
-   "hora_local": "07/11/2026 10:42",
+   "data_hora_utc": "2026-11-16T14:38:59Z",
+   "hora_local": "16/11/2026 10:38",
+   "orbita_ponto": "002/065",
+   "nuvem_pct": 33.64
+  },
+  {
+   "id": "LC09_L2SP_002066_20261116_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-16T14:39:23Z",
+   "hora_local": "16/11/2026 10:39",
+   "orbita_ponto": "002/066",
+   "nuvem_pct": 31.02
+  },
+  {
+   "id": "LC09_L2SP_002067_20261116_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-16T14:39:47Z",
+   "hora_local": "16/11/2026 10:39",
+   "orbita_ponto": "002/067",
+   "nuvem_pct": 46.18
+  },
+  {
+   "id": "LC09_L2SP_233058_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:23:50Z",
+   "hora_local": "18/11/2026 10:23",
+   "orbita_ponto": "233/058",
+   "nuvem_pct": 3.77
+  },
+  {
+   "id": "LC09_L2SP_233059_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:24:14Z",
+   "hora_local": "18/11/2026 10:24",
+   "orbita_ponto": "233/059",
+   "nuvem_pct": 0.68
+  },
+  {
+   "id": "LC09_L2SP_233060_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:24:38Z",
+   "hora_local": "18/11/2026 10:24",
+   "orbita_ponto": "233/060",
+   "nuvem_pct": 0.08
+  },
+  {
+   "id": "LC09_L2SP_233061_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:25:02Z",
+   "hora_local": "18/11/2026 10:25",
+   "orbita_ponto": "233/061",
+   "nuvem_pct": 0.02
+  },
+  {
+   "id": "LC09_L2SP_233062_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:25:26Z",
+   "hora_local": "18/11/2026 10:25",
+   "orbita_ponto": "233/062",
+   "nuvem_pct": 0.4
+  },
+  {
+   "id": "LC09_L2SP_233063_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:25:49Z",
+   "hora_local": "18/11/2026 10:25",
+   "orbita_ponto": "233/063",
+   "nuvem_pct": 11.36
+  },
+  {
+   "id": "LC09_L2SP_233064_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:26:13Z",
+   "hora_local": "18/11/2026 10:26",
+   "orbita_ponto": "233/064",
+   "nuvem_pct": 35.34
+  },
+  {
+   "id": "LC09_L2SP_233065_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:26:37Z",
+   "hora_local": "18/11/2026 10:26",
+   "orbita_ponto": "233/065",
+   "nuvem_pct": 48.14
+  },
+  {
+   "id": "LC09_L2SP_233066_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:27:01Z",
+   "hora_local": "18/11/2026 10:27",
+   "orbita_ponto": "233/066",
+   "nuvem_pct": 53.52
+  },
+  {
+   "id": "LC09_L2SP_233067_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:27:25Z",
+   "hora_local": "18/11/2026 10:27",
+   "orbita_ponto": "233/067",
+   "nuvem_pct": 57.04
+  },
+  {
+   "id": "LC09_L2SP_231060_20261120_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-20T14:12:15Z",
+   "hora_local": "20/11/2026 10:12",
+   "orbita_ponto": "231/060",
+   "nuvem_pct": 47.69
+  },
+  {
+   "id": "LC09_L2SP_229065_20261122_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-22T14:01:53Z",
+   "hora_local": "22/11/2026 10:01",
+   "orbita_ponto": "229/065",
+   "nuvem_pct": 60.3
+  },
+  {
+   "id": "LC09_L2SP_003058_20261123_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-23T14:42:21Z",
+   "hora_local": "23/11/2026 10:42",
+   "orbita_ponto": "003/058",
+   "nuvem_pct": 12.55
+  },
+  {
+   "id": "LC09_L2SP_003059_20261123_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-23T14:42:45Z",
+   "hora_local": "23/11/2026 10:42",
    "orbita_ponto": "003/059",
-   "nuvem_pct": 67.21
+   "nuvem_pct": 31.71
   },
   {
-   "id": "LC09_L2SP_003060_20261107_02_T1",
+   "id": "LC09_L2SP_003064_20261123_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:43:10Z",
-   "hora_local": "07/11/2026 10:43",
-   "orbita_ponto": "003/060",
-   "nuvem_pct": 46.6
+   "data_hora_utc": "2026-11-23T14:44:44Z",
+   "hora_local": "23/11/2026 10:44",
+   "orbita_ponto": "003/064",
+   "nuvem_pct": 34.14
   },
   {
-   "id": "LC09_L2SP_003061_20261107_02_T1",
+   "id": "LC09_L2SP_003065_20261123_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:43:34Z",
-   "hora_local": "07/11/2026 10:43",
-   "orbita_ponto": "003/061",
-   "nuvem_pct": 41.42
+   "data_hora_utc": "2026-11-23T14:45:08Z",
+   "hora_local": "23/11/2026 10:45",
+   "orbita_ponto": "003/065",
+   "nuvem_pct": 35.37
   },
   {
-   "id": "LC09_L2SP_003062_20261107_02_T1",
+   "id": "LC09_L2SP_003066_20261123_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:43:58Z",
-   "hora_local": "07/11/2026 10:43",
-   "orbita_ponto": "003/062",
-   "nuvem_pct": 47.72
-  },
-  {
-   "id": "LC09_L2SP_003063_20261107_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:44:22Z",
-   "hora_local": "07/11/2026 10:44",
-   "orbita_ponto": "003/063",
-   "nuvem_pct": 57.37
-  },
-  {
-   "id": "LC09_L2SP_003066_20261107_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:45:34Z",
-   "hora_local": "07/11/2026 10:45",
+   "data_hora_utc": "2026-11-23T14:45:32Z",
+   "hora_local": "23/11/2026 10:45",
    "orbita_ponto": "003/066",
-   "nuvem_pct": 74.81
+   "nuvem_pct": 34.14
   },
   {
-   "id": "LC09_L2SP_003067_20261107_02_T1",
+   "id": "LC09_L2SP_003067_20261123_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:45:58Z",
-   "hora_local": "07/11/2026 10:45",
+   "data_hora_utc": "2026-11-23T14:45:56Z",
+   "hora_local": "23/11/2026 10:45",
    "orbita_ponto": "003/067",
-   "nuvem_pct": 44.35
+   "nuvem_pct": 20.49
   },
   {
-   "id": "LC09_L2SP_001058_20261109_02_T1",
+   "id": "LC09_L2SP_001058_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:01Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-25T14:29:59Z",
+   "hora_local": "25/11/2026 10:29",
    "orbita_ponto": "001/058",
-   "nuvem_pct": 37.89
+   "nuvem_pct": 24.92
   },
   {
-   "id": "LC09_L2SP_001059_20261109_02_T1",
+   "id": "LC09_L2SP_001059_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:25Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-25T14:30:23Z",
+   "hora_local": "25/11/2026 10:30",
    "orbita_ponto": "001/059",
-   "nuvem_pct": 79.25
+   "nuvem_pct": 6.22
   },
   {
-   "id": "LC09_L2SP_001060_20261109_02_T1",
+   "id": "LC09_L2SP_001060_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:49Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-25T14:30:47Z",
+   "hora_local": "25/11/2026 10:30",
    "orbita_ponto": "001/060",
-   "nuvem_pct": 79.8
+   "nuvem_pct": 0.62
   },
   {
-   "id": "LC09_L2SP_001061_20261109_02_T1",
+   "id": "LC09_L2SP_001061_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:31:13Z",
-   "hora_local": "09/11/2026 10:31",
+   "data_hora_utc": "2026-11-25T14:31:11Z",
+   "hora_local": "25/11/2026 10:31",
    "orbita_ponto": "001/061",
-   "nuvem_pct": 52.34
+   "nuvem_pct": 7.11
   },
   {
-   "id": "LC09_L2SP_001062_20261109_02_T1",
+   "id": "LC09_L2SP_001062_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:31:37Z",
-   "hora_local": "09/11/2026 10:31",
+   "data_hora_utc": "2026-11-25T14:31:35Z",
+   "hora_local": "25/11/2026 10:31",
    "orbita_ponto": "001/062",
-   "nuvem_pct": 64.8
+   "nuvem_pct": 35.29
   },
   {
-   "id": "LC09_L2SP_232058_20261111_02_T1",
+   "id": "LC09_L2SP_001063_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:17:40Z",
-   "hora_local": "11/11/2026 10:17",
-   "orbita_ponto": "232/058",
-   "nuvem_pct": 44.81
+   "data_hora_utc": "2026-11-25T14:31:59Z",
+   "hora_local": "25/11/2026 10:31",
+   "orbita_ponto": "001/063",
+   "nuvem_pct": 53.07
   },
   {
-   "id": "LC09_L2SP_232059_20261111_02_T1",
+   "id": "LC09_L2SP_001065_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:18:04Z",
-   "hora_local": "11/11/2026 10:18",
-   "orbita_ponto": "232/059",
-   "nuvem_pct": 33.46
+   "data_hora_utc": "2026-11-25T14:32:47Z",
+   "hora_local": "25/11/2026 10:32",
+   "orbita_ponto": "001/065",
+   "nuvem_pct": 71.05
   },
   {
-   "id": "LC09_L2SP_232060_20261111_02_T1",
+   "id": "LC09_L2SP_001066_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:18:28Z",
-   "hora_local": "11/11/2026 10:18",
-   "orbita_ponto": "232/060",
-   "nuvem_pct": 39.63
+   "data_hora_utc": "2026-11-25T14:33:10Z",
+   "hora_local": "25/11/2026 10:33",
+   "orbita_ponto": "001/066",
+   "nuvem_pct": 40.04
   },
   {
-   "id": "LC09_L2SP_232061_20261111_02_T1",
+   "id": "LC09_L2SP_001067_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:18:51Z",
-   "hora_local": "11/11/2026 10:18",
-   "orbita_ponto": "232/061",
-   "nuvem_pct": 52.92
+   "data_hora_utc": "2026-11-25T14:33:34Z",
+   "hora_local": "25/11/2026 10:33",
+   "orbita_ponto": "001/067",
+   "nuvem_pct": 63.89
   },
   {
-   "id": "LC09_L2SP_232062_20261111_02_T1",
+   "id": "LC09_L2SP_232067_20261127_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:19:15Z",
-   "hora_local": "11/11/2026 10:19",
-   "orbita_ponto": "232/062",
-   "nuvem_pct": 22.33
-  },
-  {
-   "id": "LC09_L2SP_232063_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:19:39Z",
-   "hora_local": "11/11/2026 10:19",
-   "orbita_ponto": "232/063",
-   "nuvem_pct": 0.51
-  },
-  {
-   "id": "LC09_L2SP_232064_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:03Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/064",
-   "nuvem_pct": 1.68
-  },
-  {
-   "id": "LC09_L2SP_232065_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:27Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/065",
-   "nuvem_pct": 3.2
-  },
-  {
-   "id": "LC09_L2SP_232066_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:51Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/066",
-   "nuvem_pct": 11.59
-  },
-  {
-   "id": "LC09_L2SP_232067_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:21:15Z",
-   "hora_local": "11/11/2026 10:21",
+   "data_hora_utc": "2026-11-27T14:21:14Z",
+   "hora_local": "27/11/2026 10:21",
    "orbita_ponto": "232/067",
-   "nuvem_pct": 22.25
-  },
-  {
-   "id": "LC09_L2SP_230060_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:06:06Z",
-   "hora_local": "13/11/2026 10:06",
-   "orbita_ponto": "230/060",
-   "nuvem_pct": 4.38
-  },
-  {
-   "id": "LC09_L2SP_230061_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:06:30Z",
-   "hora_local": "13/11/2026 10:06",
-   "orbita_ponto": "230/061",
-   "nuvem_pct": 20.06
-  },
-  {
-   "id": "LC09_L2SP_230062_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:06:54Z",
-   "hora_local": "13/11/2026 10:06",
-   "orbita_ponto": "230/062",
-   "nuvem_pct": 20.34
-  },
-  {
-   "id": "LC09_L2SP_230063_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:07:18Z",
-   "hora_local": "13/11/2026 10:07",
-   "orbita_ponto": "230/063",
-   "nuvem_pct": 34.79
-  },
-  {
-   "id": "LC09_L2SP_230064_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:07:42Z",
-   "hora_local": "13/11/2026 10:07",
-   "orbita_ponto": "230/064",
-   "nuvem_pct": 43.93
-  },
-  {
-   "id": "LC09_L2SP_230065_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:08:06Z",
-   "hora_local": "13/11/2026 10:08",
-   "orbita_ponto": "230/065",
-   "nuvem_pct": 33.53
-  },
-  {
-   "id": "LC09_L2SP_230066_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:08:29Z",
-   "hora_local": "13/11/2026 10:08",
-   "orbita_ponto": "230/066",
-   "nuvem_pct": 21.77
-  },
-  {
-   "id": "LC09_L2SP_004058_20261114_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-14T14:48:34Z",
-   "hora_local": "14/11/2026 10:48",
-   "orbita_ponto": "004/058",
-   "nuvem_pct": 60.99
-  },
-  {
-   "id": "LC09_L2SP_004059_20261114_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-14T14:48:58Z",
-   "hora_local": "14/11/2026 10:48",
-   "orbita_ponto": "004/059",
-   "nuvem_pct": 36.48
-  },
-  {
-   "id": "LC09_L2SP_004060_20261114_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-14T14:49:22Z",
-   "hora_local": "14/11/2026 10:49",
-   "orbita_ponto": "004/060",
-   "nuvem_pct": 13.12
-  },
-  {
-   "id": "LC09_L2SP_004061_20261114_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-14T14:49:46Z",
-   "hora_local": "14/11/2026 10:49",
-   "orbita_ponto": "004/061",
-   "nuvem_pct": 53.84
+   "nuvem_pct": 62.03
   }
  ],
  "cenas_usadas": [
   {
-   "id": "LC09_L2SP_002061_20261031_02_T1",
+   "id": "LC09_L2SP_002062_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:37:20Z",
-   "hora_local": "31/10/2026 10:37",
-   "orbita_ponto": "002/061",
-   "nuvem_pct": 13.81
-  },
-  {
-   "id": "LC09_L2SP_002062_20261031_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:37:44Z",
-   "hora_local": "31/10/2026 10:37",
+   "data_hora_utc": "2026-11-16T14:37:48Z",
+   "hora_local": "16/11/2026 10:37",
    "orbita_ponto": "002/062",
-   "nuvem_pct": 20.54
+   "nuvem_pct": 50.21
   },
   {
-   "id": "LC09_L2SP_002063_20261031_02_T1",
+   "id": "LC09_L2SP_002063_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:08Z",
-   "hora_local": "31/10/2026 10:38",
+   "data_hora_utc": "2026-11-16T14:38:11Z",
+   "hora_local": "16/11/2026 10:38",
    "orbita_ponto": "002/063",
-   "nuvem_pct": 8.01
+   "nuvem_pct": 61.16
   },
   {
-   "id": "LC09_L2SP_002064_20261031_02_T1",
+   "id": "LC09_L2SP_002064_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:32Z",
-   "hora_local": "31/10/2026 10:38",
+   "data_hora_utc": "2026-11-16T14:38:35Z",
+   "hora_local": "16/11/2026 10:38",
    "orbita_ponto": "002/064",
-   "nuvem_pct": 16.35
+   "nuvem_pct": 45.05
   },
   {
-   "id": "LC09_L2SP_002065_20261031_02_T1",
+   "id": "LC09_L2SP_002065_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:38:56Z",
-   "hora_local": "31/10/2026 10:38",
+   "data_hora_utc": "2026-11-16T14:38:59Z",
+   "hora_local": "16/11/2026 10:38",
    "orbita_ponto": "002/065",
-   "nuvem_pct": 59.61
+   "nuvem_pct": 33.64
   },
   {
-   "id": "LC09_L2SP_002066_20261031_02_T1",
+   "id": "LC09_L2SP_002066_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:39:20Z",
-   "hora_local": "31/10/2026 10:39",
+   "data_hora_utc": "2026-11-16T14:39:23Z",
+   "hora_local": "16/11/2026 10:39",
    "orbita_ponto": "002/066",
-   "nuvem_pct": 66.06
+   "nuvem_pct": 31.02
   },
   {
-   "id": "LC09_L2SP_002067_20261031_02_T1",
+   "id": "LC09_L2SP_002067_20261116_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-10-31T14:39:44Z",
-   "hora_local": "31/10/2026 10:39",
+   "data_hora_utc": "2026-11-16T14:39:47Z",
+   "hora_local": "16/11/2026 10:39",
    "orbita_ponto": "002/067",
-   "nuvem_pct": 52.63
+   "nuvem_pct": 46.18
   },
   {
-   "id": "LC08_L2SP_001058_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:00Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/058",
-   "nuvem_pct": 78.02
-  },
-  {
-   "id": "LC08_L2SP_001059_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:24Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/059",
-   "nuvem_pct": 77.34
-  },
-  {
-   "id": "LC08_L2SP_001060_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:30:48Z",
-   "hora_local": "01/11/2026 10:30",
-   "orbita_ponto": "001/060",
-   "nuvem_pct": 73.25
-  },
-  {
-   "id": "LC08_L2SP_001061_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:31:12Z",
-   "hora_local": "01/11/2026 10:31",
-   "orbita_ponto": "001/061",
-   "nuvem_pct": 62.49
-  },
-  {
-   "id": "LC08_L2SP_001063_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:00Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/063",
-   "nuvem_pct": 46.36
-  },
-  {
-   "id": "LC08_L2SP_001064_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:24Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/064",
-   "nuvem_pct": 53.99
-  },
-  {
-   "id": "LC08_L2SP_001065_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:32:48Z",
-   "hora_local": "01/11/2026 10:32",
-   "orbita_ponto": "001/065",
-   "nuvem_pct": 72.11
-  },
-  {
-   "id": "LC08_L2SP_001066_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:33:12Z",
-   "hora_local": "01/11/2026 10:33",
-   "orbita_ponto": "001/066",
-   "nuvem_pct": 28.2
-  },
-  {
-   "id": "LC08_L2SP_001067_20261101_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-01T14:33:35Z",
-   "hora_local": "01/11/2026 10:33",
-   "orbita_ponto": "001/067",
-   "nuvem_pct": 28.32
-  },
-  {
-   "id": "LC09_L2SP_233058_20261102_02_T1",
+   "id": "LC09_L2SP_233058_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:23:48Z",
-   "hora_local": "02/11/2026 10:23",
+   "data_hora_utc": "2026-11-18T14:23:50Z",
+   "hora_local": "18/11/2026 10:23",
    "orbita_ponto": "233/058",
-   "nuvem_pct": 38.97
+   "nuvem_pct": 3.77
   },
   {
-   "id": "LC09_L2SP_233059_20261102_02_T1",
+   "id": "LC09_L2SP_233059_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:24:12Z",
-   "hora_local": "02/11/2026 10:24",
+   "data_hora_utc": "2026-11-18T14:24:14Z",
+   "hora_local": "18/11/2026 10:24",
    "orbita_ponto": "233/059",
-   "nuvem_pct": 53.67
+   "nuvem_pct": 0.68
   },
   {
-   "id": "LC09_L2SP_233062_20261102_02_T1",
+   "id": "LC09_L2SP_233060_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:25:24Z",
-   "hora_local": "02/11/2026 10:25",
+   "data_hora_utc": "2026-11-18T14:24:38Z",
+   "hora_local": "18/11/2026 10:24",
+   "orbita_ponto": "233/060",
+   "nuvem_pct": 0.08
+  },
+  {
+   "id": "LC09_L2SP_233061_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:25:02Z",
+   "hora_local": "18/11/2026 10:25",
+   "orbita_ponto": "233/061",
+   "nuvem_pct": 0.02
+  },
+  {
+   "id": "LC09_L2SP_233062_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:25:26Z",
+   "hora_local": "18/11/2026 10:25",
    "orbita_ponto": "233/062",
-   "nuvem_pct": 46.71
+   "nuvem_pct": 0.4
   },
   {
-   "id": "LC09_L2SP_233063_20261102_02_T1",
+   "id": "LC09_L2SP_233063_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:25:48Z",
-   "hora_local": "02/11/2026 10:25",
+   "data_hora_utc": "2026-11-18T14:25:49Z",
+   "hora_local": "18/11/2026 10:25",
    "orbita_ponto": "233/063",
-   "nuvem_pct": 22.64
+   "nuvem_pct": 11.36
   },
   {
-   "id": "LC09_L2SP_233064_20261102_02_T1",
+   "id": "LC09_L2SP_233064_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:26:11Z",
-   "hora_local": "02/11/2026 10:26",
+   "data_hora_utc": "2026-11-18T14:26:13Z",
+   "hora_local": "18/11/2026 10:26",
    "orbita_ponto": "233/064",
-   "nuvem_pct": 52.3
+   "nuvem_pct": 35.34
   },
   {
-   "id": "LC09_L2SP_233067_20261102_02_T1",
+   "id": "LC09_L2SP_233065_20261118_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-02T14:27:23Z",
-   "hora_local": "02/11/2026 10:27",
+   "data_hora_utc": "2026-11-18T14:26:37Z",
+   "hora_local": "18/11/2026 10:26",
+   "orbita_ponto": "233/065",
+   "nuvem_pct": 48.14
+  },
+  {
+   "id": "LC09_L2SP_233066_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:27:01Z",
+   "hora_local": "18/11/2026 10:27",
+   "orbita_ponto": "233/066",
+   "nuvem_pct": 53.52
+  },
+  {
+   "id": "LC09_L2SP_233067_20261118_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-18T14:27:25Z",
+   "hora_local": "18/11/2026 10:27",
    "orbita_ponto": "233/067",
-   "nuvem_pct": 64.1
+   "nuvem_pct": 57.04
   },
   {
-   "id": "LC08_L2SP_232063_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:19:39Z",
-   "hora_local": "03/11/2026 10:19",
-   "orbita_ponto": "232/063",
-   "nuvem_pct": 78.49
-  },
-  {
-   "id": "LC08_L2SP_232064_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:03Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/064",
-   "nuvem_pct": 49.07
-  },
-  {
-   "id": "LC08_L2SP_232065_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:27Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/065",
-   "nuvem_pct": 46.4
-  },
-  {
-   "id": "LC08_L2SP_232066_20261103_02_T1",
-   "satelite": "Landsat 8",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-03T14:20:51Z",
-   "hora_local": "03/11/2026 10:20",
-   "orbita_ponto": "232/066",
-   "nuvem_pct": 11.11
-  },
-  {
-   "id": "LC09_L2SP_003063_20261107_02_T1",
+   "id": "LC09_L2SP_231060_20261120_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-07T14:44:22Z",
-   "hora_local": "07/11/2026 10:44",
-   "orbita_ponto": "003/063",
-   "nuvem_pct": 57.37
+   "data_hora_utc": "2026-11-20T14:12:15Z",
+   "hora_local": "20/11/2026 10:12",
+   "orbita_ponto": "231/060",
+   "nuvem_pct": 47.69
   },
   {
-   "id": "LC09_L2SP_001058_20261109_02_T1",
+   "id": "LC09_L2SP_003064_20261123_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:01Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-23T14:44:44Z",
+   "hora_local": "23/11/2026 10:44",
+   "orbita_ponto": "003/064",
+   "nuvem_pct": 34.14
+  },
+  {
+   "id": "LC09_L2SP_003065_20261123_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-23T14:45:08Z",
+   "hora_local": "23/11/2026 10:45",
+   "orbita_ponto": "003/065",
+   "nuvem_pct": 35.37
+  },
+  {
+   "id": "LC09_L2SP_001058_20261125_02_T1",
+   "satelite": "Landsat 9",
+   "sensor": "TIRS",
+   "data_hora_utc": "2026-11-25T14:29:59Z",
+   "hora_local": "25/11/2026 10:29",
    "orbita_ponto": "001/058",
-   "nuvem_pct": 37.89
+   "nuvem_pct": 24.92
   },
   {
-   "id": "LC09_L2SP_001059_20261109_02_T1",
+   "id": "LC09_L2SP_001059_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:25Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-25T14:30:23Z",
+   "hora_local": "25/11/2026 10:30",
    "orbita_ponto": "001/059",
-   "nuvem_pct": 79.25
+   "nuvem_pct": 6.22
   },
   {
-   "id": "LC09_L2SP_001060_20261109_02_T1",
+   "id": "LC09_L2SP_001060_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:30:49Z",
-   "hora_local": "09/11/2026 10:30",
+   "data_hora_utc": "2026-11-25T14:30:47Z",
+   "hora_local": "25/11/2026 10:30",
    "orbita_ponto": "001/060",
-   "nuvem_pct": 79.8
+   "nuvem_pct": 0.62
   },
   {
-   "id": "LC09_L2SP_001061_20261109_02_T1",
+   "id": "LC09_L2SP_001061_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:31:13Z",
-   "hora_local": "09/11/2026 10:31",
+   "data_hora_utc": "2026-11-25T14:31:11Z",
+   "hora_local": "25/11/2026 10:31",
    "orbita_ponto": "001/061",
-   "nuvem_pct": 52.34
+   "nuvem_pct": 7.11
   },
   {
-   "id": "LC09_L2SP_001062_20261109_02_T1",
+   "id": "LC09_L2SP_001062_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-09T14:31:37Z",
-   "hora_local": "09/11/2026 10:31",
+   "data_hora_utc": "2026-11-25T14:31:35Z",
+   "hora_local": "25/11/2026 10:31",
    "orbita_ponto": "001/062",
-   "nuvem_pct": 64.8
+   "nuvem_pct": 35.29
   },
   {
-   "id": "LC09_L2SP_232060_20261111_02_T1",
+   "id": "LC09_L2SP_001063_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:18:28Z",
-   "hora_local": "11/11/2026 10:18",
-   "orbita_ponto": "232/060",
-   "nuvem_pct": 39.63
+   "data_hora_utc": "2026-11-25T14:31:59Z",
+   "hora_local": "25/11/2026 10:31",
+   "orbita_ponto": "001/063",
+   "nuvem_pct": 53.07
   },
   {
-   "id": "LC09_L2SP_232061_20261111_02_T1",
+   "id": "LC09_L2SP_001065_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:18:51Z",
-   "hora_local": "11/11/2026 10:18",
-   "orbita_ponto": "232/061",
-   "nuvem_pct": 52.92
+   "data_hora_utc": "2026-11-25T14:32:47Z",
+   "hora_local": "25/11/2026 10:32",
+   "orbita_ponto": "001/065",
+   "nuvem_pct": 71.05
   },
   {
-   "id": "LC09_L2SP_232062_20261111_02_T1",
+   "id": "LC09_L2SP_001066_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:19:15Z",
-   "hora_local": "11/11/2026 10:19",
-   "orbita_ponto": "232/062",
-   "nuvem_pct": 22.33
+   "data_hora_utc": "2026-11-25T14:33:10Z",
+   "hora_local": "25/11/2026 10:33",
+   "orbita_ponto": "001/066",
+   "nuvem_pct": 40.04
   },
   {
-   "id": "LC09_L2SP_232063_20261111_02_T1",
+   "id": "LC09_L2SP_001067_20261125_02_T1",
    "satelite": "Landsat 9",
    "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:19:39Z",
-   "hora_local": "11/11/2026 10:19",
-   "orbita_ponto": "232/063",
-   "nuvem_pct": 0.51
-  },
-  {
-   "id": "LC09_L2SP_232064_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:03Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/064",
-   "nuvem_pct": 1.68
-  },
-  {
-   "id": "LC09_L2SP_232065_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:27Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/065",
-   "nuvem_pct": 3.2
-  },
-  {
-   "id": "LC09_L2SP_232066_20261111_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-11T14:20:51Z",
-   "hora_local": "11/11/2026 10:20",
-   "orbita_ponto": "232/066",
-   "nuvem_pct": 11.59
-  },
-  {
-   "id": "LC09_L2SP_230062_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:06:54Z",
-   "hora_local": "13/11/2026 10:06",
-   "orbita_ponto": "230/062",
-   "nuvem_pct": 20.34
-  },
-  {
-   "id": "LC09_L2SP_230063_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:07:18Z",
-   "hora_local": "13/11/2026 10:07",
-   "orbita_ponto": "230/063",
-   "nuvem_pct": 34.79
-  },
-  {
-   "id": "LC09_L2SP_230064_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:07:42Z",
-   "hora_local": "13/11/2026 10:07",
-   "orbita_ponto": "230/064",
-   "nuvem_pct": 43.93
-  },
-  {
-   "id": "LC09_L2SP_230065_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:08:06Z",
-   "hora_local": "13/11/2026 10:08",
-   "orbita_ponto": "230/065",
-   "nuvem_pct": 33.53
-  },
-  {
-   "id": "LC09_L2SP_230066_20261113_02_T1",
-   "satelite": "Landsat 9",
-   "sensor": "TIRS",
-   "data_hora_utc": "2026-11-13T14:08:29Z",
-   "hora_local": "13/11/2026 10:08",
-   "orbita_ponto": "230/066",
-   "nuvem_pct": 21.77
+   "data_hora_utc": "2026-11-25T14:33:34Z",
+   "hora_local": "25/11/2026 10:33",
+   "orbita_ponto": "001/067",
+   "nuvem_pct": 63.89
   }
  ],
  "proxima_atualizacao": "dias 1 e 16 de cada mês"

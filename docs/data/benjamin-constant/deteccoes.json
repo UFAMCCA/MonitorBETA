@@ -1,1 +1,1 @@
-{"E69a767731d":[{"satelite":"NOAA-21","nome_fonte":"NOAA-21","sensor":"VIIRS","hora":"2026-11-29T17:49:00Z","lat":-2.54632,"lon":-66.41209,"fontes":["FIRMS","INPE"],"municipio":"Jutaí","confianca":"nominal","confianca_bruta":"n","frp_mw":9.52,"brilho_k":343.22,"brilho2_k":293.21,"scan_km":0.39,"track_km":0.36,"pixel_real":true,"periodo":"dia","dias_sem_chuva":1.0,"precipitacao_mm":0.0,"bioma":"Amazônia","id_inpe":"46c03c61-6445-30ea-8d11-fed8c1a6c84b"}]}
+{}

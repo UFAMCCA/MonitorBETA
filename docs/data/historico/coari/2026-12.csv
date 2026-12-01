@@ -1,2 +1,8 @@
 hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
 2026-12-01T05:31:00Z,NOAA-20,-9.2309,-65.4574,Lábrea,1.28,nominal,0.53,0.42,noite,FIRMS+INPE
+2026-12-01T17:11:00Z,NOAA-21,-5.8232,-61.5581,Manicoré,3.96,nominal,0.45,0.47,dia,FIRMS+INPE
+2026-12-01T17:13:00Z,NOAA-21,-2.4316,-60.2186,Manaus,12.08,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-2.7265,-60.1755,Manaus,1.85,nominal,0.34,0.56,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-9.5006,-66.6099,Lábrea,1.28,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-8.5565,-66.7395,Lábrea,2.91,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-01T18:10:00Z,NOAA-20,-3.2363,-65.2039,Uarini,32.84,nominal,0.48,0.4,dia,FIRMS+INPE

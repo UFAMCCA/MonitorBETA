@@ -1,0 +1,7 @@
+hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
+2026-12-01T17:13:00Z,NOAA-21,-2.4316,-60.2186,Manaus,12.08,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-3.5229,-58.9198,Autazes,2.5,nominal,0.4,0.6,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-3.4184,-58.5547,Itacoatiara,4.58,nominal,0.43,0.62,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-3.4127,-58.5556,Itacoatiara,6.58,nominal,0.43,0.62,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-3.4083,-58.5643,Itacoatiara,3.21,nominal,0.43,0.62,dia,FIRMS+INPE
+2026-12-01T18:08:00Z,NOAA-20,-2.7265,-60.1755,Manaus,1.85,nominal,0.34,0.56,dia,FIRMS+INPE

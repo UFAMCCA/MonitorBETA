@@ -9,3 +9,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-01T05:29:00Z,NOAA-20,-2.8653,-57.3938,Barreirinha,0.79,nominal,0.4,0.4,noite,FIRMS
 2026-12-01T05:29:00Z,NOAA-20,-2.8264,-57.1625,Barreirinha,0.78,nominal,0.4,0.4,noite,FIRMS
 2026-12-01T05:29:00Z,NOAA-20,-2.7478,-56.5984,Parintins,2.3,nominal,0.5,0.4,noite,FIRMS
+2026-12-01T05:29:00Z,NOAA-20,-3.7537,-57.2048,Maués,0.85,nominal,0.44,0.39,noite,FIRMS+INPE
+2026-12-01T05:29:00Z,NOAA-20,-3.0589,-57.7003,Boa Vista do Ramos,1.11,nominal,0.42,0.38,noite,FIRMS+INPE
+2026-12-01T05:29:00Z,NOAA-20,-2.8676,-57.3939,Barreirinha,1.63,nominal,0.43,0.38,noite,FIRMS+INPE
+2026-12-01T05:29:00Z,NOAA-20,-2.8670,-57.3977,Barreirinha,1.23,nominal,0.43,0.38,noite,FIRMS
+2026-12-01T05:29:00Z,NOAA-20,-2.8657,-57.3943,Barreirinha,0.79,nominal,0.43,0.38,noite,FIRMS
+2026-12-01T05:29:00Z,NOAA-20,-2.8268,-57.1630,Barreirinha,0.79,nominal,0.44,0.38,noite,FIRMS+INPE
+2026-12-01T05:29:00Z,NOAA-20,-2.7482,-56.5990,Parintins,2.31,nominal,0.46,0.39,noite,FIRMS+INPE

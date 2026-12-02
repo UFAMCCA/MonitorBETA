@@ -1,0 +1,3 @@
+hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
+2026-12-02T18:32:00Z,NOAA-21,-5.4074,-67.5361,Carauari,4.4,,0.375,0.375,dia,INPE
+2026-12-02T18:34:00Z,NOAA-21,-5.3575,-72.8787,Atalaia do Norte,8.3,,0.375,0.375,dia,INPE

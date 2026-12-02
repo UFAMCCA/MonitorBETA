@@ -2,8 +2,14 @@
  "nuvens": {
   "disponivel": true,
   "fonte": "GOES-19 ABI, máscara de nuvens (ABI-L2-ACMF), pixel de 2 km",
-  "nivel": "moderado",
+  "nivel": "alto",
   "passagens_viirs": [
+   {
+    "passagem": "2026-12-02T05:24:00Z",
+    "imagem": "2026-12-02T05:20:21Z",
+    "pct": 92.4,
+    "periodo": "noite"
+   },
    {
     "passagem": "2026-12-01T17:24:00Z",
     "imagem": "2026-12-01T17:20:21Z",
@@ -21,27 +27,9 @@
     "imagem": "2026-11-30T17:20:21Z",
     "pct": 87.3,
     "periodo": "dia"
-   },
-   {
-    "passagem": "2026-11-30T05:24:00Z",
-    "imagem": "2026-11-30T05:20:21Z",
-    "pct": 98.3,
-    "periodo": "noite"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-11-29T20:50:20Z",
-    "pct": 84.8
-   },
-   {
-    "hora": "2026-11-29T23:50:20Z",
-    "pct": 86.2
-   },
-   {
-    "hora": "2026-11-30T02:50:20Z",
-    "pct": 92.2
-   },
    {
     "hora": "2026-11-30T05:50:21Z",
     "pct": 99.0
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-01T20:50:21Z",
     "pct": 41.7
+   },
+   {
+    "hora": "2026-12-01T23:50:21Z",
+    "pct": 70.4
+   },
+   {
+    "hora": "2026-12-02T02:50:21Z",
+    "pct": 88.1
+   },
+   {
+    "hora": "2026-12-02T05:50:21Z",
+    "pct": 94.4
    }
   ],
-  "media_48h": 68.8,
-  "cego_48h_pct": 19.6,
-  "extintos": 11,
-  "extintos_incertos": 8,
+  "media_48h": 68.2,
+  "cego_48h_pct": 18.9,
+  "extintos": 34,
+  "extintos_incertos": 25,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -111,7 +111,7 @@
     -56.1037,
     0.2639
    ],
-   "passagem": "2026-12-01T17:24:00Z"
+   "passagem": "2026-12-02T05:24:00Z"
   }
  },
  "regiao": {
@@ -128,14 +128,14 @@
   "fonte": "API PurpleAir"
  },
  "ativos_perto_do_sensor": {
-  "25": 1,
-  "50": 1,
-  "100": 5
+  "25": 0,
+  "50": 0,
+  "100": 0
  },
- "gerado_em": "2026-12-01T22:07:25Z",
+ "gerado_em": "2026-12-02T08:08:49Z",
  "dados_de_teste": false,
- "atualizacao": "18h",
- "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
+ "atualizacao": "04h",
+ "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,85 +146,35 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-11-29T22:07:25Z",
- "eventos_ativos": 22,
- "eventos_extintos": 11,
- "eventos_total": 33,
- "deteccoes_total": 61,
- "deteccoes_ativas": 34,
+ "janela_inicio": "2026-11-30T08:08:49Z",
+ "eventos_ativos": 4,
+ "eventos_extintos": 34,
+ "eventos_total": 38,
+ "deteccoes_total": 73,
+ "deteccoes_ativas": 20,
  "por_municipio": {
-  "Parintins": 10,
-  "Barreirinha": 5,
-  "Nhamundá": 4,
+  "Parintins": 12,
+  "Barreirinha": 6,
   "Urucurituba": 4,
+  "Nhamundá": 4,
+  "Boa Vista do Ramos": 3,
   "Maués": 2,
-  "Boa Vista do Ramos": 2,
   "Manaus": 2,
+  "Urucará": 1,
   "Nova Olinda do Norte": 1,
   "Autazes": 1,
   "Itacoatiara": 1,
   "Itapiranga": 1
  },
  "ativos_por_municipio": {
-  "Parintins": 10,
-  "Nhamundá": 4,
-  "Manaus": 2,
-  "Nova Olinda do Norte": 1,
-  "Autazes": 1,
-  "Itacoatiara": 1,
-  "Maués": 1,
-  "Boa Vista do Ramos": 1,
-  "Itapiranga": 1
+  "Parintins": 4
  },
  "por_satelite": {
+  "NOAA-20": 34,
   "NOAA-21": 29,
-  "NOAA-20": 24,
-  "AQUA": 3,
-  "GOES-19": 2,
-  "METOP-B": 2,
-  "METOP-C": 1
+  "AQUA": 10
  },
  "passagens": [
-  {
-   "satelite": "TERRA",
-   "sensor": "MODIS",
-   "inicio": "2026-11-30T00:00:00Z",
-   "fim": "2026-11-30T00:02:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 0
-  },
-  {
-   "satelite": "METOP-B",
-   "sensor": "AVHRR",
-   "inicio": "2026-11-30T00:31:00Z",
-   "fim": "2026-11-30T00:31:00Z",
-   "resolucao_km": 1.1,
-   "deteccoes_na_area": 2
-  },
-  {
-   "satelite": "METOP-C",
-   "sensor": "AVHRR",
-   "inicio": "2026-11-30T00:52:00Z",
-   "fim": "2026-11-30T00:52:00Z",
-   "resolucao_km": 1.1,
-   "deteccoes_na_area": 1
-  },
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-11-30T04:50:00Z",
-   "fim": "2026-11-30T04:53:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 2
-  },
-  {
-   "satelite": "NOAA-20",
-   "sensor": "VIIRS",
-   "inicio": "2026-11-30T05:48:00Z",
-   "fim": "2026-11-30T05:48:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 0
-  },
   {
    "satelite": "TERRA",
    "sensor": "MODIS",
@@ -320,9 +270,49 @@
    "fim": "2026-12-01T18:10:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 12
+  },
+  {
+   "satelite": "AQUA",
+   "sensor": "MODIS",
+   "inicio": "2026-12-01T19:59:00Z",
+   "fim": "2026-12-01T19:59:00Z",
+   "resolucao_km": 1.0,
+   "deteccoes_na_area": 7
+  },
+  {
+   "satelite": "METOP-B",
+   "sensor": "AVHRR",
+   "inicio": "2026-12-01T23:51:00Z",
+   "fim": "2026-12-01T23:51:00Z",
+   "resolucao_km": 1.1,
+   "deteccoes_na_area": 0
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-02T04:14:00Z",
+   "fim": "2026-12-02T04:14:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-02T05:10:00Z",
+   "fim": "2026-12-02T05:12:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 10
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-02T05:52:00Z",
+   "fim": "2026-12-02T05:54:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 2
   }
  ],
- "goes_ultima_deteccao_regional": "2026-11-30T03:20:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-02T01:20:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -405,10 +395,10 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (1271 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (7038 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (11531 detecções)",
-  "GOES-19 nuvens": "ok (56 imagens)"
+  "FIRMS MODIS_NRT": "ok (1355 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (8565 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (9170 detecções)",
+  "GOES-19 nuvens": "ok (57 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

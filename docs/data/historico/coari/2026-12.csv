@@ -6,3 +6,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-01T18:08:00Z,NOAA-20,-9.5006,-66.6099,Lábrea,1.28,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-01T18:08:00Z,NOAA-20,-8.5565,-66.7395,Lábrea,2.91,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-01T18:10:00Z,NOAA-20,-3.2363,-65.2039,Uarini,32.84,nominal,0.48,0.4,dia,FIRMS+INPE
+2026-12-01T19:57:00Z,AQUA,-9.1339,-67.1654,Lábrea,82.25,alta,2.57,1.54,dia,FIRMS+INPE
+2026-12-01T19:57:00Z,AQUA,-9.1309,-67.1430,Lábrea,19.81,nominal,2.56,1.54,dia,FIRMS+INPE
+2026-12-01T19:59:00Z,AQUA,-7.0929,-68.8363,Itamarati,12.69,nominal,3.26,1.71,dia,FIRMS+INPE

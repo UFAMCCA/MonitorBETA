@@ -31,10 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-11-30T05:50:21Z",
-    "pct": 100.0
-   },
-   {
     "hora": "2026-11-30T08:50:21Z",
     "pct": 100.0
    },
@@ -97,9 +93,13 @@
    {
     "hora": "2026-12-02T05:50:21Z",
     "pct": 98.4
+   },
+   {
+    "hora": "2026-12-02T08:50:21Z",
+    "pct": 98.2
    }
   ],
-  "media_48h": 88.9,
+  "media_48h": 88.8,
   "cego_48h_pct": 62.9,
   "extintos": 7,
   "extintos_incertos": 6,
@@ -132,7 +132,7 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-02T08:08:49Z",
+ "gerado_em": "2026-12-02T11:03:17Z",
  "dados_de_teste": false,
  "atualizacao": "04h",
  "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
@@ -146,7 +146,7 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-11-30T08:08:49Z",
+ "janela_inicio": "2026-11-30T11:03:17Z",
  "eventos_ativos": 1,
  "eventos_extintos": 7,
  "eventos_total": 8,
@@ -356,9 +356,9 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (1355 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (8565 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (8566 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (9170 detecções)",
-  "GOES-19 nuvens": "ok (57 imagens)"
+  "GOES-19 nuvens": "ok (58 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

@@ -23,3 +23,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-03T01:30:00Z,METOP-C,-7.9649,-63.4451,Humaitá,,,1.1,1.1,noite,INPE
 2026-12-03T01:30:00Z,METOP-C,-7.9666,-63.4527,Humaitá,,,1.1,1.1,noite,INPE
 2026-12-03T05:37:00Z,NOAA-21,-9.6476,-67.1946,Lábrea,4.11,nominal,0.44,0.38,noite,FIRMS+INPE
+2026-12-04T17:13:00Z,NOAA-20,1.1752,-64.4127,Barcelos,1.76,nominal,0.37,0.58,dia,FIRMS+INPE

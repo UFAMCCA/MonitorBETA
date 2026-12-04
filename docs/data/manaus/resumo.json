@@ -5,6 +5,12 @@
   "nivel": "alto",
   "passagens_viirs": [
    {
+    "passagem": "2026-12-04T17:34:00Z",
+    "imagem": "2026-12-04T17:30:21Z",
+    "pct": 86.2,
+    "periodo": "dia"
+   },
+   {
     "passagem": "2026-12-04T05:34:00Z",
     "imagem": "2026-12-04T05:30:21Z",
     "pct": 100.0,
@@ -21,23 +27,9 @@
     "imagem": "2026-12-03T05:30:21Z",
     "pct": 100.0,
     "periodo": "noite"
-   },
-   {
-    "passagem": "2026-12-02T17:34:00Z",
-    "imagem": "2026-12-02T17:30:21Z",
-    "pct": 83.3,
-    "periodo": "dia"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-12-02T14:50:21Z",
-    "pct": 86.7
-   },
-   {
-    "hora": "2026-12-02T17:50:21Z",
-    "pct": 86.3
-   },
    {
     "hora": "2026-12-02T20:50:21Z",
     "pct": 87.3
@@ -97,12 +89,20 @@
    {
     "hora": "2026-12-04T14:50:21Z",
     "pct": 70.7
+   },
+   {
+    "hora": "2026-12-04T17:50:21Z",
+    "pct": 87.5
+   },
+   {
+    "hora": "2026-12-04T20:50:21Z",
+    "pct": 70.0
    }
   ],
-  "media_48h": 95.6,
-  "cego_48h_pct": 83.3,
-  "extintos": 2,
-  "extintos_incertos": 2,
+  "media_48h": 94.7,
+  "cego_48h_pct": 86.1,
+  "extintos": 0,
+  "extintos_incertos": 0,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -111,7 +111,7 @@
     -58.0682,
     0.0386
    ],
-   "passagem": "2026-12-04T05:34:00Z"
+   "passagem": "2026-12-04T17:34:00Z"
   }
  },
  "regiao": {
@@ -122,10 +122,10 @@
  },
  "sensor": null,
  "ativos_perto_do_sensor": {},
- "gerado_em": "2026-12-04T16:06:42Z",
+ "gerado_em": "2026-12-04T22:07:25Z",
  "dados_de_teste": false,
- "atualizacao": "12h",
- "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
+ "atualizacao": "18h",
+ "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -136,36 +136,22 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-02T16:06:42Z",
- "eventos_ativos": 0,
- "eventos_extintos": 2,
- "eventos_total": 2,
- "deteccoes_total": 2,
- "deteccoes_ativas": 0,
+ "janela_inicio": "2026-12-02T22:07:25Z",
+ "eventos_ativos": 1,
+ "eventos_extintos": 0,
+ "eventos_total": 1,
+ "deteccoes_total": 1,
+ "deteccoes_ativas": 1,
  "por_municipio": {
-  "Itacoatiara": 2
+  "Presidente Figueiredo": 1
  },
- "ativos_por_municipio": {},
+ "ativos_por_municipio": {
+  "Presidente Figueiredo": 1
+ },
  "por_satelite": {
-  "NOAA-20": 2
+  "NOAA-20": 1
  },
  "passagens": [
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-02T16:52:00Z",
-   "fim": "2026-12-02T16:54:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 0
-  },
-  {
-   "satelite": "NOAA-20",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-02T17:49:00Z",
-   "fim": "2026-12-02T17:51:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 2
-  },
   {
    "satelite": "NOAA-21",
    "sensor": "VIIRS",
@@ -227,6 +213,22 @@
    "sensor": "VIIRS",
    "inicio": "2026-12-04T05:16:00Z",
    "fim": "2026-12-04T05:16:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-04T17:11:00Z",
+   "fim": "2026-12-04T17:13:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 1
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-04T17:56:00Z",
+   "fim": "2026-12-04T17:56:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 0
   }
@@ -315,9 +317,9 @@
   "INPE_10min": "ok (305 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (810 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (7279 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (3713 detecções)",
-  "GOES-19 nuvens": "ok (56 imagens)"
+  "FIRMS VIIRS_NOAA20_NRT": "ok (8512 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (4228 detecções)",
+  "GOES-19 nuvens": "ok (51 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

@@ -236,3 +236,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-03T22:40:00Z,GOES-19,-2.6445,-56.4971,Parintins,49.6,,2.2,2.2,noite,INPE
 2026-12-03T22:50:00Z,GOES-19,-2.6445,-56.4971,Parintins,59.6,,2.2,2.2,noite,INPE
 2026-12-03T23:00:00Z,GOES-19,-2.6445,-56.4971,Parintins,50.2,,2.2,2.2,noite,INPE
+2026-12-04T17:11:00Z,NOAA-20,-1.5008,-60.3800,Presidente Figueiredo,7.4,nominal,0.43,0.46,dia,FIRMS+INPE
+2026-12-04T17:56:00Z,NOAA-21,-2.8711,-58.0679,Urucurituba,6.94,nominal,0.38,0.59,dia,FIRMS+INPE

@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-02T05:50:21Z",
-    "pct": 70.8
-   },
-   {
-    "hora": "2026-12-02T08:50:21Z",
-    "pct": 77.8
-   },
-   {
-    "hora": "2026-12-02T11:50:21Z",
-    "pct": 68.2
-   },
-   {
     "hora": "2026-12-02T14:50:21Z",
     "pct": 59.2
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-04T05:50:21Z",
     "pct": 99.1
+   },
+   {
+    "hora": "2026-12-04T08:50:21Z",
+    "pct": 96.8
+   },
+   {
+    "hora": "2026-12-04T11:50:21Z",
+    "pct": 96.4
+   },
+   {
+    "hora": "2026-12-04T14:50:21Z",
+    "pct": 89.9
    }
   ],
-  "media_48h": 84.7,
+  "media_48h": 88.6,
   "cego_48h_pct": 61.1,
   "extintos": 418,
   "extintos_incertos": 414,
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-04T08:08:43Z",
+ "gerado_em": "2026-12-04T16:06:42Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,16 +146,16 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-02T08:08:43Z",
- "eventos_ativos": 7,
+ "janela_inicio": "2026-12-02T16:06:42Z",
+ "eventos_ativos": 4,
  "eventos_extintos": 418,
- "eventos_total": 425,
- "deteccoes_total": 2195,
- "deteccoes_ativas": 182,
+ "eventos_total": 422,
+ "deteccoes_total": 2146,
+ "deteccoes_ativas": 11,
  "por_municipio": {
   "Santarém (PA)": 77,
-  "Uruará (PA)": 55,
-  "Monte Alegre (PA)": 39,
+  "Uruará (PA)": 54,
+  "Monte Alegre (PA)": 37,
   "Alenquer (PA)": 34,
   "Juruti (PA)": 33,
   "Placas (PA)": 31,
@@ -179,14 +179,14 @@
   "Urucará": 1
  },
  "ativos_por_municipio": {
-  "Monte Alegre (PA)": 4,
-  "Oriximiná (PA)": 3
+  "Oriximiná (PA)": 3,
+  "Monte Alegre (PA)": 1
  },
  "por_satelite": {
-  "GOES-19": 930,
+  "GOES-19": 882,
   "NOAA-20": 646,
   "AQUA": 281,
-  "NOAA-21": 267,
+  "NOAA-21": 266,
   "METOP-C": 55,
   "METOP-B": 16
  },
@@ -325,18 +325,18 @@
    "inicio": "2026-12-04T05:14:00Z",
    "fim": "2026-12-04T05:16:00Z",
    "resolucao_km": 0.375,
-   "deteccoes_na_area": 14
+   "deteccoes_na_area": 13
   },
   {
    "satelite": "NOAA-20",
    "sensor": "VIIRS",
-   "inicio": "2026-12-04T06:11:00Z",
+   "inicio": "2026-12-04T06:12:00Z",
    "fim": "2026-12-04T06:12:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-04T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-04T14:20:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -422,7 +422,7 @@
   "FIRMS MODIS_NRT": "ok (810 detecções)",
   "FIRMS VIIRS_NOAA20_NRT": "ok (7279 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3713 detecções)",
-  "GOES-19 nuvens": "ok (55 imagens)"
+  "GOES-19 nuvens": "ok (56 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

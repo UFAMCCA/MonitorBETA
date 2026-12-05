@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-03T05:50:21Z",
-    "pct": 99.9
-   },
-   {
-    "hora": "2026-12-03T08:50:21Z",
-    "pct": 97.5
-   },
-   {
-    "hora": "2026-12-03T11:50:21Z",
-    "pct": 91.3
-   },
-   {
     "hora": "2026-12-03T14:50:21Z",
     "pct": 92.7
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-05T05:50:21Z",
     "pct": 92.7
+   },
+   {
+    "hora": "2026-12-05T08:50:21Z",
+    "pct": 95.1
+   },
+   {
+    "hora": "2026-12-05T11:50:21Z",
+    "pct": 93.4
+   },
+   {
+    "hora": "2026-12-05T14:50:21Z",
+    "pct": 92.7
    }
   ],
-  "media_48h": 90.9,
+  "media_48h": 90.4,
   "cego_48h_pct": 75.5,
-  "extintos": 349,
-  "extintos_incertos": 347,
+  "extintos": 354,
+  "extintos_incertos": 351,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 1
  },
- "gerado_em": "2026-12-05T08:08:42Z",
+ "gerado_em": "2026-12-05T16:06:39Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,19 +146,19 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-03T08:08:42Z",
- "eventos_ativos": 84,
- "eventos_extintos": 349,
+ "janela_inicio": "2026-12-03T16:06:39Z",
+ "eventos_ativos": 79,
+ "eventos_extintos": 354,
  "eventos_total": 433,
- "deteccoes_total": 2061,
- "deteccoes_ativas": 853,
+ "deteccoes_total": 2028,
+ "deteccoes_ativas": 657,
  "por_municipio": {
   "Santarém (PA)": 115,
   "Monte Alegre (PA)": 63,
   "Alenquer (PA)": 51,
-  "Uruará (PA)": 43,
+  "Uruará (PA)": 44,
   "Juruti (PA)": 26,
-  "Placas (PA)": 22,
+  "Placas (PA)": 21,
   "Aveiro (PA)": 21,
   "Rurópolis (PA)": 16,
   "Altamira (PA)": 13,
@@ -177,12 +177,12 @@
   "Boa Vista do Ramos": 1
  },
  "ativos_por_municipio": {
-  "Santarém (PA)": 29,
-  "Monte Alegre (PA)": 24,
+  "Santarém (PA)": 27,
+  "Monte Alegre (PA)": 23,
   "Alenquer (PA)": 18,
-  "Altamira (PA)": 4,
-  "Uruará (PA)": 3,
+  "Altamira (PA)": 3,
   "Trairão (PA)": 2,
+  "Uruará (PA)": 2,
   "Itaituba (PA)": 1,
   "Nhamundá": 1,
   "Rurópolis (PA)": 1,
@@ -191,7 +191,7 @@
  "por_satelite": {
   "NOAA-20": 587,
   "NOAA-21": 569,
-  "GOES-19": 506,
+  "GOES-19": 473,
   "AQUA": 280,
   "METOP-C": 66,
   "METOP-B": 53
@@ -328,13 +328,13 @@
   {
    "satelite": "NOAA-20",
    "sensor": "VIIRS",
-   "inicio": "2026-12-05T05:53:00Z",
-   "fim": "2026-12-05T05:55:00Z",
+   "inicio": "2026-12-05T05:52:00Z",
+   "fim": "2026-12-05T05:57:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 22
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-05T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-05T08:30:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -418,7 +418,7 @@
   "INPE_10min": "ok (305 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (637 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (3915 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (3923 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3472 detecções)",
   "GOES-19 nuvens": "ok (50 imagens)"
  },

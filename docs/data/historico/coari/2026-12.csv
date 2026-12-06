@@ -25,3 +25,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-03T05:37:00Z,NOAA-21,-9.6476,-67.1946,Lábrea,4.11,nominal,0.44,0.38,noite,FIRMS+INPE
 2026-12-04T17:13:00Z,NOAA-20,1.1752,-64.4127,Barcelos,1.76,nominal,0.37,0.58,dia,FIRMS+INPE
 2026-12-05T04:57:00Z,NOAA-21,-7.9007,-61.5233,Manicoré,0.91,nominal,0.51,0.5,noite,FIRMS
+2026-12-06T17:15:00Z,NOAA-21,-7.6764,-61.0593,Novo Aripuanã,8.58,nominal,0.53,0.42,dia,FIRMS+INPE
+2026-12-06T17:15:00Z,NOAA-21,-7.6740,-61.0578,Novo Aripuanã,7.03,nominal,0.53,0.42,dia,FIRMS

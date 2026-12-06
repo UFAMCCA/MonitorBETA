@@ -32,3 +32,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-06T05:37:00Z,NOAA-20,-9.0578,-63.2391,Itapuã do Oeste (RO),1.33,nominal,0.39,0.36,noite,FIRMS+INPE
 2026-12-06T05:37:00Z,NOAA-20,-9.0567,-63.2461,Itapuã do Oeste (RO),0.51,nominal,0.39,0.36,noite,FIRMS
 2026-12-06T05:37:00Z,NOAA-20,-8.6033,-63.2123,Candeias do Jamari (RO),0.95,nominal,0.39,0.36,noite,FIRMS+INPE
+2026-12-06T17:15:00Z,NOAA-21,-7.6764,-61.0593,Novo Aripuanã,8.58,nominal,0.53,0.42,dia,FIRMS+INPE
+2026-12-06T17:15:00Z,NOAA-21,-7.6740,-61.0578,Novo Aripuanã,7.03,nominal,0.53,0.42,dia,FIRMS
+2026-12-06T18:15:00Z,NOAA-20,-8.5625,-63.8664,Porto Velho (RO),4.11,nominal,0.4,0.44,dia,FIRMS+INPE

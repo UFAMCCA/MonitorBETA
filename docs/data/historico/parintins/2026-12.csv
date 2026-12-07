@@ -10501,3 +10501,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-07T07:30:00Z,GOES-19,-1.8973,-54.6108,Alenquer (PA),52.2,,2.2,2.2,noite,INPE
 2026-12-07T07:40:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),62.1,,2.2,2.2,noite,INPE
 2026-12-07T07:40:00Z,GOES-19,-1.8973,-54.6108,Alenquer (PA),52.2,,2.2,2.2,noite,INPE
+2026-12-07T07:50:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),55.3,,2.2,2.2,noite,INPE
+2026-12-07T08:00:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),57.6,,2.2,2.2,noite,INPE
+2026-12-07T08:10:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),49.4,,2.2,2.2,noite,INPE
+2026-12-07T08:20:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),62.4,,2.2,2.2,noite,INPE
+2026-12-07T08:20:00Z,GOES-19,-1.8973,-54.6108,Alenquer (PA),51.3,,2.2,2.2,noite,INPE
+2026-12-07T08:30:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),55.0,,2.2,2.2,noite,INPE
+2026-12-07T08:40:00Z,GOES-19,-1.8972,-54.6307,Alenquer (PA),68.7,,2.2,2.2,noite,INPE

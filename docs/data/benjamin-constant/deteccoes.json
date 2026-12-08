@@ -1,1 +1,1 @@
-{"E65e5cbbf9b":[{"satelite":"AQUA","nome_fonte":"AQUA_M-T","sensor":"MODIS","hora":"2026-12-06T19:51:00Z","lat":-5.3489,"lon":-68.38731,"fontes":["FIRMS","INPE"],"municipio":"Jutaí","confianca":"baixa","confianca_bruta":"25","frp_mw":13.41,"brilho_k":302.0,"brilho2_k":282.9,"scan_km":4.05,"track_km":1.87,"pixel_real":true,"periodo":"dia","risco_fogo":0.0,"dias_sem_chuva":0.0,"precipitacao_mm":3.34,"bioma":"Amazônia","id_inpe":"a5e57af4-6df5-3089-8821-0f9d2e8484e8"}]}
+{}

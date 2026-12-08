@@ -27,3 +27,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-05T04:57:00Z,NOAA-21,-7.9007,-61.5233,Manicoré,0.91,nominal,0.51,0.5,noite,FIRMS
 2026-12-06T17:15:00Z,NOAA-21,-7.6764,-61.0593,Novo Aripuanã,8.58,nominal,0.53,0.42,dia,FIRMS+INPE
 2026-12-06T17:15:00Z,NOAA-21,-7.6740,-61.0578,Novo Aripuanã,7.03,nominal,0.53,0.42,dia,FIRMS
+2026-12-08T01:06:00Z,METOP-B,-7.1417,-63.4214,Canutama,,,1.1,1.1,noite,INPE

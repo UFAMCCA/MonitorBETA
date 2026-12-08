@@ -36,3 +36,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-06T17:15:00Z,NOAA-21,-7.6740,-61.0578,Novo Aripuanã,7.03,nominal,0.53,0.42,dia,FIRMS
 2026-12-06T18:15:00Z,NOAA-20,-8.5625,-63.8664,Porto Velho (RO),4.11,nominal,0.4,0.44,dia,FIRMS+INPE
 2026-12-07T17:53:00Z,NOAA-20,-9.7793,-65.2349,Porto Velho (RO),6.46,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-08T01:06:00Z,METOP-B,-7.1417,-63.4214,Canutama,,,1.1,1.1,noite,INPE
+2026-12-08T05:44:00Z,NOAA-21,-9.6438,-65.7479,Porto Velho (RO),0.74,nominal,0.39,0.36,noite,FIRMS
+2026-12-08T05:44:00Z,NOAA-21,-9.4951,-63.1430,Alto Paraíso (RO),0.6,nominal,0.45,0.39,noite,FIRMS
+2026-12-08T05:44:00Z,NOAA-21,-9.4922,-63.1383,Alto Paraíso (RO),1.16,nominal,0.45,0.39,noite,FIRMS

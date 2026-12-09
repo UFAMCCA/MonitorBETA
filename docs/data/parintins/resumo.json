@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-07T05:50:21Z",
-    "pct": 95.1
-   },
-   {
-    "hora": "2026-12-07T08:50:21Z",
-    "pct": 91.9
-   },
-   {
-    "hora": "2026-12-07T11:50:22Z",
-    "pct": 94.1
-   },
-   {
     "hora": "2026-12-07T14:50:20Z",
     "pct": 97.4
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-09T05:50:20Z",
     "pct": 62.7
+   },
+   {
+    "hora": "2026-12-09T08:50:20Z",
+    "pct": 71.7
+   },
+   {
+    "hora": "2026-12-09T11:50:20Z",
+    "pct": 72.9
+   },
+   {
+    "hora": "2026-12-09T14:50:20Z",
+    "pct": 69.3
    }
   ],
-  "media_48h": 89.4,
+  "media_48h": 85.5,
   "cego_48h_pct": 55.7,
   "extintos": 43,
   "extintos_incertos": 42,
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-09T08:08:48Z",
+ "gerado_em": "2026-12-09T16:06:40Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,11 +146,11 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-07T08:08:48Z",
+ "janela_inicio": "2026-12-07T16:06:40Z",
  "eventos_ativos": 8,
  "eventos_extintos": 43,
  "eventos_total": 51,
- "deteccoes_total": 128,
+ "deteccoes_total": 123,
  "deteccoes_ativas": 26,
  "por_municipio": {
   "Alenquer (PA)": 14,
@@ -172,7 +172,7 @@
  "por_satelite": {
   "NOAA-21": 89,
   "NOAA-20": 28,
-  "GOES-19": 8,
+  "GOES-19": 3,
   "METOP-C": 3
  },
  "passagens": [
@@ -313,7 +313,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-09T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-09T08:10:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

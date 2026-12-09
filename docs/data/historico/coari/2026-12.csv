@@ -34,3 +34,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-08T18:19:00Z,NOAA-21,-9.0007,-67.0157,Lábrea,4.65,nominal,0.4,0.45,dia,FIRMS+INPE
 2026-12-08T18:19:00Z,NOAA-21,-9.0001,-67.0120,Lábrea,6.14,nominal,0.41,0.45,dia,FIRMS
 2026-12-08T18:19:00Z,NOAA-21,-7.9227,-63.4453,Humaitá,2.62,nominal,0.37,0.58,dia,FIRMS+INPE
+2026-12-09T05:22:00Z,NOAA-21,-5.1472,-60.3722,Novo Aripuanã,2.28,nominal,0.38,0.36,noite,FIRMS

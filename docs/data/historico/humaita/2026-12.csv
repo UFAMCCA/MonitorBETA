@@ -57,3 +57,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-08T18:19:00Z,NOAA-21,-8.3349,-62.9577,Porto Velho (RO),16.1,nominal,0.39,0.59,dia,FIRMS
 2026-12-08T18:19:00Z,NOAA-21,-8.3316,-62.9590,Porto Velho (RO),5.16,nominal,0.39,0.59,dia,FIRMS
 2026-12-08T18:19:00Z,NOAA-21,-7.9227,-63.4453,Humaitá,2.62,nominal,0.37,0.58,dia,FIRMS+INPE
+2026-12-09T05:22:00Z,NOAA-21,-5.1472,-60.3722,Novo Aripuanã,2.28,nominal,0.38,0.36,noite,FIRMS
+2026-12-09T05:22:00Z,NOAA-21,-9.2164,-63.5312,Candeias do Jamari (RO),1.68,nominal,0.42,0.38,noite,FIRMS

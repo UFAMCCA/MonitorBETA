@@ -92,3 +92,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-10T05:03:00Z,NOAA-21,-7.9071,-61.5115,Manicoré,1.16,nominal,0.4,0.44,noite,FIRMS
 2026-12-10T05:03:00Z,NOAA-21,-7.8283,-61.7063,Manicoré,1.18,nominal,0.42,0.45,noite,FIRMS
 2026-12-10T05:03:00Z,NOAA-21,-7.6751,-61.0584,Novo Aripuanã,1.41,nominal,0.57,0.43,noite,FIRMS
+2026-12-10T06:01:00Z,NOAA-20,-9.1813,-65.5585,Lábrea,0.65,nominal,0.48,0.4,noite,FIRMS+INPE
+2026-12-10T06:01:00Z,NOAA-20,-8.8122,-64.0822,Porto Velho (RO),1.05,nominal,0.38,0.44,noite,FIRMS+INPE
+2026-12-10T06:01:00Z,NOAA-20,-8.8100,-64.0818,Porto Velho (RO),1.03,nominal,0.39,0.44,noite,FIRMS

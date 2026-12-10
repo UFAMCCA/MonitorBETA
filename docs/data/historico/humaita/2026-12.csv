@@ -86,3 +86,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-09T18:00:00Z,NOAA-21,-6.7845,-62.9824,Humaitá,10.6,nominal,0.39,0.44,dia,FIRMS+INPE
 2026-12-09T18:00:00Z,NOAA-21,-6.7839,-62.9789,Humaitá,9.26,nominal,0.39,0.44,dia,FIRMS
 2026-12-09T18:02:00Z,NOAA-21,-5.2099,-60.0738,Novo Aripuanã,4.43,nominal,0.33,0.55,dia,FIRMS+INPE
+2026-12-10T05:03:00Z,NOAA-21,-5.1482,-60.3733,Novo Aripuanã,2.05,nominal,0.57,0.43,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-5.1379,-60.3872,Novo Aripuanã,1.42,nominal,0.57,0.43,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-7.9075,-61.5106,Manicoré,1.21,nominal,0.4,0.45,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-7.9071,-61.5115,Manicoré,1.16,nominal,0.4,0.44,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-7.8283,-61.7063,Manicoré,1.18,nominal,0.42,0.45,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-7.6751,-61.0584,Novo Aripuanã,1.41,nominal,0.57,0.43,noite,FIRMS

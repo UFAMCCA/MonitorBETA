@@ -309,3 +309,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-09T18:02:00Z,NOAA-21,-3.6496,-59.2841,Autazes,8.36,nominal,0.39,0.6,dia,FIRMS+INPE
 2026-12-09T18:02:00Z,NOAA-21,-3.6484,-59.2855,Autazes,7.01,nominal,0.39,0.6,dia,FIRMS
 2026-12-09T18:02:00Z,NOAA-21,-2.1549,-56.3237,Nhamundá,17.58,nominal,0.67,0.74,dia,FIRMS+INPE
+2026-12-10T05:03:00Z,NOAA-21,-2.7380,-58.1904,Silves,1.74,nominal,0.46,0.39,noite,FIRMS
+2026-12-10T05:03:00Z,NOAA-21,-2.1530,-56.3216,Nhamundá,2.25,nominal,0.4,0.37,noite,FIRMS

@@ -401,3 +401,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-10T17:43:00Z,NOAA-21,-2.3705,-57.0545,Parintins,4.72,nominal,0.55,0.51,dia,FIRMS+INPE
 2026-12-10T17:43:00Z,NOAA-21,-2.1391,-56.8076,Nhamundá,9.32,nominal,0.58,0.52,dia,FIRMS+INPE
 2026-12-10T17:43:00Z,NOAA-21,-2.1383,-56.8024,Nhamundá,9.32,nominal,0.58,0.52,dia,FIRMS+INPE
+2026-12-11T04:44:00Z,NOAA-21,-2.7371,-57.5376,Urucurituba,1.4,nominal,0.55,0.51,noite,FIRMS

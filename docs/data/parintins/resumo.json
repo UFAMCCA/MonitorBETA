@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-09T05:50:20Z",
-    "pct": 62.7
-   },
-   {
-    "hora": "2026-12-09T08:50:20Z",
-    "pct": 71.7
-   },
-   {
-    "hora": "2026-12-09T11:50:20Z",
-    "pct": 72.9
-   },
-   {
     "hora": "2026-12-09T14:50:20Z",
     "pct": 69.3
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-11T05:50:20Z",
     "pct": 75.3
+   },
+   {
+    "hora": "2026-12-11T08:50:20Z",
+    "pct": 73.6
+   },
+   {
+    "hora": "2026-12-11T11:50:20Z",
+    "pct": 73.7
+   },
+   {
+    "hora": "2026-12-11T14:50:20Z",
+    "pct": 92.5
    }
   ],
-  "media_48h": 47.9,
+  "media_48h": 49.8,
   "cego_48h_pct": 7.0,
-  "extintos": 224,
-  "extintos_incertos": 204,
+  "extintos": 226,
+  "extintos_incertos": 206,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -130,12 +130,12 @@
  "ativos_perto_do_sensor": {
   "25": 0,
   "50": 1,
-  "100": 2
+  "100": 1
  },
- "gerado_em": "2026-12-11T08:08:42Z",
+ "gerado_em": "2026-12-11T16:06:40Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-09T08:08:42Z",
- "eventos_ativos": 8,
- "eventos_extintos": 224,
+ "janela_inicio": "2026-12-09T16:06:40Z",
+ "eventos_ativos": 6,
+ "eventos_extintos": 226,
  "eventos_total": 232,
- "deteccoes_total": 691,
- "deteccoes_ativas": 95,
+ "deteccoes_total": 692,
+ "deteccoes_ativas": 24,
  "por_municipio": {
   "Uruará (PA)": 34,
   "Santarém (PA)": 30,
@@ -180,17 +180,15 @@
   "Belterra (PA)": 1
  },
  "ativos_por_municipio": {
-  "Santarém (PA)": 2,
-  "Monte Alegre (PA)": 2,
+  "Santarém (PA)": 3,
   "Juruti (PA)": 1,
-  "Faro (PA)": 1,
   "Oriximiná (PA)": 1,
   "Alenquer (PA)": 1
  },
  "por_satelite": {
   "NOAA-21": 303,
+  "GOES-19": 155,
   "NOAA-20": 154,
-  "GOES-19": 154,
   "METOP-B": 57,
   "METOP-C": 17,
   "AQUA": 6
@@ -343,13 +341,13 @@
   {
    "satelite": "NOAA-21",
    "sensor": "VIIRS",
-   "inicio": "2026-12-11T06:23:00Z",
-   "fim": "2026-12-11T06:23:00Z",
+   "inicio": "2026-12-11T06:24:00Z",
+   "fim": "2026-12-11T06:24:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-11T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-11T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

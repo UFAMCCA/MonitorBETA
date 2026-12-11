@@ -11322,3 +11322,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-11T05:42:00Z,NOAA-20,-1.1803,-54.2073,Monte Alegre (PA),1.02,nominal,0.33,0.55,noite,FIRMS
 2026-12-11T05:42:00Z,NOAA-20,-1.1766,-54.1977,Monte Alegre (PA),0.49,nominal,0.33,0.55,noite,FIRMS
 2026-12-11T05:42:00Z,NOAA-20,-1.1762,-54.2006,Monte Alegre (PA),0.49,nominal,0.33,0.55,noite,FIRMS
+2026-12-11T14:50:00Z,GOES-19,-2.2278,-54.4855,Santarém (PA),82.0,,2.2,2.2,dia,INPE

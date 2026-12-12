@@ -457,3 +457,20 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-11T19:44:00Z,AQUA,-2.3375,-57.0902,Nhamundá,23.22,alta,1.01,1.0,dia,FIRMS+INPE
 2026-12-11T19:44:00Z,AQUA,-2.3363,-57.0814,Nhamundá,23.94,alta,1.01,1.0,dia,FIRMS
 2026-12-11T19:44:00Z,AQUA,-1.8386,-60.3002,Presidente Figueiredo,8.03,nominal,1.2,1.09,dia,FIRMS+INPE
+2026-12-11T23:40:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,59.7,,2.2,2.2,noite,INPE
+2026-12-11T23:40:00Z,GOES-19,-2.7334,-57.5300,Urucurituba,45.8,,2.2,2.2,noite,INPE
+2026-12-11T23:50:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,52.8,,2.2,2.2,noite,INPE
+2026-12-12T00:10:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,49.9,,2.2,2.2,noite,INPE
+2026-12-12T00:30:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,44.8,,2.2,2.2,noite,INPE
+2026-12-12T00:50:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,52.9,,2.2,2.2,noite,INPE
+2026-12-12T01:00:00Z,GOES-19,-2.7333,-57.5494,Urucurituba,47.8,,2.2,2.2,noite,INPE
+2026-12-12T05:22:00Z,NOAA-20,-2.3934,-57.1926,Parintins,1.8,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-2.3901,-57.1921,Parintins,1.36,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-2.3626,-57.0842,Parintins,0.91,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-2.3599,-57.0802,Parintins,1.05,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-2.3565,-57.0797,Parintins,1.05,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-1.3872,-60.3071,Presidente Figueiredo,2.26,nominal,0.43,0.38,noite,FIRMS
+2026-12-12T05:22:00Z,NOAA-20,-2.6037,-56.6113,Parintins,2.09,nominal,0.4,0.37,noite,FIRMS
+2026-12-12T05:25:00Z,NOAA-20,-2.7301,-57.5362,Urucurituba,1.33,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:25:00Z,NOAA-20,-2.7268,-57.5356,Urucurituba,1.33,nominal,0.39,0.36,noite,FIRMS
+2026-12-12T05:25:00Z,NOAA-20,-2.7263,-57.5391,Urucurituba,1.33,nominal,0.39,0.36,noite,FIRMS

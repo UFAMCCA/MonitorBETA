@@ -162,3 +162,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-13T01:24:00Z,METOP-C,-9.6411,-63.2508,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
 2026-12-13T01:24:00Z,METOP-C,-9.6431,-63.2602,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
 2026-12-13T05:50:00Z,NOAA-21,-9.6422,-63.2610,Alto Paraíso (RO),1.22,nominal,0.54,0.42,noite,FIRMS
+2026-12-13T16:45:00Z,NOAA-21,-7.3213,-59.8221,Apuí,3.37,nominal,0.5,0.66,dia,FIRMS+INPE
+2026-12-13T16:45:00Z,NOAA-21,-7.3181,-59.8222,Apuí,7.18,nominal,0.5,0.66,dia,FIRMS
+2026-12-13T17:41:00Z,NOAA-20,-7.5091,-63.9735,Canutama,5.92,baixa,0.44,0.38,dia,FIRMS+INPE
+2026-12-13T17:43:00Z,NOAA-20,-11.8085,-64.9855,Guajará-Mirim (RO),6.9,nominal,0.55,0.43,dia,FIRMS+INPE

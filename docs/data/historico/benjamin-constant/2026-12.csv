@@ -7,3 +7,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-12T18:04:00Z,NOAA-20,-0.3742,-66.5242,São Gabriel da Cachoeira,6.3,nominal,0.4,0.37,dia,FIRMS+INPE
 2026-12-12T20:25:00Z,AQUA,-0.3736,-66.5307,São Gabriel da Cachoeira,11.01,nominal,1.03,1.01,dia,FIRMS
 2026-12-12T20:25:00Z,AQUA,-0.3723,-66.5217,São Gabriel da Cachoeira,9.03,baixa,1.03,1.01,dia,FIRMS
+2026-12-13T17:43:00Z,NOAA-20,-1.8669,-66.6258,Japurá,18.35,nominal,0.51,0.41,dia,FIRMS+INPE

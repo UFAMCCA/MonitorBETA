@@ -5,6 +5,12 @@
   "nivel": "alto",
   "passagens_viirs": [
    {
+    "passagem": "2026-12-13T06:08:00Z",
+    "imagem": "2026-12-13T06:00:21Z",
+    "pct": 80.9,
+    "periodo": "noite"
+   },
+   {
     "passagem": "2026-12-12T18:08:00Z",
     "imagem": "2026-12-12T18:00:20Z",
     "pct": 80.0,
@@ -21,27 +27,9 @@
     "imagem": "2026-12-11T18:00:20Z",
     "pct": 73.9,
     "periodo": "dia"
-   },
-   {
-    "passagem": "2026-12-11T06:08:00Z",
-    "imagem": "2026-12-11T06:00:20Z",
-    "pct": 94.8,
-    "periodo": "noite"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-12-10T20:50:20Z",
-    "pct": 90.8
-   },
-   {
-    "hora": "2026-12-10T23:50:20Z",
-    "pct": 91.3
-   },
-   {
-    "hora": "2026-12-11T02:50:20Z",
-    "pct": 96.8
-   },
    {
     "hora": "2026-12-11T05:50:20Z",
     "pct": 94.8
@@ -97,10 +85,22 @@
    {
     "hora": "2026-12-12T20:50:20Z",
     "pct": 80.7
+   },
+   {
+    "hora": "2026-12-12T23:50:20Z",
+    "pct": 81.3
+   },
+   {
+    "hora": "2026-12-13T02:50:20Z",
+    "pct": 80.0
+   },
+   {
+    "hora": "2026-12-13T05:50:21Z",
+    "pct": 79.8
    }
   ],
-  "media_48h": 84.9,
-  "cego_48h_pct": 46.1,
+  "media_48h": 82.7,
+  "cego_48h_pct": 39.9,
   "extintos": 2,
   "extintos_incertos": 1,
   "camada": {
@@ -111,7 +111,7 @@
     -65.2509,
     2.2466
    ],
-   "passagem": "2026-12-12T18:08:00Z"
+   "passagem": "2026-12-13T06:08:00Z"
   }
  },
  "regiao": {
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-12T22:07:24Z",
+ "gerado_em": "2026-12-13T08:08:45Z",
  "dados_de_teste": false,
- "atualizacao": "18h",
- "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
+ "atualizacao": "04h",
+ "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,7 +146,7 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-10T22:07:24Z",
+ "janela_inicio": "2026-12-11T08:08:45Z",
  "eventos_ativos": 1,
  "eventos_extintos": 2,
  "eventos_total": 3,
@@ -235,6 +235,14 @@
    "fim": "2026-12-12T20:25:00Z",
    "resolucao_km": 1.0,
    "deteccoes_na_area": 2
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-13T05:46:00Z",
+   "fim": "2026-12-13T05:50:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
   }
  ],
  "goes_ultima_deteccao_regional": "2026-12-12T03:30:00Z",
@@ -320,10 +328,10 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (553 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (3546 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (4409 detecções)",
-  "GOES-19 nuvens": "ok (57 imagens)"
+  "FIRMS MODIS_NRT": "ok (414 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (3806 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (3147 detecções)",
+  "GOES-19 nuvens": "ok (56 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

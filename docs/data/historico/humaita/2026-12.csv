@@ -157,3 +157,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-12T18:45:00Z,NOAA-21,-9.1271,-65.8052,Lábrea,9.62,nominal,0.65,0.73,dia,FIRMS
 2026-12-12T18:45:00Z,NOAA-21,-9.1260,-65.7994,Lábrea,11.09,nominal,0.65,0.73,dia,FIRMS
 2026-12-12T20:23:00Z,AQUA,-8.7415,-63.7782,Porto Velho (RO),5.05,nominal,1.1,1.05,dia,FIRMS
+2026-12-13T01:02:00Z,METOP-B,-9.6457,-63.2607,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
+2026-12-13T01:02:00Z,METOP-B,-9.6472,-63.2676,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
+2026-12-13T01:24:00Z,METOP-C,-9.6411,-63.2508,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
+2026-12-13T01:24:00Z,METOP-C,-9.6431,-63.2602,Alto Paraíso (RO),,,1.1,1.1,noite,INPE
+2026-12-13T05:50:00Z,NOAA-21,-9.6422,-63.2610,Alto Paraíso (RO),1.22,nominal,0.54,0.42,noite,FIRMS

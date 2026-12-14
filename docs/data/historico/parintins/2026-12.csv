@@ -13872,3 +13872,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-14T05:29:00Z,NOAA-21,-1.1951,-55.0498,Alenquer (PA),2.17,nominal,0.46,0.47,noite,FIRMS
 2026-12-14T05:29:00Z,NOAA-21,-1.1945,-55.0537,Alenquer (PA),2.17,nominal,0.46,0.47,noite,FIRMS
 2026-12-14T05:29:00Z,NOAA-21,-1.1927,-55.0517,Alenquer (PA),1.6,nominal,0.46,0.47,noite,FIRMS
+2026-12-14T13:40:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,74.8,,2.2,2.2,dia,INPE
+2026-12-14T14:30:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,69.9,,2.2,2.2,dia,INPE
+2026-12-14T14:40:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,68.1,,2.2,2.2,dia,INPE
+2026-12-14T15:10:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,61.0,,2.2,2.2,dia,INPE
+2026-12-14T15:20:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,59.8,,2.2,2.2,dia,INPE
+2026-12-14T15:20:00Z,GOES-19,-2.2436,-55.5392,Santarém (PA),58.9,,2.2,2.2,dia,INPE

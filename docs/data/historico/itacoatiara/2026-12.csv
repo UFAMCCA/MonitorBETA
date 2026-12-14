@@ -742,3 +742,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-14T05:29:00Z,NOAA-21,-3.6511,-57.6332,Maués,3.23,nominal,0.51,0.41,noite,FIRMS
 2026-12-14T05:29:00Z,NOAA-21,-2.9558,-60.0142,Manaus,2.04,nominal,0.4,0.37,noite,FIRMS
 2026-12-14T05:29:00Z,NOAA-21,-1.3874,-60.3064,Presidente Figueiredo,1.41,nominal,0.39,0.36,noite,FIRMS
+2026-12-14T13:40:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,74.8,,2.2,2.2,dia,INPE
+2026-12-14T14:30:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,69.9,,2.2,2.2,dia,INPE
+2026-12-14T14:40:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,68.1,,2.2,2.2,dia,INPE
+2026-12-14T15:10:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,61.0,,2.2,2.2,dia,INPE
+2026-12-14T15:20:00Z,GOES-19,-2.0590,-56.2125,Nhamundá,59.8,,2.2,2.2,dia,INPE

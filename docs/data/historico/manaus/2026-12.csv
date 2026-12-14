@@ -138,6 +138,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-13T16:45:00Z,NOAA-21,-3.0987,-59.0832,Itacoatiara,4.48,nominal,0.38,0.59,dia,FIRMS+INPE
 2026-12-13T16:45:00Z,NOAA-21,-2.6213,-59.7813,Rio Preto da Eva,8.17,nominal,0.42,0.61,dia,FIRMS+INPE
 2026-12-13T16:45:00Z,NOAA-21,-2.6201,-59.7821,Rio Preto da Eva,3.53,nominal,0.42,0.61,dia,FIRMS
+2026-12-13T16:50:00Z,GOES-19,-3.7166,-59.3431,Autazes,107.2,,2.2,2.2,dia,INPE
 2026-12-13T17:43:00Z,NOAA-20,-3.9437,-59.7258,Autazes,6.4,nominal,0.43,0.38,dia,FIRMS+INPE
 2026-12-13T17:43:00Z,NOAA-20,-3.8460,-60.2717,Careiro,4.33,nominal,0.41,0.37,dia,FIRMS+INPE
 2026-12-13T17:43:00Z,NOAA-20,-3.7849,-60.2620,Careiro,13.09,nominal,0.41,0.37,dia,FIRMS+INPE
@@ -180,3 +181,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-13T17:43:00Z,NOAA-20,-1.6656,-59.9903,Presidente Figueiredo,3.61,nominal,0.44,0.38,dia,FIRMS+INPE
 2026-12-13T17:43:00Z,NOAA-20,-1.6364,-60.3641,Presidente Figueiredo,28.94,nominal,0.43,0.38,dia,FIRMS+INPE
 2026-12-13T17:43:00Z,NOAA-20,-1.5461,-60.1801,Presidente Figueiredo,16.66,nominal,0.43,0.38,dia,FIRMS+INPE
+2026-12-14T05:29:00Z,NOAA-21,-3.7163,-59.3548,Autazes,1.13,nominal,0.43,0.38,noite,FIRMS
+2026-12-14T05:29:00Z,NOAA-21,-3.7157,-59.3586,Autazes,0.76,nominal,0.43,0.38,noite,FIRMS
+2026-12-14T05:29:00Z,NOAA-21,-2.9558,-60.0142,Manaus,2.04,nominal,0.4,0.37,noite,FIRMS
+2026-12-14T05:29:00Z,NOAA-21,-1.3874,-60.3064,Presidente Figueiredo,1.41,nominal,0.39,0.36,noite,FIRMS

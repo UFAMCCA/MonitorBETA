@@ -185,3 +185,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-15T06:09:00Z,NOAA-20,-9.2348,-65.4597,Lábrea,4.71,nominal,0.4,0.44,noite,FIRMS+INPE
 2026-12-15T06:09:00Z,NOAA-20,-9.2342,-65.4633,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS+INPE
 2026-12-15T06:09:00Z,NOAA-20,-9.2302,-65.4627,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS
+2026-12-15T17:45:00Z,NOAA-21,-11.1978,-65.0486,Guajará-Mirim (RO),3.87,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-15T17:45:00Z,NOAA-21,-11.1945,-65.0491,Guajará-Mirim (RO),4.22,nominal,0.4,0.37,dia,FIRMS
+2026-12-15T18:45:00Z,NOAA-20,-10.8569,-65.1183,Guajará-Mirim (RO),6.95,nominal,0.5,0.66,dia,FIRMS

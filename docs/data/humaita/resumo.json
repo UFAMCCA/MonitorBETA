@@ -5,6 +5,12 @@
   "nivel": "alto",
   "passagens_viirs": [
    {
+    "passagem": "2026-12-15T17:41:00Z",
+    "imagem": "2026-12-15T17:40:21Z",
+    "pct": 95.4,
+    "periodo": "dia"
+   },
+   {
     "passagem": "2026-12-15T05:41:00Z",
     "imagem": "2026-12-15T05:40:21Z",
     "pct": 97.6,
@@ -21,23 +27,9 @@
     "imagem": "2026-12-14T05:40:21Z",
     "pct": 97.1,
     "periodo": "noite"
-   },
-   {
-    "passagem": "2026-12-13T17:41:00Z",
-    "imagem": "2026-12-13T17:40:20Z",
-    "pct": 87.4,
-    "periodo": "dia"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-12-13T14:50:21Z",
-    "pct": 86.8
-   },
-   {
-    "hora": "2026-12-13T17:50:20Z",
-    "pct": 87.6
-   },
    {
     "hora": "2026-12-13T20:50:20Z",
     "pct": 92.9
@@ -97,12 +89,20 @@
    {
     "hora": "2026-12-15T14:50:21Z",
     "pct": 93.5
+   },
+   {
+    "hora": "2026-12-15T17:50:21Z",
+    "pct": 95.4
+   },
+   {
+    "hora": "2026-12-15T20:50:21Z",
+    "pct": 95.4
    }
   ],
-  "media_48h": 87.9,
-  "cego_48h_pct": 53.1,
-  "extintos": 15,
-  "extintos_incertos": 15,
+  "media_48h": 88.9,
+  "cego_48h_pct": 57.9,
+  "extintos": 13,
+  "extintos_incertos": 13,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -111,7 +111,7 @@
     -58.1366,
     -4.5227
    ],
-   "passagem": "2026-12-15T05:41:00Z"
+   "passagem": "2026-12-15T17:41:00Z"
   }
  },
  "regiao": {
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-15T16:06:38Z",
+ "gerado_em": "2026-12-15T22:07:29Z",
  "dados_de_teste": false,
- "atualizacao": "12h",
- "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
+ "atualizacao": "18h",
+ "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,63 +146,30 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-13T16:06:38Z",
- "eventos_ativos": 1,
- "eventos_extintos": 15,
- "eventos_total": 16,
- "deteccoes_total": 23,
- "deteccoes_ativas": 4,
+ "janela_inicio": "2026-12-13T22:07:29Z",
+ "eventos_ativos": 2,
+ "eventos_extintos": 13,
+ "eventos_total": 15,
+ "deteccoes_total": 22,
+ "deteccoes_ativas": 3,
  "por_municipio": {
   "Lábrea": 5,
-  "Apuí": 3,
+  "Guajará-Mirim (RO)": 3,
   "Manicoré": 2,
-  "Guajará-Mirim (RO)": 2,
+  "Apuí": 2,
   "Nova Mamoré (RO)": 1,
   "Porto Velho (RO)": 1,
-  "Tapauá": 1,
-  "Canutama": 1
+  "Tapauá": 1
  },
  "ativos_por_municipio": {
-  "Lábrea": 1
+  "Guajará-Mirim (RO)": 2
  },
  "por_satelite": {
-  "NOAA-20": 13,
+  "NOAA-20": 12,
   "NOAA-21": 9,
   "AQUA": 1
  },
  "passagens": [
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-13T16:43:00Z",
-   "fim": "2026-12-13T16:45:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 2
-  },
-  {
-   "satelite": "NOAA-20",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-13T17:41:00Z",
-   "fim": "2026-12-13T17:43:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 2
-  },
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-13T18:23:00Z",
-   "fim": "2026-12-13T18:23:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 0
-  },
-  {
-   "satelite": "AQUA",
-   "sensor": "MODIS",
-   "inicio": "2026-12-13T19:19:00Z",
-   "fim": "2026-12-13T19:19:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 0
-  },
   {
    "satelite": "METOP-B",
    "sensor": "AVHRR",
@@ -282,9 +249,33 @@
    "fim": "2026-12-15T06:09:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 4
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-15T17:04:00Z",
+   "fim": "2026-12-15T17:06:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-15T17:45:00Z",
+   "fim": "2026-12-15T17:49:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 2
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-15T18:45:00Z",
+   "fim": "2026-12-15T18:45:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 1
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-15T08:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-15T20:50:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -367,9 +358,9 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (816 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4524 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (3022 detecções)",
+  "FIRMS MODIS_NRT": "ok (950 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (5564 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (3733 detecções)",
   "GOES-19 nuvens": "ok (52 imagens)"
  },
  "temperatura_superficie": {

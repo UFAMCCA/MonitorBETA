@@ -181,3 +181,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-14T18:06:00Z,NOAA-21,-9.2154,-65.9239,Lábrea,9.71,nominal,0.46,0.39,dia,FIRMS+INPE
 2026-12-14T18:06:00Z,NOAA-21,-8.2014,-62.8892,Porto Velho (RO),6.54,nominal,0.48,0.48,dia,FIRMS+INPE
 2026-12-14T19:59:00Z,AQUA,-5.9389,-61.4179,Manicoré,5.58,nominal,1.02,1.01,dia,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2388,-65.4603,Lábrea,1.71,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2348,-65.4597,Lábrea,4.71,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2342,-65.4633,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2302,-65.4627,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS

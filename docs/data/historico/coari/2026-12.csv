@@ -225,3 +225,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-14T19:59:00Z,AQUA,-3.1526,-60.5769,Manacapuru,4.89,nominal,1.01,1.01,dia,FIRMS+INPE
 2026-12-14T19:59:00Z,AQUA,-2.2396,-60.0809,Manaus,9.86,nominal,1.05,1.02,dia,FIRMS+INPE
 2026-12-15T05:10:00Z,NOAA-21,-2.2356,-60.0788,Manaus,1.35,nominal,0.48,0.4,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2388,-65.4603,Lábrea,1.71,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2348,-65.4597,Lábrea,4.71,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2342,-65.4633,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS+INPE
+2026-12-15T06:09:00Z,NOAA-20,-9.2302,-65.4627,Lábrea,2.47,nominal,0.4,0.44,noite,FIRMS
+2026-12-15T14:30:00Z,GOES-19,-2.2344,-60.0752,Manaus,94.4,,2.2,2.2,dia,INPE

@@ -14973,3 +14973,12 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-15T05:10:00Z,NOAA-21,-1.1943,-55.0388,Alenquer (PA),5.1,nominal,0.4,0.37,noite,FIRMS+INPE
 2026-12-15T05:10:00Z,NOAA-21,-1.1938,-55.0423,Alenquer (PA),2.35,nominal,0.4,0.37,noite,FIRMS
 2026-12-15T05:10:00Z,NOAA-21,-1.1155,-54.1053,Monte Alegre (PA),2.5,nominal,0.42,0.38,noite,FIRMS+INPE
+2026-12-15T06:07:00Z,NOAA-20,-1.5706,-60.3469,Presidente Figueiredo,0.91,nominal,0.34,0.56,noite,FIRMS+INPE
+2026-12-15T06:07:00Z,NOAA-20,-1.5701,-60.3499,Presidente Figueiredo,0.91,nominal,0.34,0.56,noite,FIRMS
+2026-12-15T14:10:00Z,GOES-19,-1.7497,-55.0709,Alenquer (PA),62.8,,2.2,2.2,dia,INPE
+2026-12-15T14:20:00Z,GOES-19,-2.5025,-54.7001,Santarém (PA),66.2,,2.2,2.2,dia,INPE
+2026-12-15T14:20:00Z,GOES-19,-2.5025,-54.6801,Santarém (PA),63.1,,2.2,2.2,dia,INPE
+2026-12-15T14:50:00Z,GOES-19,-2.5025,-54.7001,Santarém (PA),116.0,,2.2,2.2,dia,INPE
+2026-12-15T14:50:00Z,GOES-19,-2.5025,-54.6801,Santarém (PA),120.3,,2.2,2.2,dia,INPE
+2026-12-15T15:00:00Z,GOES-19,-2.2253,-55.5395,Santarém (PA),61.2,,2.2,2.2,dia,INPE
+2026-12-15T15:10:00Z,GOES-19,-2.2253,-55.5395,Santarém (PA),63.6,,2.2,2.2,dia,INPE

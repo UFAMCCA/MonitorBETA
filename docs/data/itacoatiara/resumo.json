@@ -31,10 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-14T11:50:21Z",
-    "pct": 50.4
-   },
-   {
     "hora": "2026-12-14T14:50:21Z",
     "pct": 48.6
    },
@@ -97,12 +93,16 @@
    {
     "hora": "2026-12-16T11:50:21Z",
     "pct": 67.2
+   },
+   {
+    "hora": "2026-12-16T14:50:21Z",
+    "pct": 68.0
    }
   ],
-  "media_48h": 61.6,
+  "media_48h": 62.7,
   "cego_48h_pct": 20.8,
-  "extintos": 146,
-  "extintos_incertos": 109,
+  "extintos": 149,
+  "extintos_incertos": 112,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -132,7 +132,7 @@
   "50": 0,
   "100": 1
  },
- "gerado_em": "2026-12-16T12:30:30Z",
+ "gerado_em": "2026-12-16T16:06:39Z",
  "dados_de_teste": false,
  "atualizacao": "12h",
  "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-14T12:30:30Z",
- "eventos_ativos": 6,
- "eventos_extintos": 146,
+ "janela_inicio": "2026-12-14T16:06:39Z",
+ "eventos_ativos": 3,
+ "eventos_extintos": 149,
  "eventos_total": 152,
- "deteccoes_total": 487,
- "deteccoes_ativas": 169,
+ "deteccoes_total": 501,
+ "deteccoes_ativas": 154,
  "por_municipio": {
   "Parintins": 29,
   "Barreirinha": 16,
@@ -171,13 +171,11 @@
   "Manaus": 1
  },
  "ativos_por_municipio": {
-  "Parintins": 3,
-  "Rio Preto da Eva": 1,
-  "Urucurituba": 1,
-  "Nhamundá": 1
+  "Parintins": 2,
+  "Urucurituba": 1
  },
  "por_satelite": {
-  "GOES-19": 177,
+  "GOES-19": 191,
   "NOAA-20": 138,
   "NOAA-21": 134,
   "AQUA": 27,
@@ -298,7 +296,7 @@
    "deteccoes_na_area": 1
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-16T02:50:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-16T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

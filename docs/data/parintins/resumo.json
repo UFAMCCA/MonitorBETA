@@ -31,10 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-14T11:50:21Z",
-    "pct": 59.7
-   },
-   {
     "hora": "2026-12-14T14:50:21Z",
     "pct": 65.2
    },
@@ -97,12 +93,16 @@
    {
     "hora": "2026-12-16T11:50:21Z",
     "pct": 58.4
+   },
+   {
+    "hora": "2026-12-16T14:50:21Z",
+    "pct": 73.3
    }
   ],
-  "media_48h": 64.0,
+  "media_48h": 64.8,
   "cego_48h_pct": 35.4,
-  "extintos": 438,
-  "extintos_incertos": 399,
+  "extintos": 446,
+  "extintos_incertos": 407,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -128,11 +128,11 @@
   "fonte": "API PurpleAir"
  },
  "ativos_perto_do_sensor": {
-  "25": 0,
+  "25": 1,
   "50": 3,
-  "100": 6
+  "100": 7
  },
- "gerado_em": "2026-12-16T12:30:30Z",
+ "gerado_em": "2026-12-16T16:06:39Z",
  "dados_de_teste": false,
  "atualizacao": "12h",
  "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
@@ -146,27 +146,27 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-14T12:30:30Z",
- "eventos_ativos": 94,
- "eventos_extintos": 438,
- "eventos_total": 532,
- "deteccoes_total": 2063,
- "deteccoes_ativas": 512,
+ "janela_inicio": "2026-12-14T16:06:39Z",
+ "eventos_ativos": 87,
+ "eventos_extintos": 446,
+ "eventos_total": 533,
+ "deteccoes_total": 2076,
+ "deteccoes_ativas": 368,
  "por_municipio": {
   "Santarém (PA)": 81,
   "Juruti (PA)": 49,
   "Uruará (PA)": 48,
   "Oriximiná (PA)": 36,
-  "Aveiro (PA)": 32,
   "Alenquer (PA)": 32,
+  "Aveiro (PA)": 32,
   "Parintins": 29,
   "Placas (PA)": 24,
   "Rurópolis (PA)": 23,
   "Itaituba (PA)": 23,
   "Altamira (PA)": 17,
+  "Monte Alegre (PA)": 16,
   "Barreirinha": 16,
   "Itacoatiara": 16,
-  "Monte Alegre (PA)": 15,
   "Presidente Figueiredo": 13,
   "Maués": 13,
   "Trairão (PA)": 12,
@@ -183,25 +183,25 @@
   "Faro (PA)": 1
  },
  "ativos_por_municipio": {
-  "Santarém (PA)": 21,
-  "Uruará (PA)": 20,
+  "Santarém (PA)": 20,
+  "Uruará (PA)": 19,
   "Altamira (PA)": 9,
-  "Aveiro (PA)": 8,
-  "Alenquer (PA)": 8,
-  "Placas (PA)": 7,
-  "Rurópolis (PA)": 5,
-  "Juruti (PA)": 4,
-  "Monte Alegre (PA)": 3,
+  "Alenquer (PA)": 7,
+  "Aveiro (PA)": 6,
+  "Placas (PA)": 5,
+  "Monte Alegre (PA)": 4,
+  "Rurópolis (PA)": 4,
+  "Juruti (PA)": 3,
   "Oriximiná (PA)": 3,
   "Belterra (PA)": 3,
-  "Rio Preto da Eva": 1,
-  "Trairão (PA)": 1,
-  "Parintins": 1
+  "Parintins": 2,
+  "Urucurituba": 1,
+  "Trairão (PA)": 1
  },
  "por_satelite": {
   "NOAA-21": 742,
   "NOAA-20": 595,
-  "GOES-19": 488,
+  "GOES-19": 501,
   "METOP-B": 145,
   "METOP-C": 50,
   "AQUA": 43
@@ -344,7 +344,7 @@
    "deteccoes_na_area": 55
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-16T08:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-16T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

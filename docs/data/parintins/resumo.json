@@ -101,8 +101,8 @@
   ],
   "media_48h": 65.6,
   "cego_48h_pct": 34.0,
-  "extintos": 486,
-  "extintos_incertos": 468,
+  "extintos": 485,
+  "extintos_incertos": 467,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -132,7 +132,7 @@
   "50": 5,
   "100": 13
  },
- "gerado_em": "2026-12-16T21:19:03Z",
+ "gerado_em": "2026-12-16T22:07:23Z",
  "dados_de_teste": false,
  "atualizacao": "18h",
  "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
@@ -146,14 +146,14 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-14T21:19:03Z",
+ "janela_inicio": "2026-12-14T22:07:23Z",
  "eventos_ativos": 97,
- "eventos_extintos": 486,
- "eventos_total": 583,
- "deteccoes_total": 2056,
- "deteccoes_ativas": 533,
+ "eventos_extintos": 485,
+ "eventos_total": 582,
+ "deteccoes_total": 2052,
+ "deteccoes_ativas": 538,
  "por_municipio": {
-  "Uruará (PA)": 84,
+  "Uruará (PA)": 83,
   "Santarém (PA)": 80,
   "Rurópolis (PA)": 48,
   "Oriximiná (PA)": 38,
@@ -207,7 +207,7 @@
  "por_satelite": {
   "NOAA-21": 871,
   "NOAA-20": 425,
-  "GOES-19": 415,
+  "GOES-19": 411,
   "AQUA": 150,
   "METOP-B": 145,
   "METOP-C": 50
@@ -350,7 +350,7 @@
    "deteccoes_na_area": 134
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-16T20:50:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-16T21:30:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

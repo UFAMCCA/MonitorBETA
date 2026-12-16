@@ -101,8 +101,8 @@
   ],
   "media_48h": 71.8,
   "cego_48h_pct": 31.2,
-  "extintos": 13,
-  "extintos_incertos": 6,
+  "extintos": 17,
+  "extintos_incertos": 9,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -132,7 +132,7 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-16T21:19:03Z",
+ "gerado_em": "2026-12-16T22:07:23Z",
  "dados_de_teste": false,
  "atualizacao": "18h",
  "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-14T21:19:03Z",
- "eventos_ativos": 4,
- "eventos_extintos": 13,
+ "janela_inicio": "2026-12-14T22:07:23Z",
+ "eventos_ativos": 0,
+ "eventos_extintos": 17,
  "eventos_total": 17,
  "deteccoes_total": 20,
- "deteccoes_ativas": 5,
+ "deteccoes_ativas": 0,
  "por_municipio": {
   "Jutaí": 6,
   "São Gabriel da Cachoeira": 3,
@@ -163,12 +163,7 @@
   "Juruá": 1,
   "Japurá": 1
  },
- "ativos_por_municipio": {
-  "Eirunepé": 1,
-  "São Paulo de Olivença": 1,
-  "São Gabriel da Cachoeira": 1,
-  "Mâncio Lima (AC)": 1
- },
+ "ativos_por_municipio": {},
  "por_satelite": {
   "NOAA-21": 16,
   "NOAA-20": 4
@@ -271,7 +266,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-16T20:50:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-16T21:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

@@ -17,3 +17,14 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-15T17:49:00Z,NOAA-21,-2.0128,-66.3194,Japurá,4.91,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-15T17:49:00Z,NOAA-21,-0.3426,-66.3599,São Gabriel da Cachoeira,2.27,nominal,0.38,0.36,dia,FIRMS+INPE
 2026-12-15T17:49:00Z,NOAA-21,-0.2026,-66.8029,São Gabriel da Cachoeira,1.76,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-16T17:30:00Z,NOAA-21,-3.5620,-69.3928,São Paulo de Olivença,3.47,nominal,0.34,0.56,dia,FIRMS+INPE
+2026-12-16T17:30:00Z,NOAA-21,-3.4082,-68.4842,Amaturá,6.7,nominal,0.59,0.53,dia,FIRMS+INPE
+2026-12-16T17:30:00Z,NOAA-21,-3.0849,-68.0333,Santo Antônio do Içá,4.74,nominal,0.54,0.51,dia,FIRMS+INPE
+2026-12-16T17:30:00Z,NOAA-21,-3.0838,-68.0351,Santo Antônio do Içá,6.57,nominal,0.54,0.51,dia,FIRMS
+2026-12-16T17:30:00Z,NOAA-21,-2.7685,-67.0469,Jutaí,3.44,baixa,0.46,0.47,dia,FIRMS
+2026-12-16T17:30:00Z,NOAA-21,-2.4379,-66.6255,Jutaí,4.81,baixa,0.43,0.46,dia,FIRMS
+2026-12-16T17:30:00Z,NOAA-21,-7.6367,-73.0886,Mâncio Lima (AC),10.23,nominal,0.72,0.75,dia,FIRMS+INPE
+2026-12-16T18:25:00Z,NOAA-20,-7.6387,-73.0858,Mâncio Lima (AC),3.66,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-16T18:28:00Z,NOAA-20,-6.8087,-69.8752,Eirunepé,4.52,nominal,0.44,0.39,dia,FIRMS+INPE
+2026-12-16T18:28:00Z,NOAA-20,-3.5746,-69.2958,São Paulo de Olivença,4.43,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-16T18:28:00Z,NOAA-20,-0.3632,-66.2184,São Gabriel da Cachoeira,8.76,nominal,0.6,0.53,dia,FIRMS+INPE

@@ -263,6 +263,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T17:28:00Z,NOAA-21,-8.6320,-66.8712,Lábrea,4.44,nominal,0.55,0.51,dia,FIRMS+INPE
 2026-12-16T17:28:00Z,NOAA-21,-8.6313,-66.8663,Lábrea,7.25,nominal,0.54,0.51,dia,FIRMS+INPE
 2026-12-16T17:28:00Z,NOAA-21,-8.6303,-66.8692,Lábrea,10.21,nominal,0.55,0.51,dia,FIRMS
+2026-12-16T17:30:00Z,GOES-19,-3.0640,-65.2319,Uarini,74.1,,2.2,2.2,dia,INPE
 2026-12-16T17:30:00Z,NOAA-21,-3.4387,-64.6665,Tefé,3.4,nominal,0.5,0.41,dia,FIRMS+INPE
 2026-12-16T17:30:00Z,NOAA-21,-2.8545,-59.9193,Manaus,9.58,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-16T17:30:00Z,NOAA-21,-2.5414,-61.0757,Novo Airão,1.7,nominal,0.38,0.36,dia,FIRMS+INPE

@@ -1252,6 +1252,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T16:00:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,158.5,,2.2,2.2,dia,INPE
 2026-12-16T16:00:00Z,GOES-19,-2.7334,-57.5300,Urucurituba,92.0,,2.2,2.2,dia,INPE
 2026-12-16T16:10:00Z,GOES-19,-2.4059,-56.6777,Parintins,121.5,,2.2,2.2,dia,INPE
+2026-12-16T16:20:00Z,GOES-19,-2.3680,-57.2445,Nhamundá,84.2,,2.2,2.2,dia,INPE
 2026-12-16T16:45:00Z,NOAA-20,-3.5677,-58.3303,Maués,5.61,nominal,0.46,0.63,dia,FIRMS+INPE
 2026-12-16T16:45:00Z,NOAA-20,-3.5671,-58.3262,Maués,5.61,nominal,0.46,0.63,dia,FIRMS
 2026-12-16T16:45:00Z,NOAA-20,-2.9899,-57.2490,Barreirinha,4.72,nominal,0.38,0.58,dia,FIRMS+INPE
@@ -1337,3 +1338,14 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T19:38:00Z,AQUA,-2.4398,-57.7674,Urucará,42.95,alta,1.12,1.06,dia,FIRMS
 2026-12-16T19:38:00Z,AQUA,-2.3004,-57.0087,Nhamundá,36.32,alta,1.05,1.02,dia,FIRMS+INPE
 2026-12-16T19:38:00Z,AQUA,-2.2864,-56.7892,Nhamundá,15.03,nominal,1.03,1.02,dia,FIRMS+INPE
+2026-12-17T01:40:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,45.5,,2.2,2.2,noite,INPE
+2026-12-17T01:41:00Z,METOP-C,-2.7123,-57.5328,Urucurituba,,,1.1,1.1,noite,INPE
+2026-12-17T01:50:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,49.4,,2.2,2.2,noite,INPE
+2026-12-17T02:00:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,58.8,,2.2,2.2,noite,INPE
+2026-12-17T02:10:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,47.4,,2.2,2.2,noite,INPE
+2026-12-17T02:20:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,46.3,,2.2,2.2,noite,INPE
+2026-12-17T04:31:00Z,NOAA-21,-2.5037,-56.6385,Parintins,1.16,nominal,0.4,0.6,noite,FIRMS+INPE
+2026-12-17T04:31:00Z,NOAA-21,-2.4982,-56.6376,Parintins,1.85,nominal,0.4,0.6,noite,FIRMS+INPE
+2026-12-17T05:29:00Z,NOAA-20,-2.4990,-56.6368,Parintins,1.75,nominal,0.46,0.39,noite,FIRMS
+2026-12-17T05:29:00Z,NOAA-20,-2.4283,-56.6769,Parintins,3.41,nominal,0.45,0.39,noite,FIRMS
+2026-12-17T05:29:00Z,NOAA-20,-2.4276,-56.6810,Parintins,3.15,nominal,0.45,0.39,noite,FIRMS

@@ -201,3 +201,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T18:25:00Z,NOAA-20,-8.6391,-66.8669,Lábrea,7.32,nominal,0.41,0.45,dia,FIRMS+INPE
 2026-12-16T18:25:00Z,NOAA-20,-8.6381,-66.8660,Lábrea,6.94,nominal,0.41,0.45,dia,FIRMS
 2026-12-16T19:36:00Z,AQUA,-8.0596,-63.7683,Canutama,20.86,baixa,3.87,1.83,dia,FIRMS+INPE
+2026-12-17T05:31:00Z,NOAA-20,-9.3871,-63.2561,Itapuã do Oeste (RO),0.79,nominal,0.42,0.37,noite,FIRMS

@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-15T05:50:21Z",
-    "pct": 45.5
-   },
-   {
-    "hora": "2026-12-15T08:50:21Z",
-    "pct": 63.5
-   },
-   {
-    "hora": "2026-12-15T11:50:21Z",
-    "pct": 60.1
-   },
-   {
     "hora": "2026-12-15T14:50:21Z",
     "pct": 59.6
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-17T05:50:21Z",
     "pct": 82.9
+   },
+   {
+    "hora": "2026-12-17T08:50:21Z",
+    "pct": 89.5
+   },
+   {
+    "hora": "2026-12-17T11:50:21Z",
+    "pct": 97.7
+   },
+   {
+    "hora": "2026-12-17T14:50:21Z",
+    "pct": 96.3
    }
   ],
-  "media_48h": 72.6,
+  "media_48h": 79.3,
   "cego_48h_pct": 48.3,
-  "extintos": 37,
-  "extintos_incertos": 36,
+  "extintos": 36,
+  "extintos_incertos": 35,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -122,10 +122,10 @@
  },
  "sensor": null,
  "ativos_perto_do_sensor": {},
- "gerado_em": "2026-12-17T08:08:43Z",
+ "gerado_em": "2026-12-17T16:06:41Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -136,11 +136,11 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-15T08:08:43Z",
+ "janela_inicio": "2026-12-15T16:06:41Z",
  "eventos_ativos": 0,
- "eventos_extintos": 37,
- "eventos_total": 37,
- "deteccoes_total": 57,
+ "eventos_extintos": 36,
+ "eventos_total": 36,
+ "deteccoes_total": 56,
  "deteccoes_ativas": 0,
  "por_municipio": {
   "Presidente Figueiredo": 10,
@@ -149,15 +149,15 @@
   "Careiro da Várzea": 3,
   "Novo Airão": 2,
   "Iranduba": 2,
-  "Manaus": 2,
   "Rio Preto da Eva": 2,
+  "Manaus": 1,
   "Beruri": 1,
   "Manacapuru": 1
  },
  "ativos_por_municipio": {},
  "por_satelite": {
   "NOAA-21": 32,
-  "GOES-19": 12,
+  "GOES-19": 11,
   "NOAA-20": 8,
   "AQUA": 5
  },
@@ -259,7 +259,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-17T02:20:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-17T08:00:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

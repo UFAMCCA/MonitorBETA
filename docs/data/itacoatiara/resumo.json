@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-15T05:50:21Z",
-    "pct": 73.7
-   },
-   {
-    "hora": "2026-12-15T08:50:21Z",
-    "pct": 65.4
-   },
-   {
-    "hora": "2026-12-15T11:50:21Z",
-    "pct": 56.4
-   },
-   {
     "hora": "2026-12-15T14:50:21Z",
     "pct": 66.4
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-17T05:50:21Z",
     "pct": 73.1
+   },
+   {
+    "hora": "2026-12-17T08:50:21Z",
+    "pct": 86.3
+   },
+   {
+    "hora": "2026-12-17T11:50:21Z",
+    "pct": 94.3
+   },
+   {
+    "hora": "2026-12-17T14:50:21Z",
+    "pct": 94.8
    }
   ],
-  "media_48h": 73.7,
+  "media_48h": 78.4,
   "cego_48h_pct": 32.7,
-  "extintos": 111,
-  "extintos_incertos": 108,
+  "extintos": 109,
+  "extintos_incertos": 106,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -130,12 +130,12 @@
  "ativos_perto_do_sensor": {
   "25": 0,
   "50": 0,
-  "100": 0
+  "100": 1
  },
- "gerado_em": "2026-12-17T08:08:43Z",
+ "gerado_em": "2026-12-17T16:06:41Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-15T08:08:43Z",
- "eventos_ativos": 2,
- "eventos_extintos": 111,
- "eventos_total": 113,
- "deteccoes_total": 387,
- "deteccoes_ativas": 120,
+ "janela_inicio": "2026-12-15T16:06:41Z",
+ "eventos_ativos": 3,
+ "eventos_extintos": 109,
+ "eventos_total": 112,
+ "deteccoes_total": 386,
+ "deteccoes_ativas": 191,
  "por_municipio": {
   "Parintins": 23,
   "Nhamundá": 19,
@@ -165,16 +165,17 @@
   "Urucará": 3,
   "Urucurituba": 2,
   "São Sebastião do Uatumã": 2,
-  "Manaus": 2,
   "Rio Preto da Eva": 2,
+  "Manaus": 1,
   "Silves": 1,
   "Itapiranga": 1
  },
  "ativos_por_municipio": {
-  "Parintins": 2
+  "Parintins": 2,
+  "Urucurituba": 1
  },
  "por_satelite": {
-  "GOES-19": 161,
+  "GOES-19": 160,
   "NOAA-21": 126,
   "NOAA-20": 86,
   "AQUA": 13,
@@ -294,7 +295,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-17T04:00:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-17T08:00:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

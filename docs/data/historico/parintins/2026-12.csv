@@ -16901,3 +16901,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-17T06:30:00Z,GOES-19,-3.6070,-54.0320,Uruará (PA),70.0,,2.2,2.2,noite,INPE
 2026-12-17T06:50:00Z,GOES-19,-3.6070,-54.0320,Uruará (PA),69.4,,2.2,2.2,noite,INPE
 2026-12-17T07:40:00Z,GOES-19,-3.6070,-54.0320,Uruará (PA),70.6,,2.2,2.2,noite,INPE
+2026-12-17T08:00:00Z,GOES-19,-2.7150,-57.5498,Urucurituba,46.0,,2.2,2.2,noite,INPE
+2026-12-17T08:20:00Z,GOES-19,-3.6070,-54.0320,Uruará (PA),65.8,,2.2,2.2,noite,INPE

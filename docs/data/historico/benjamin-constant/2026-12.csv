@@ -28,3 +28,12 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T18:28:00Z,NOAA-20,-6.8087,-69.8752,Eirunepé,4.52,nominal,0.44,0.39,dia,FIRMS+INPE
 2026-12-16T18:28:00Z,NOAA-20,-3.5746,-69.2958,São Paulo de Olivença,4.43,nominal,0.51,0.41,dia,FIRMS+INPE
 2026-12-16T18:28:00Z,NOAA-20,-0.3632,-66.2184,São Gabriel da Cachoeira,8.76,nominal,0.6,0.53,dia,FIRMS+INPE
+2026-12-17T17:13:00Z,NOAA-21,-2.7490,-65.3654,Juruá,6.28,nominal,0.38,0.59,dia,FIRMS+INPE
+2026-12-17T17:13:00Z,NOAA-21,-2.7452,-65.3663,Juruá,4.51,nominal,0.38,0.58,dia,FIRMS
+2026-12-17T18:10:00Z,NOAA-20,-3.4553,-68.2116,Amaturá,2.29,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-17T18:10:00Z,NOAA-20,-2.8580,-67.8114,Tonantins,1.49,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-17T18:10:00Z,NOAA-20,-2.7496,-65.3647,Juruá,7.91,nominal,0.48,0.4,dia,FIRMS+INPE
+2026-12-17T18:10:00Z,NOAA-20,1.1047,-69.6458,São Gabriel da Cachoeira,2.47,nominal,0.38,0.36,dia,FIRMS+INPE
+2026-12-17T18:49:00Z,NOAA-21,-7.9854,-72.3491,Cruzeiro do Sul (AC),15.49,nominal,0.62,0.54,dia,FIRMS
+2026-12-17T18:51:00Z,NOAA-21,-7.6193,-73.0708,Mâncio Lima (AC),14.64,nominal,0.56,0.52,dia,FIRMS
+2026-12-17T18:51:00Z,NOAA-21,-7.6184,-73.0658,Mâncio Lima (AC),18.73,nominal,0.57,0.52,dia,FIRMS

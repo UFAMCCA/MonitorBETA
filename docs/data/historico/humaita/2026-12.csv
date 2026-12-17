@@ -202,3 +202,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T18:25:00Z,NOAA-20,-8.6381,-66.8660,Lábrea,6.94,nominal,0.41,0.45,dia,FIRMS
 2026-12-16T19:36:00Z,AQUA,-8.0596,-63.7683,Canutama,20.86,baixa,3.87,1.83,dia,FIRMS+INPE
 2026-12-17T05:31:00Z,NOAA-20,-9.3871,-63.2561,Itapuã do Oeste (RO),0.79,nominal,0.42,0.37,noite,FIRMS
+2026-12-17T18:06:00Z,NOAA-20,-11.8865,-65.0121,Guajará-Mirim (RO),5.75,nominal,0.41,0.37,dia,FIRMS+INPE
+2026-12-17T18:08:00Z,NOAA-20,-6.9735,-59.4662,Apuí,3.85,nominal,0.32,0.55,dia,FIRMS+INPE
+2026-12-17T20:14:00Z,AQUA,-7.8903,-63.0169,Humaitá,4.26,nominal,1.03,1.01,dia,FIRMS
+2026-12-17T20:14:00Z,AQUA,-7.8700,-63.4370,Humaitá,19.67,nominal,1.01,1.0,dia,FIRMS

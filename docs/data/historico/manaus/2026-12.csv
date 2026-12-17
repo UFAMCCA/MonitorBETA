@@ -343,3 +343,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-16T19:38:00Z,AQUA,-3.4667,-59.6527,Careiro da Várzea,34.55,alta,1.52,1.22,dia,FIRMS+INPE
 2026-12-16T19:38:00Z,AQUA,-3.1649,-59.0690,Itacoatiara,16.29,nominal,1.37,1.16,dia,FIRMS+INPE
 2026-12-16T19:38:00Z,AQUA,-0.5525,-61.2019,Novo Airão,4.47,baixa,1.79,1.31,dia,FIRMS+INPE
+2026-12-17T17:13:00Z,NOAA-21,-3.1552,-60.6056,Manacapuru,10.76,nominal,0.55,0.42,dia,FIRMS+INPE
+2026-12-17T17:13:00Z,NOAA-21,-2.6757,-59.9223,Manaus,20.12,nominal,0.49,0.41,dia,FIRMS+INPE
+2026-12-17T17:13:00Z,NOAA-21,-2.6745,-59.9234,Manaus,19.0,nominal,0.49,0.41,dia,FIRMS
+2026-12-17T18:08:00Z,NOAA-20,-3.4125,-59.3164,Autazes,2.87,nominal,0.38,0.59,dia,FIRMS+INPE
+2026-12-17T18:08:00Z,NOAA-20,-3.3890,-59.6201,Careiro da Várzea,8.18,nominal,0.36,0.58,dia,FIRMS+INPE
+2026-12-17T18:08:00Z,NOAA-20,-3.3884,-59.6168,Careiro da Várzea,7.98,nominal,0.36,0.58,dia,FIRMS
+2026-12-17T18:08:00Z,NOAA-20,-3.2675,-58.8593,Itacoatiara,7.22,nominal,0.41,0.61,dia,FIRMS+INPE

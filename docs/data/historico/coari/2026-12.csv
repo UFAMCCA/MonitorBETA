@@ -301,3 +301,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-17T18:10:00Z,NOAA-20,-2.7496,-65.3647,Juruá,7.91,nominal,0.48,0.4,dia,FIRMS+INPE
 2026-12-17T20:14:00Z,AQUA,-7.8903,-63.0169,Humaitá,4.26,nominal,1.03,1.01,dia,FIRMS
 2026-12-17T20:14:00Z,AQUA,-7.8700,-63.4370,Humaitá,19.67,nominal,1.01,1.0,dia,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7538,-65.3606,Juruá,3.6,nominal,0.43,0.38,noite,FIRMS

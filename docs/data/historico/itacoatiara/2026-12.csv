@@ -1364,3 +1364,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-17T17:13:00Z,NOAA-21,-2.0340,-57.0626,Nhamundá,4.06,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-17T18:08:00Z,NOAA-20,-3.4125,-59.3164,Autazes,2.87,nominal,0.38,0.59,dia,FIRMS+INPE
 2026-12-17T18:08:00Z,NOAA-20,-3.2675,-58.8593,Itacoatiara,7.22,nominal,0.41,0.61,dia,FIRMS+INPE
+2026-12-18T05:54:00Z,NOAA-21,-2.7082,-57.5646,Urucurituba,3.02,nominal,0.44,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7068,-57.5613,Urucurituba,6.09,nominal,0.44,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7062,-57.5653,Urucurituba,4.5,nominal,0.44,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7036,-57.5558,Urucurituba,11.72,nominal,0.45,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7024,-57.5637,Urucurituba,3.02,nominal,0.44,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7023,-57.5525,Urucurituba,3.38,nominal,0.45,0.63,noite,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7017,-57.5565,Urucurituba,6.09,nominal,0.44,0.63,noite,FIRMS

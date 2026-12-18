@@ -37,3 +37,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-17T18:49:00Z,NOAA-21,-7.9854,-72.3491,Cruzeiro do Sul (AC),15.49,nominal,0.62,0.54,dia,FIRMS
 2026-12-17T18:51:00Z,NOAA-21,-7.6193,-73.0708,Mâncio Lima (AC),14.64,nominal,0.56,0.52,dia,FIRMS
 2026-12-17T18:51:00Z,NOAA-21,-7.6184,-73.0658,Mâncio Lima (AC),18.73,nominal,0.57,0.52,dia,FIRMS
+2026-12-18T05:54:00Z,NOAA-21,-2.7538,-65.3606,Juruá,3.6,nominal,0.43,0.38,noite,FIRMS

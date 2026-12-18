@@ -350,3 +350,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-17T18:08:00Z,NOAA-20,-3.3890,-59.6201,Careiro da Várzea,8.18,nominal,0.36,0.58,dia,FIRMS+INPE
 2026-12-17T18:08:00Z,NOAA-20,-3.3884,-59.6168,Careiro da Várzea,7.98,nominal,0.36,0.58,dia,FIRMS
 2026-12-17T18:08:00Z,NOAA-20,-3.2675,-58.8593,Itacoatiara,7.22,nominal,0.41,0.61,dia,FIRMS+INPE
+2026-12-18T16:52:00Z,NOAA-21,-1.2387,-60.5755,Presidente Figueiredo,26.19,nominal,0.36,0.57,dia,FIRMS+INPE
+2026-12-18T16:52:00Z,NOAA-21,-1.2382,-60.5724,Presidente Figueiredo,26.19,baixa,0.36,0.57,dia,FIRMS
+2026-12-18T17:49:00Z,NOAA-20,-3.0620,-59.1824,Itacoatiara,17.79,nominal,0.57,0.43,dia,FIRMS+INPE
+2026-12-18T17:49:00Z,NOAA-20,-2.6499,-60.9410,Novo Airão,18.07,nominal,0.46,0.39,dia,FIRMS+INPE
+2026-12-18T17:49:00Z,NOAA-20,-1.5435,-60.2750,Presidente Figueiredo,3.82,nominal,0.51,0.41,dia,FIRMS+INPE

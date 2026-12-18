@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-16T05:50:21Z",
-    "pct": 74.4
-   },
-   {
-    "hora": "2026-12-16T08:50:21Z",
-    "pct": 69.8
-   },
-   {
-    "hora": "2026-12-16T11:50:21Z",
-    "pct": 58.4
-   },
-   {
     "hora": "2026-12-16T14:50:21Z",
     "pct": 73.3
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-18T05:50:21Z",
     "pct": 93.3
+   },
+   {
+    "hora": "2026-12-18T08:50:21Z",
+    "pct": 87.9
+   },
+   {
+    "hora": "2026-12-18T11:50:21Z",
+    "pct": 90.0
+   },
+   {
+    "hora": "2026-12-18T14:50:21Z",
+    "pct": 92.5
    }
   ],
-  "media_48h": 77.4,
+  "media_48h": 81.3,
   "cego_48h_pct": 40.9,
-  "extintos": 342,
-  "extintos_incertos": 333,
+  "extintos": 346,
+  "extintos_incertos": 337,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 3
  },
- "gerado_em": "2026-12-18T08:09:08Z",
+ "gerado_em": "2026-12-18T16:06:48Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,23 +146,23 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-16T08:09:08Z",
- "eventos_ativos": 16,
- "eventos_extintos": 342,
- "eventos_total": 358,
- "deteccoes_total": 1230,
- "deteccoes_ativas": 106,
+ "janela_inicio": "2026-12-16T16:06:48Z",
+ "eventos_ativos": 15,
+ "eventos_extintos": 346,
+ "eventos_total": 361,
+ "deteccoes_total": 1204,
+ "deteccoes_ativas": 96,
  "por_municipio": {
   "Uruará (PA)": 47,
   "Santarém (PA)": 43,
   "Rurópolis (PA)": 39,
-  "Alenquer (PA)": 33,
+  "Alenquer (PA)": 34,
   "Placas (PA)": 28,
   "Oriximiná (PA)": 24,
   "Juruti (PA)": 20,
   "Aveiro (PA)": 19,
+  "Parintins": 18,
   "Altamira (PA)": 17,
-  "Parintins": 16,
   "Nhamundá": 13,
   "Itaituba (PA)": 12,
   "Terra Santa (PA)": 10,
@@ -184,13 +184,12 @@
   "Terra Santa (PA)": 2,
   "Oriximiná (PA)": 2,
   "Urucurituba": 1,
-  "Santarém (PA)": 1,
   "Altamira (PA)": 1
  },
  "por_satelite": {
   "NOAA-21": 412,
   "NOAA-20": 367,
-  "GOES-19": 300,
+  "GOES-19": 274,
   "AQUA": 134,
   "METOP-C": 11,
   "METOP-B": 6
@@ -357,7 +356,7 @@
    "deteccoes_na_area": 7
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-18T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-18T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

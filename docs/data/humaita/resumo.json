@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-16T05:50:21Z",
-    "pct": 99.7
-   },
-   {
-    "hora": "2026-12-16T08:50:21Z",
-    "pct": 96.6
-   },
-   {
-    "hora": "2026-12-16T11:50:21Z",
-    "pct": 82.3
-   },
-   {
     "hora": "2026-12-16T14:50:21Z",
     "pct": 78.1
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-18T05:50:21Z",
     "pct": 91.1
+   },
+   {
+    "hora": "2026-12-18T08:50:21Z",
+    "pct": 90.0
+   },
+   {
+    "hora": "2026-12-18T11:50:21Z",
+    "pct": 94.8
+   },
+   {
+    "hora": "2026-12-18T14:50:21Z",
+    "pct": 91.8
    }
   ],
-  "media_48h": 90.1,
+  "media_48h": 90.0,
   "cego_48h_pct": 60.9,
   "extintos": 12,
   "extintos_incertos": 11,
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-18T08:09:08Z",
+ "gerado_em": "2026-12-18T16:06:48Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,7 +146,7 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-16T08:09:08Z",
+ "janela_inicio": "2026-12-16T16:06:48Z",
  "eventos_ativos": 0,
  "eventos_extintos": 12,
  "eventos_total": 12,
@@ -290,7 +290,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-18T05:20:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-18T15:00:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [

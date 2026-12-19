@@ -355,3 +355,14 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-18T17:49:00Z,NOAA-20,-3.0620,-59.1824,Itacoatiara,17.79,nominal,0.57,0.43,dia,FIRMS+INPE
 2026-12-18T17:49:00Z,NOAA-20,-2.6499,-60.9410,Novo Airão,18.07,nominal,0.46,0.39,dia,FIRMS+INPE
 2026-12-18T17:49:00Z,NOAA-20,-1.5435,-60.2750,Presidente Figueiredo,3.82,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6620,-60.1188,Presidente Figueiredo,4.1,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6587,-60.1193,Presidente Figueiredo,4.1,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6564,-60.1267,Presidente Figueiredo,4.81,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6559,-60.1232,Presidente Figueiredo,34.39,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6554,-60.1198,Presidente Figueiredo,34.39,baixa,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6549,-60.1163,Presidente Figueiredo,60.49,nominal,0.39,0.36,dia,FIRMS
+2026-12-19T17:32:00Z,NOAA-20,-1.6526,-60.1237,Presidente Figueiredo,34.39,nominal,0.39,0.36,dia,FIRMS
+2026-12-19T17:32:00Z,NOAA-20,-1.6521,-60.1203,Presidente Figueiredo,34.39,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6487,-60.1208,Presidente Figueiredo,5.39,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-19T17:32:00Z,NOAA-20,-1.6482,-60.1173,Presidente Figueiredo,4.97,nominal,0.39,0.36,dia,FIRMS
+2026-12-19T19:53:00Z,AQUA,-1.6581,-60.1227,Presidente Figueiredo,7.01,nominal,1.01,1.0,dia,FIRMS+INPE

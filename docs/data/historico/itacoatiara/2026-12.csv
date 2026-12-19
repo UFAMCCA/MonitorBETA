@@ -1383,3 +1383,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-18T17:49:00Z,NOAA-20,-1.5435,-60.2750,Presidente Figueiredo,3.82,nominal,0.51,0.41,dia,FIRMS+INPE
 2026-12-18T17:49:00Z,NOAA-20,-2.1467,-56.3139,Nhamundá,13.24,nominal,0.6,0.53,dia,FIRMS+INPE
 2026-12-18T17:49:00Z,NOAA-20,-2.1410,-56.3092,Nhamundá,13.24,nominal,0.6,0.53,dia,FIRMS+INPE
+2026-12-18T23:20:00Z,GOES-19,-2.6784,-57.5698,Urucurituba,48.8,,2.2,2.2,noite,INPE
+2026-12-18T23:20:00Z,GOES-19,-2.6967,-57.5695,Urucurituba,48.8,,2.2,2.2,noite,INPE
+2026-12-18T23:20:00Z,GOES-19,-2.6967,-57.5501,Urucurituba,49.8,,2.2,2.2,noite,INPE

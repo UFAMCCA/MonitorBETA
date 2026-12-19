@@ -214,3 +214,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-18T18:32:00Z,NOAA-21,-8.5763,-63.1480,Candeias do Jamari (RO),0.5,nominal,0.61,0.71,dia,FIRMS+INPE
 2026-12-18T18:32:00Z,NOAA-21,-8.1825,-62.8340,Porto Velho (RO),11.37,nominal,0.65,0.73,dia,FIRMS+INPE
 2026-12-18T18:32:00Z,NOAA-21,-8.1807,-62.8382,Porto Velho (RO),7.58,nominal,0.65,0.73,dia,FIRMS
+2026-12-19T05:35:00Z,NOAA-21,-9.3928,-63.3510,Candeias do Jamari (RO),1.51,nominal,0.39,0.36,noite,FIRMS

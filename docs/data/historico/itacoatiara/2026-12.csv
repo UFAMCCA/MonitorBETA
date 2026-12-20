@@ -1410,3 +1410,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-19T17:32:00Z,NOAA-20,-2.1398,-56.3099,Nhamundá,8.47,nominal,0.46,0.39,dia,FIRMS+INPE
 2026-12-19T19:53:00Z,AQUA,-2.7636,-58.5409,Silves,9.08,nominal,1.02,1.01,dia,FIRMS+INPE
 2026-12-19T19:53:00Z,AQUA,-1.6581,-60.1227,Presidente Figueiredo,7.01,nominal,1.01,1.0,dia,FIRMS+INPE
+2026-12-20T00:18:00Z,METOP-B,-2.4826,-56.6943,Parintins,,,1.1,1.1,noite,INPE
+2026-12-20T05:16:00Z,NOAA-21,-2.5764,-57.0004,Parintins,1.16,nominal,0.4,0.37,noite,FIRMS+INPE

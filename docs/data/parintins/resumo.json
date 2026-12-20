@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-18T05:50:21Z",
-    "pct": 93.3
-   },
-   {
-    "hora": "2026-12-18T08:50:21Z",
-    "pct": 87.9
-   },
-   {
-    "hora": "2026-12-18T11:50:21Z",
-    "pct": 90.0
-   },
-   {
     "hora": "2026-12-18T14:50:21Z",
     "pct": 92.5
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-20T05:50:21Z",
     "pct": 88.6
+   },
+   {
+    "hora": "2026-12-20T08:50:21Z",
+    "pct": 85.2
+   },
+   {
+    "hora": "2026-12-20T11:50:21Z",
+    "pct": 74.6
+   },
+   {
+    "hora": "2026-12-20T14:50:21Z",
+    "pct": 77.0
    }
   ],
-  "media_48h": 82.8,
+  "media_48h": 80.7,
   "cego_48h_pct": 64.4,
-  "extintos": 172,
-  "extintos_incertos": 167,
+  "extintos": 175,
+  "extintos_incertos": 170,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -130,12 +130,12 @@
  "ativos_perto_do_sensor": {
   "25": 0,
   "50": 1,
-  "100": 5
+  "100": 3
  },
- "gerado_em": "2026-12-20T08:08:49Z",
+ "gerado_em": "2026-12-20T16:06:49Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-18T08:08:49Z",
- "eventos_ativos": 60,
- "eventos_extintos": 172,
+ "janela_inicio": "2026-12-18T16:06:49Z",
+ "eventos_ativos": 57,
+ "eventos_extintos": 175,
  "eventos_total": 232,
  "deteccoes_total": 930,
- "deteccoes_ativas": 388,
+ "deteccoes_ativas": 370,
  "por_municipio": {
   "Alenquer (PA)": 51,
   "Oriximiná (PA)": 37,
@@ -176,13 +176,13 @@
  },
  "ativos_por_municipio": {
   "Alenquer (PA)": 17,
-  "Oriximiná (PA)": 14,
+  "Oriximiná (PA)": 13,
   "Monte Alegre (PA)": 7,
   "Uruará (PA)": 5,
   "Aveiro (PA)": 4,
-  "Juruti (PA)": 4,
   "Santarém (PA)": 2,
   "Itaituba (PA)": 2,
+  "Juruti (PA)": 2,
   "Rurópolis (PA)": 2,
   "Placas (PA)": 2,
   "Parintins": 1
@@ -331,9 +331,17 @@
    "fim": "2026-12-20T05:18:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 215
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-20T06:12:00Z",
+   "fim": "2026-12-20T06:16:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-20T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-20T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -419,7 +427,7 @@
   "FIRMS MODIS_NRT": "ok (327 detecções)",
   "FIRMS VIIRS_NOAA20_NRT": "ok (1843 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (2377 detecções)",
-  "GOES-19 nuvens": "ok (56 imagens)"
+  "GOES-19 nuvens": "ok (57 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

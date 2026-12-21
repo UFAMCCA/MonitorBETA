@@ -224,6 +224,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-20T05:18:00Z,NOAA-21,-9.6599,-65.7407,Porto Velho (RO),2.62,nominal,0.44,0.46,noite,FIRMS
 2026-12-20T05:18:00Z,NOAA-21,-9.6493,-65.7512,Porto Velho (RO),1.41,nominal,0.45,0.47,noite,FIRMS
 2026-12-20T05:18:00Z,NOAA-21,-9.4659,-63.3891,Alto Paraíso (RO),3.52,nominal,0.49,0.4,noite,FIRMS+INPE
+2026-12-20T06:16:00Z,NOAA-20,-9.6604,-65.7388,Porto Velho (RO),5.38,nominal,0.49,0.49,noite,FIRMS
+2026-12-20T06:16:00Z,NOAA-20,-9.6598,-65.7433,Porto Velho (RO),5.32,nominal,0.49,0.49,noite,FIRMS
+2026-12-20T06:16:00Z,NOAA-20,-9.6496,-65.7511,Porto Velho (RO),2.23,nominal,0.49,0.49,noite,FIRMS
 2026-12-20T17:11:00Z,NOAA-20,-8.7740,-63.1767,Candeias do Jamari (RO),4.6,,0.375,0.375,dia,INPE
 2026-12-20T17:11:00Z,NOAA-20,-8.7735,-63.1728,Candeias do Jamari (RO),4.6,,0.375,0.375,dia,INPE
 2026-12-20T17:11:00Z,NOAA-20,-8.6526,-63.8455,Porto Velho (RO),4.6,,0.375,0.375,dia,INPE
@@ -256,3 +259,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-21T01:59:00Z,METOP-C,-8.2438,-62.8038,Porto Velho (RO),,,1.1,1.1,noite,INPE
 2026-12-21T02:40:00Z,GOES-19,-8.2418,-62.7966,Porto Velho (RO),56.1,,2.2,2.2,noite,INPE
 2026-12-21T02:50:00Z,GOES-19,-8.2418,-62.7966,Porto Velho (RO),51.5,,2.2,2.2,noite,INPE
+2026-12-21T04:59:00Z,NOAA-21,-9.6608,-65.7396,Porto Velho (RO),1.88,nominal,0.46,0.64,noite,FIRMS
+2026-12-21T04:59:00Z,NOAA-21,-9.5560,-64.6206,Porto Velho (RO),2.72,nominal,0.39,0.59,noite,FIRMS+INPE
+2026-12-21T05:57:00Z,NOAA-20,-9.6601,-65.7413,Porto Velho (RO),1.83,nominal,0.41,0.37,noite,FIRMS
+2026-12-21T05:57:00Z,NOAA-20,-9.5578,-64.6218,Porto Velho (RO),3.8,nominal,0.45,0.39,noite,FIRMS+INPE
+2026-12-21T05:57:00Z,NOAA-20,-8.6199,-64.0388,Canutama,10.51,nominal,0.47,0.4,noite,FIRMS+INPE
+2026-12-21T05:57:00Z,NOAA-20,-8.6163,-64.0383,Canutama,10.51,nominal,0.47,0.4,noite,FIRMS

@@ -1497,4 +1497,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-21T19:32:00Z,AQUA,-2.5163,-56.4394,Parintins,8.17,nominal,1.2,1.09,dia,FIRMS+INPE
 2026-12-21T19:32:00Z,AQUA,-2.0708,-56.7525,Nhamundá,17.34,nominal,1.24,1.11,dia,FIRMS+INPE
 2026-12-21T19:32:00Z,AQUA,-2.0611,-56.7538,Nhamundá,9.4,nominal,1.24,1.11,dia,FIRMS
+2026-12-22T04:38:00Z,NOAA-21,-2.8361,-56.8621,Barreirinha,4.48,nominal,0.64,0.54,noite,FIRMS+INPE
 2026-12-22T05:35:00Z,NOAA-20,-2.9547,-60.0151,Manaus,1.35,nominal,0.4,0.37,noite,FIRMS

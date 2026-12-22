@@ -330,3 +330,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-21T17:38:00Z,NOAA-21,-0.6801,-64.8020,Barcelos,4.25,nominal,0.41,0.37,dia,FIRMS+INPE
 2026-12-21T17:38:00Z,NOAA-21,1.3163,-63.0636,Barcelos,8.31,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-21T17:38:00Z,NOAA-21,1.3196,-63.0641,Barcelos,8.31,nominal,0.39,0.36,dia,FIRMS
+2026-12-22T05:35:00Z,NOAA-20,-3.2241,-60.6811,Manacapuru,1.11,nominal,0.39,0.36,noite,FIRMS
+2026-12-22T05:35:00Z,NOAA-20,-2.9547,-60.0151,Manaus,1.35,nominal,0.4,0.37,noite,FIRMS
+2026-12-22T05:37:00Z,NOAA-20,-8.5882,-64.0653,Canutama,0.65,nominal,0.4,0.37,noite,FIRMS

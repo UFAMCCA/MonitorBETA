@@ -406,3 +406,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-21T17:36:00Z,NOAA-21,-3.1001,-59.1284,Itacoatiara,14.03,nominal,0.48,0.4,dia,FIRMS+INPE
 2026-12-21T17:36:00Z,NOAA-21,-1.7971,-60.2646,Presidente Figueiredo,4.83,nominal,0.43,0.38,dia,FIRMS+INPE
 2026-12-21T17:36:00Z,NOAA-21,-1.7813,-60.2552,Presidente Figueiredo,2.77,nominal,0.44,0.38,dia,FIRMS+INPE
+2026-12-21T19:32:00Z,AQUA,-3.4694,-59.1571,Autazes,202.51,nominal,1.95,1.36,dia,FIRMS+INPE
+2026-12-22T05:35:00Z,NOAA-20,-3.2241,-60.6811,Manacapuru,1.11,nominal,0.39,0.36,noite,FIRMS
+2026-12-22T05:35:00Z,NOAA-20,-2.9547,-60.0151,Manaus,1.35,nominal,0.4,0.37,noite,FIRMS

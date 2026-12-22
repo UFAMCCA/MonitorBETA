@@ -55,3 +55,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-20T20:29:00Z,AQUA,-7.6673,-73.6504,Mâncio Lima (AC),6.8,nominal,2.02,1.39,dia,FIRMS+INPE
 2026-12-21T17:38:00Z,NOAA-21,-1.8375,-66.6447,Japurá,19.76,nominal,0.51,0.41,dia,FIRMS+INPE
 2026-12-21T17:38:00Z,NOAA-21,-0.3415,-66.3641,São Gabriel da Cachoeira,6.64,nominal,0.47,0.4,dia,FIRMS+INPE
+2026-12-22T17:17:00Z,NOAA-21,-0.4263,-66.3194,São Gabriel da Cachoeira,8.45,nominal,0.63,0.54,dia,FIRMS+INPE
+2026-12-22T17:17:00Z,NOAA-21,-0.1312,-67.1301,São Gabriel da Cachoeira,2.88,nominal,0.35,0.57,dia,FIRMS+INPE
+2026-12-22T17:19:00Z,NOAA-21,0.9038,-66.9829,São Gabriel da Cachoeira,3.47,nominal,0.33,0.56,dia,FIRMS+INPE
+2026-12-22T18:17:00Z,NOAA-20,-3.4249,-68.1942,Amaturá,4.97,nominal,0.42,0.37,dia,FIRMS+INPE
+2026-12-22T18:17:00Z,NOAA-20,-3.4215,-68.1948,Amaturá,4.97,nominal,0.42,0.37,dia,FIRMS
+2026-12-22T18:17:00Z,NOAA-20,-0.0741,-66.9992,São Gabriel da Cachoeira,2.75,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-22T18:17:00Z,NOAA-20,0.4562,-67.3247,São Gabriel da Cachoeira,4.39,nominal,0.5,0.41,dia,FIRMS+INPE

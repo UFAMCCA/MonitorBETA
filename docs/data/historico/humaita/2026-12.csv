@@ -282,3 +282,11 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-22T05:37:00Z,NOAA-20,-9.2449,-64.4040,Porto Velho (RO),1.14,nominal,0.41,0.37,noite,FIRMS
 2026-12-22T05:37:00Z,NOAA-20,-9.1115,-64.4278,Porto Velho (RO),0.76,nominal,0.41,0.37,noite,FIRMS
 2026-12-22T05:37:00Z,NOAA-20,-8.5882,-64.0653,Canutama,0.65,nominal,0.4,0.37,noite,FIRMS
+2026-12-22T17:15:00Z,NOAA-21,-10.9310,-65.0166,Guajará-Mirim (RO),4.64,nominal,0.36,0.58,dia,FIRMS+INPE
+2026-12-22T17:15:00Z,NOAA-21,-10.9309,-65.0178,Guajará-Mirim (RO),3.36,nominal,0.36,0.58,dia,FIRMS
+2026-12-22T18:15:00Z,NOAA-20,-8.1559,-61.4877,Novo Aripuanã,4.89,nominal,0.58,0.52,dia,FIRMS+INPE
+2026-12-22T18:15:00Z,NOAA-20,-7.9444,-61.8053,Manicoré,7.7,nominal,0.55,0.51,dia,FIRMS+INPE
+2026-12-22T18:15:00Z,NOAA-20,-10.9331,-65.0161,Guajará-Mirim (RO),19.6,nominal,0.48,0.4,dia,FIRMS+INPE
+2026-12-22T18:15:00Z,NOAA-20,-8.7978,-63.5985,Candeias do Jamari (RO),5.14,nominal,0.41,0.45,dia,FIRMS+INPE
+2026-12-22T18:15:00Z,NOAA-20,-8.4897,-64.1055,Canutama,4.88,nominal,0.38,0.43,dia,FIRMS+INPE
+2026-12-22T18:15:00Z,NOAA-20,-8.4857,-64.1062,Canutama,4.88,nominal,0.38,0.43,dia,FIRMS

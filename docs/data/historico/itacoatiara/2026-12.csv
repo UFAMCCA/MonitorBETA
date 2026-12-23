@@ -1522,8 +1522,11 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-22T17:17:00Z,NOAA-21,-2.4082,-56.9523,Parintins,6.72,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-22T17:17:00Z,NOAA-21,-2.3476,-56.6671,Nhamundá,5.3,nominal,0.4,0.37,dia,FIRMS+INPE
 2026-12-22T18:00:00Z,GOES-19,-2.5699,-57.0071,Parintins,84.2,,2.2,2.2,dia,INPE
+2026-12-22T18:00:00Z,GOES-19,-2.3501,-57.0694,Nhamundá,98.3,,2.2,2.2,dia,INPE
 2026-12-22T18:10:00Z,GOES-19,-2.5883,-56.9873,Parintins,89.0,,2.2,2.2,dia,INPE
 2026-12-22T18:17:00Z,NOAA-20,-1.7736,-60.3083,Presidente Figueiredo,3.07,nominal,0.44,0.63,dia,FIRMS+INPE
 2026-12-22T18:17:00Z,NOAA-20,-1.7727,-60.3091,Presidente Figueiredo,2.82,nominal,0.44,0.63,dia,FIRMS
 2026-12-22T18:17:00Z,NOAA-20,-2.3583,-57.0611,Parintins,14.21,nominal,0.72,0.76,dia,FIRMS+INPE
 2026-12-22T18:20:00Z,GOES-19,-2.5883,-56.9873,Parintins,87.1,,2.2,2.2,dia,INPE
+2026-12-23T05:16:00Z,NOAA-20,-2.4105,-57.7317,Urucará,1.23,nominal,0.4,0.37,noite,FIRMS
+2026-12-23T05:16:00Z,NOAA-20,-2.4071,-57.7312,Urucará,1.72,nominal,0.4,0.37,noite,FIRMS

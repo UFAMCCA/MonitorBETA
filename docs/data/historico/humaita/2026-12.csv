@@ -290,3 +290,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-22T18:15:00Z,NOAA-20,-8.7978,-63.5985,Candeias do Jamari (RO),5.14,nominal,0.41,0.45,dia,FIRMS+INPE
 2026-12-22T18:15:00Z,NOAA-20,-8.4897,-64.1055,Canutama,4.88,nominal,0.38,0.43,dia,FIRMS+INPE
 2026-12-22T18:15:00Z,NOAA-20,-8.4857,-64.1062,Canutama,4.88,nominal,0.38,0.43,dia,FIRMS
+2026-12-22T20:06:00Z,AQUA,-10.6723,-65.3084,Guajará-Mirim (RO),15.04,nominal,1.42,1.18,dia,FIRMS+INPE
+2026-12-22T20:06:00Z,AQUA,-9.1331,-65.7948,Lábrea,35.3,nominal,1.46,1.19,dia,FIRMS+INPE
+2026-12-22T20:06:00Z,AQUA,-9.1314,-65.7821,Lábrea,18.5,nominal,1.45,1.19,dia,FIRMS+INPE
+2026-12-22T20:08:00Z,AQUA,-7.5637,-63.0303,Humaitá,6.64,nominal,1.02,1.01,dia,FIRMS+INPE
+2026-12-23T05:18:00Z,NOAA-20,-7.6282,-61.0516,Novo Aripuanã,1.41,nominal,0.48,0.4,noite,FIRMS

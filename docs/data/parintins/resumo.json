@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-21T05:50:21Z",
-    "pct": 79.7
-   },
-   {
-    "hora": "2026-12-21T08:50:21Z",
-    "pct": 82.6
-   },
-   {
-    "hora": "2026-12-21T11:50:22Z",
-    "pct": 66.9
-   },
-   {
     "hora": "2026-12-21T14:50:20Z",
     "pct": 69.2
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-23T05:50:20Z",
     "pct": 89.1
+   },
+   {
+    "hora": "2026-12-23T08:50:20Z",
+    "pct": 87.3
+   },
+   {
+    "hora": "2026-12-23T11:50:20Z",
+    "pct": 84.0
+   },
+   {
+    "hora": "2026-12-23T14:50:20Z",
+    "pct": 82.9
    }
   ],
-  "media_48h": 74.3,
+  "media_48h": 75.8,
   "cego_48h_pct": 36.1,
-  "extintos": 318,
-  "extintos_incertos": 288,
+  "extintos": 321,
+  "extintos_incertos": 291,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -129,13 +129,13 @@
  },
  "ativos_perto_do_sensor": {
   "25": 0,
-  "50": 6,
-  "100": 10
+  "50": 5,
+  "100": 9
  },
- "gerado_em": "2026-12-23T08:08:48Z",
+ "gerado_em": "2026-12-23T16:06:46Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-21T08:08:48Z",
- "eventos_ativos": 41,
- "eventos_extintos": 318,
+ "janela_inicio": "2026-12-21T16:06:46Z",
+ "eventos_ativos": 38,
+ "eventos_extintos": 321,
  "eventos_total": 359,
- "deteccoes_total": 1429,
- "deteccoes_ativas": 267,
+ "deteccoes_total": 1426,
+ "deteccoes_ativas": 182,
  "por_municipio": {
   "Santarém (PA)": 58,
   "Juruti (PA)": 41,
@@ -180,9 +180,9 @@
   "Silves": 1
  },
  "ativos_por_municipio": {
-  "Alenquer (PA)": 17,
-  "Juruti (PA)": 8,
+  "Alenquer (PA)": 15,
   "Oriximiná (PA)": 7,
+  "Juruti (PA)": 7,
   "Monte Alegre (PA)": 5,
   "Santarém (PA)": 2,
   "Urucará": 1,
@@ -190,19 +190,11 @@
  },
  "por_satelite": {
   "NOAA-21": 486,
-  "GOES-19": 424,
+  "GOES-19": 421,
   "NOAA-20": 372,
   "AQUA": 147
  },
  "passagens": [
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-21T15:56:00Z",
-   "fim": "2026-12-21T15:56:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 0
-  },
   {
    "satelite": "NOAA-20",
    "sensor": "VIIRS",
@@ -324,7 +316,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-23T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-23T15:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -410,7 +402,7 @@
   "FIRMS MODIS_NRT": "ok (689 detecções)",
   "FIRMS VIIRS_NOAA20_NRT": "ok (3150 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3701 detecções)",
-  "GOES-19 nuvens": "ok (55 imagens)"
+  "GOES-19 nuvens": "ok (54 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

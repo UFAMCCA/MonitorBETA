@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-22T05:50:20Z",
-    "pct": 78.5
-   },
-   {
-    "hora": "2026-12-22T08:50:20Z",
-    "pct": 80.0
-   },
-   {
-    "hora": "2026-12-22T11:50:20Z",
-    "pct": 75.1
-   },
-   {
     "hora": "2026-12-22T14:50:20Z",
     "pct": 85.9
    },
@@ -97,12 +85,24 @@
    {
     "hora": "2026-12-24T05:50:20Z",
     "pct": 78.0
+   },
+   {
+    "hora": "2026-12-24T08:50:20Z",
+    "pct": 82.0
+   },
+   {
+    "hora": "2026-12-24T11:50:20Z",
+    "pct": 55.2
+   },
+   {
+    "hora": "2026-12-24T14:50:20Z",
+    "pct": 54.6
    }
   ],
-  "media_48h": 80.5,
+  "media_48h": 78.0,
   "cego_48h_pct": 46.3,
-  "extintos": 222,
-  "extintos_incertos": 216,
+  "extintos": 231,
+  "extintos_incertos": 224,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -130,12 +130,12 @@
  "ativos_perto_do_sensor": {
   "25": 0,
   "50": 3,
-  "100": 8
+  "100": 7
  },
- "gerado_em": "2026-12-24T08:09:10Z",
+ "gerado_em": "2026-12-24T16:06:45Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-22T08:09:10Z",
- "eventos_ativos": 105,
- "eventos_extintos": 222,
+ "janela_inicio": "2026-12-22T16:06:45Z",
+ "eventos_ativos": 96,
+ "eventos_extintos": 231,
  "eventos_total": 327,
- "deteccoes_total": 1404,
- "deteccoes_ativas": 657,
+ "deteccoes_total": 1329,
+ "deteccoes_ativas": 303,
  "por_municipio": {
   "Alenquer (PA)": 55,
   "Santarém (PA)": 53,
@@ -175,25 +175,24 @@
   "Boa Vista do Ramos": 1
  },
  "ativos_por_municipio": {
-  "Alenquer (PA)": 26,
-  "Santarém (PA)": 21,
-  "Placas (PA)": 17,
+  "Alenquer (PA)": 25,
+  "Santarém (PA)": 18,
   "Uruará (PA)": 15,
+  "Placas (PA)": 14,
   "Oriximiná (PA)": 7,
   "Monte Alegre (PA)": 4,
   "Rurópolis (PA)": 3,
-  "Juruti (PA)": 3,
   "Itaituba (PA)": 3,
   "Altamira (PA)": 2,
+  "Juruti (PA)": 2,
   "Terra Santa (PA)": 1,
-  "Trairão (PA)": 1,
   "Aveiro (PA)": 1,
   "Barreirinha": 1
  },
  "por_satelite": {
   "NOAA-20": 519,
   "NOAA-21": 435,
-  "GOES-19": 400,
+  "GOES-19": 325,
   "METOP-B": 26,
   "AQUA": 24
  },
@@ -319,7 +318,7 @@
    "deteccoes_na_area": 83
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-24T07:40:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-24T15:20:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -403,9 +402,9 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (243 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4012 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (4031 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3479 detecções)",
-  "GOES-19 nuvens": "ok (51 imagens)"
+  "GOES-19 nuvens": "ok (53 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

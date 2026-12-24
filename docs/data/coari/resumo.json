@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-22T05:50:20Z",
-    "pct": 93.3
-   },
-   {
-    "hora": "2026-12-22T08:50:20Z",
-    "pct": 89.5
-   },
-   {
-    "hora": "2026-12-22T11:50:20Z",
-    "pct": 80.8
-   },
-   {
     "hora": "2026-12-22T14:50:20Z",
     "pct": 83.1
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-24T05:50:20Z",
     "pct": 98.0
+   },
+   {
+    "hora": "2026-12-24T08:50:20Z",
+    "pct": 96.2
+   },
+   {
+    "hora": "2026-12-24T11:50:20Z",
+    "pct": 96.8
+   },
+   {
+    "hora": "2026-12-24T14:50:20Z",
+    "pct": 82.6
    }
   ],
-  "media_48h": 87.8,
+  "media_48h": 88.5,
   "cego_48h_pct": 57.2,
   "extintos": 11,
   "extintos_incertos": 11,
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-24T08:09:10Z",
+ "gerado_em": "2026-12-24T16:06:45Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,7 +146,7 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-22T08:09:10Z",
+ "janela_inicio": "2026-12-22T16:06:45Z",
  "eventos_ativos": 0,
  "eventos_extintos": 11,
  "eventos_total": 11,
@@ -247,7 +247,7 @@
    "deteccoes_na_area": 0
   }
  ],
- "goes_ultima_deteccao_regional": "2026-12-24T05:20:00Z",
+ "goes_ultima_deteccao_regional": "2026-12-24T14:40:00Z",
  "satelites": {
   "NOAA-20": {
    "inpe": [
@@ -331,9 +331,9 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (243 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4012 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (4031 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3479 detecções)",
-  "GOES-19 nuvens": "ok (51 imagens)"
+  "GOES-19 nuvens": "ok (53 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

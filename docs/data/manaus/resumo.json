@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-23T05:50:20Z",
-    "pct": 98.9
-   },
-   {
-    "hora": "2026-12-23T08:50:20Z",
-    "pct": 92.4
-   },
-   {
-    "hora": "2026-12-23T11:50:20Z",
-    "pct": 83.5
-   },
-   {
     "hora": "2026-12-23T14:50:20Z",
     "pct": 78.7
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-25T05:50:20Z",
     "pct": 80.7
+   },
+   {
+    "hora": "2026-12-25T08:50:20Z",
+    "pct": 84.1
+   },
+   {
+    "hora": "2026-12-25T11:50:20Z",
+    "pct": 71.2
+   },
+   {
+    "hora": "2026-12-25T14:50:20Z",
+    "pct": 56.4
    }
   ],
-  "media_48h": 87.2,
+  "media_48h": 83.5,
   "cego_48h_pct": 45.4,
   "extintos": 9,
   "extintos_incertos": 9,
@@ -122,10 +122,10 @@
  },
  "sensor": null,
  "ativos_perto_do_sensor": {},
- "gerado_em": "2026-12-25T08:08:47Z",
+ "gerado_em": "2026-12-25T16:06:52Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -136,7 +136,7 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-23T08:08:47Z",
+ "janela_inicio": "2026-12-23T16:06:52Z",
  "eventos_ativos": 0,
  "eventos_extintos": 9,
  "eventos_total": 9,
@@ -305,9 +305,9 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (553 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4529 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (4651 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (3588 detecções)",
-  "GOES-19 nuvens": "ok (53 imagens)"
+  "GOES-19 nuvens": "ok (55 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

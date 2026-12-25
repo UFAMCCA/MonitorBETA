@@ -422,3 +422,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-24T17:38:00Z,NOAA-20,-1.9831,-59.9066,Presidente Figueiredo,4.29,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-24T17:38:00Z,NOAA-20,-1.8203,-60.1976,Presidente Figueiredo,2.52,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-24T17:38:00Z,NOAA-20,-1.8170,-60.1981,Presidente Figueiredo,13.92,nominal,0.39,0.36,dia,FIRMS
+2026-12-25T17:17:00Z,NOAA-20,-1.9734,-60.2310,Presidente Figueiredo,5.2,nominal,0.52,0.41,dia,FIRMS+INPE
+2026-12-25T17:19:00Z,NOAA-20,-1.5090,-60.1777,Presidente Figueiredo,12.46,nominal,0.5,0.41,dia,FIRMS+INPE
+2026-12-25T18:02:00Z,NOAA-21,-1.6512,-60.0000,Presidente Figueiredo,48.72,nominal,0.38,0.58,dia,FIRMS+INPE
+2026-12-25T18:02:00Z,NOAA-21,-1.4720,-60.2239,Presidente Figueiredo,21.82,nominal,0.36,0.58,dia,FIRMS+INPE

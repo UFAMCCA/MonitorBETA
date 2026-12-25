@@ -67,3 +67,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-24T17:38:00Z,NOAA-20,0.8206,-67.2496,São Gabriel da Cachoeira,17.32,nominal,0.43,0.46,dia,FIRMS+INPE
 2026-12-24T18:19:00Z,NOAA-21,-2.9560,-69.1489,Santo Antônio do Içá,2.31,nominal,0.55,0.42,dia,FIRMS+INPE
 2026-12-24T18:19:00Z,NOAA-21,-2.7758,-67.7498,Tonantins,0.22,nominal,0.45,0.47,dia,FIRMS+INPE
+2026-12-25T18:02:00Z,NOAA-21,-2.7478,-67.6065,Tonantins,8.65,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-25T18:02:00Z,NOAA-21,0.2401,-69.7567,São Gabriel da Cachoeira,7.66,nominal,0.38,0.36,dia,FIRMS+INPE
+2026-12-25T18:04:00Z,NOAA-21,1.6096,-68.8682,São Gabriel da Cachoeira,10.38,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-25T18:04:00Z,NOAA-21,1.6129,-68.8687,São Gabriel da Cachoeira,10.38,nominal,0.39,0.36,dia,FIRMS

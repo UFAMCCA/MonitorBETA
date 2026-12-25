@@ -1561,3 +1561,10 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-24T17:38:00Z,NOAA-20,-2.4799,-57.0628,Parintins,5.12,nominal,0.5,0.41,dia,FIRMS+INPE
 2026-12-24T17:38:00Z,NOAA-20,-2.3703,-56.8067,Nhamundá,12.09,nominal,0.52,0.41,dia,FIRMS+INPE
 2026-12-24T17:38:00Z,NOAA-20,-2.3449,-56.8438,Nhamundá,10.81,nominal,0.52,0.41,dia,FIRMS+INPE
+2026-12-24T19:46:00Z,AQUA,-2.5115,-57.2454,Parintins,11.82,nominal,1.0,1.0,dia,FIRMS+INPE
+2026-12-24T19:46:00Z,AQUA,-2.4166,-57.7345,Urucará,7.04,nominal,1.0,1.0,dia,FIRMS+INPE
+2026-12-24T19:46:00Z,AQUA,-2.4154,-57.7258,Urucará,6.62,nominal,1.0,1.0,dia,FIRMS
+2026-12-24T19:46:00Z,AQUA,-2.3897,-57.1719,Parintins,8.83,nominal,1.01,1.0,dia,FIRMS+INPE
+2026-12-24T19:46:00Z,AQUA,-2.2018,-56.9696,Nhamundá,4.99,nominal,1.02,1.01,dia,FIRMS+INPE
+2026-12-25T05:22:00Z,NOAA-21,-2.3893,-57.1698,Parintins,1.02,nominal,0.44,0.38,noite,FIRMS
+2026-12-25T05:22:00Z,NOAA-21,-2.4437,-56.9807,Parintins,1.17,nominal,0.44,0.39,noite,FIRMS

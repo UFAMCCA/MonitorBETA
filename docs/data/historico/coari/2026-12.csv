@@ -368,3 +368,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-25T18:00:00Z,NOAA-21,-8.8242,-64.2686,Canutama,5.69,nominal,0.47,0.4,dia,FIRMS
 2026-12-25T18:57:00Z,NOAA-20,-8.9830,-67.0849,Lábrea,5.71,nominal,0.65,0.73,dia,FIRMS
 2026-12-25T18:57:00Z,NOAA-20,-8.9800,-67.0867,Lábrea,9.41,nominal,0.65,0.73,dia,FIRMS
+2026-12-25T20:23:00Z,AQUA,-9.1629,-65.4973,Lábrea,5.35,nominal,1.0,1.0,dia,FIRMS+INPE
+2026-12-25T20:23:00Z,AQUA,-8.9957,-66.1665,Lábrea,5.38,nominal,1.01,1.0,dia,FIRMS+INPE
+2026-12-25T20:23:00Z,AQUA,-8.8326,-64.2645,Canutama,4.11,baixa,1.06,1.03,dia,FIRMS+INPE

@@ -5,6 +5,12 @@
   "nivel": "alto",
   "passagens_viirs": [
    {
+    "passagem": "2026-12-27T17:15:00Z",
+    "imagem": "2026-12-27T17:10:20Z",
+    "pct": 76.3,
+    "periodo": "dia"
+   },
+   {
     "passagem": "2026-12-27T05:15:00Z",
     "imagem": "2026-12-27T05:10:21Z",
     "pct": 87.7,
@@ -21,23 +27,9 @@
     "imagem": "2026-12-26T05:10:20Z",
     "pct": 77.6,
     "periodo": "noite"
-   },
-   {
-    "passagem": "2026-12-25T17:15:00Z",
-    "imagem": "2026-12-25T17:10:20Z",
-    "pct": 53.7,
-    "periodo": "dia"
    }
   ],
   "serie": [
-   {
-    "hora": "2026-12-25T14:50:20Z",
-    "pct": 42.9
-   },
-   {
-    "hora": "2026-12-25T17:50:20Z",
-    "pct": 54.9
-   },
    {
     "hora": "2026-12-25T20:50:20Z",
     "pct": 59.7
@@ -97,12 +89,20 @@
    {
     "hora": "2026-12-27T14:50:21Z",
     "pct": 84.1
+   },
+   {
+    "hora": "2026-12-27T17:50:20Z",
+    "pct": 74.8
+   },
+   {
+    "hora": "2026-12-27T20:50:20Z",
+    "pct": 72.3
    }
   ],
-  "media_48h": 74.0,
-  "cego_48h_pct": 27.9,
-  "extintos": 354,
-  "extintos_incertos": 333,
+  "media_48h": 76.9,
+  "cego_48h_pct": 39.6,
+  "extintos": 293,
+  "extintos_incertos": 282,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -111,7 +111,7 @@
     -51.6437,
     2.5339
    ],
-   "passagem": "2026-12-27T05:15:00Z"
+   "passagem": "2026-12-27T17:15:00Z"
   }
  },
  "regiao": {
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-27T16:06:46Z",
+ "gerado_em": "2026-12-27T22:07:28Z",
  "dados_de_teste": false,
- "atualizacao": "12h",
- "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
+ "atualizacao": "18h",
+ "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,89 +146,46 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-25T16:06:46Z",
- "eventos_ativos": 54,
- "eventos_extintos": 354,
- "eventos_total": 408,
- "deteccoes_total": 1499,
- "deteccoes_ativas": 368,
+ "janela_inicio": "2026-12-25T22:07:28Z",
+ "eventos_ativos": 33,
+ "eventos_extintos": 293,
+ "eventos_total": 326,
+ "deteccoes_total": 1188,
+ "deteccoes_ativas": 65,
  "por_municipio": {
-  "Santarém (PA)": 82,
-  "Uruará (PA)": 67,
-  "Placas (PA)": 61,
-  "Alenquer (PA)": 49,
-  "Altamira (PA)": 36,
-  "Monte Alegre (PA)": 30,
-  "Juruti (PA)": 19,
-  "Itaituba (PA)": 14,
-  "Aveiro (PA)": 13,
-  "Oriximiná (PA)": 7,
-  "Rurópolis (PA)": 7,
-  "Trairão (PA)": 6,
-  "Parintins": 5,
-  "Presidente Figueiredo": 4,
+  "Uruará (PA)": 64,
+  "Santarém (PA)": 60,
+  "Placas (PA)": 52,
+  "Alenquer (PA)": 45,
+  "Monte Alegre (PA)": 32,
+  "Altamira (PA)": 30,
+  "Juruti (PA)": 17,
+  "Oriximiná (PA)": 8,
+  "Rurópolis (PA)": 6,
+  "Trairão (PA)": 3,
   "Belterra (PA)": 3,
-  "Terra Santa (PA)": 2,
-  "Maués": 1,
-  "Nhamundá": 1,
-  "Faro (PA)": 1
+  "Aveiro (PA)": 2,
+  "Itaituba (PA)": 2,
+  "Itapiranga": 1,
+  "Maués": 1
  },
  "ativos_por_municipio": {
-  "Uruará (PA)": 20,
-  "Placas (PA)": 15,
-  "Santarém (PA)": 8,
+  "Altamira (PA)": 7,
+  "Uruará (PA)": 6,
+  "Placas (PA)": 5,
+  "Alenquer (PA)": 4,
+  "Oriximiná (PA)": 4,
   "Monte Alegre (PA)": 4,
-  "Altamira (PA)": 4,
-  "Alenquer (PA)": 2,
-  "Oriximiná (PA)": 1
+  "Santarém (PA)": 2,
+  "Itapiranga": 1
  },
  "por_satelite": {
-  "NOAA-21": 756,
-  "NOAA-20": 536,
+  "NOAA-21": 765,
+  "NOAA-20": 216,
   "GOES-19": 107,
   "AQUA": 100
  },
  "passagens": [
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-25T16:20:00Z",
-   "fim": "2026-12-25T16:22:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 38
-  },
-  {
-   "satelite": "NOAA-20",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-25T17:15:00Z",
-   "fim": "2026-12-25T17:19:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 331
-  },
-  {
-   "satelite": "NOAA-21",
-   "sensor": "VIIRS",
-   "inicio": "2026-12-25T18:00:00Z",
-   "fim": "2026-12-25T18:04:00Z",
-   "resolucao_km": 0.375,
-   "deteccoes_na_area": 7
-  },
-  {
-   "satelite": "AQUA",
-   "sensor": "MODIS",
-   "inicio": "2026-12-25T18:47:00Z",
-   "fim": "2026-12-25T18:47:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 0
-  },
-  {
-   "satelite": "AQUA",
-   "sensor": "MODIS",
-   "inicio": "2026-12-25T20:25:00Z",
-   "fim": "2026-12-25T20:27:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 0
-  },
   {
    "satelite": "NOAA-20",
    "sensor": "VIIRS",
@@ -316,6 +273,30 @@
    "fim": "2026-12-27T05:44:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 28
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-27T16:41:00Z",
+   "fim": "2026-12-27T16:43:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 11
+  },
+  {
+   "satelite": "NOAA-21",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-27T17:21:00Z",
+   "fim": "2026-12-27T17:26:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 54
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-27T18:19:00Z",
+   "fim": "2026-12-27T18:19:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 0
   }
  ],
  "goes_ultima_deteccao_regional": "2026-12-27T08:40:00Z",
@@ -402,8 +383,8 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (743 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4254 detecções)",
-  "FIRMS VIIRS_NOAA21_NRT": "ok (5073 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (4908 detecções)",
+  "FIRMS VIIRS_NOAA21_NRT": "ok (5705 detecções)",
   "GOES-19 nuvens": "ok (55 imagens)"
  },
  "temperatura_superficie": {

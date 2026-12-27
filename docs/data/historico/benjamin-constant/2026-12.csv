@@ -71,3 +71,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-25T18:02:00Z,NOAA-21,0.2401,-69.7567,São Gabriel da Cachoeira,7.66,nominal,0.38,0.36,dia,FIRMS+INPE
 2026-12-25T18:04:00Z,NOAA-21,1.6096,-68.8682,São Gabriel da Cachoeira,10.38,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-25T18:04:00Z,NOAA-21,1.6129,-68.8687,São Gabriel da Cachoeira,10.38,nominal,0.39,0.36,dia,FIRMS
+2026-12-27T18:21:00Z,NOAA-20,-4.0337,-69.5099,Tabatinga,3.12,nominal,0.42,0.38,dia,FIRMS+INPE
+2026-12-27T18:21:00Z,NOAA-20,-3.4100,-69.3447,São Paulo de Olivença,8.26,nominal,0.43,0.38,dia,FIRMS+INPE

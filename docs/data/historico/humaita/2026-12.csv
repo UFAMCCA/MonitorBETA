@@ -375,3 +375,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-27T18:19:00Z,NOAA-20,-7.9629,-61.3101,Manicoré,4.64,nominal,0.38,0.59,dia,FIRMS
 2026-12-27T18:19:00Z,NOAA-20,-7.8906,-61.4639,Manicoré,14.06,nominal,0.37,0.58,dia,FIRMS
 2026-12-27T18:19:00Z,NOAA-20,-7.8900,-61.4605,Manicoré,15.02,baixa,0.37,0.58,dia,FIRMS
+2026-12-27T20:01:00Z,AQUA,-9.7518,-64.2541,Porto Velho (RO),10.81,nominal,1.57,1.24,dia,FIRMS+INPE
+2026-12-28T05:25:00Z,NOAA-20,-7.8905,-61.4625,Manicoré,2.52,nominal,0.42,0.38,noite,FIRMS
+2026-12-28T05:25:00Z,NOAA-20,-7.8899,-61.4663,Manicoré,4.03,nominal,0.42,0.38,noite,FIRMS
+2026-12-28T05:25:00Z,NOAA-20,-7.9551,-63.3522,Humaitá,1.74,nominal,0.52,0.41,noite,FIRMS
+2026-12-28T05:27:00Z,NOAA-20,-8.6302,-63.3296,Candeias do Jamari (RO),1.3,nominal,0.51,0.41,noite,FIRMS
+2026-12-28T06:07:00Z,NOAA-21,-7.9639,-63.3569,Humaitá,1.67,nominal,0.35,0.56,noite,FIRMS

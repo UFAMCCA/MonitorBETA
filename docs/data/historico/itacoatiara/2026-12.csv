@@ -1584,3 +1584,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-26T16:58:00Z,NOAA-20,-6.5547,-58.4223,Maués,3.97,nominal,0.62,0.54,dia,FIRMS+INPE
 2026-12-27T17:24:00Z,NOAA-21,-2.6342,-60.0069,Manaus,2.48,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-27T17:24:00Z,NOAA-21,-2.3359,-58.6737,Itapiranga,11.94,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-28T17:06:00Z,NOAA-21,-2.1280,-59.8934,Presidente Figueiredo,8.69,nominal,0.4,0.44,dia,FIRMS+INPE
+2026-12-28T17:06:00Z,NOAA-21,-1.6375,-60.1219,Presidente Figueiredo,6.1,nominal,0.41,0.45,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-2.2692,-58.7986,Itapiranga,2.86,nominal,0.33,0.55,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-1.9915,-59.9196,Presidente Figueiredo,17.87,nominal,0.56,0.52,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-1.6370,-60.1204,Presidente Figueiredo,10.57,nominal,0.55,0.51,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-1.6349,-60.1190,Presidente Figueiredo,6.15,nominal,0.55,0.51,dia,FIRMS

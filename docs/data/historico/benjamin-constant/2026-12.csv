@@ -74,3 +74,8 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-27T18:21:00Z,NOAA-20,-4.0337,-69.5099,Tabatinga,3.12,nominal,0.42,0.38,dia,FIRMS+INPE
 2026-12-27T18:21:00Z,NOAA-20,-3.4100,-69.3447,São Paulo de Olivença,8.26,nominal,0.43,0.38,dia,FIRMS+INPE
 2026-12-27T20:01:00Z,AQUA,-4.5660,-67.3053,Carauari,9.67,nominal,2.25,1.45,dia,FIRMS+INPE
+2026-12-28T17:06:00Z,NOAA-21,-0.3681,-66.2854,São Gabriel da Cachoeira,9.02,nominal,0.52,0.67,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-3.3914,-68.3637,Amaturá,2.43,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-28T18:02:00Z,NOAA-20,-3.1074,-67.1767,Jutaí,2.62,nominal,0.38,0.36,dia,FIRMS+INPE
+2026-12-28T18:04:00Z,NOAA-20,-0.2875,-66.1472,São Gabriel da Cachoeira,7.46,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-28T18:04:00Z,NOAA-20,-0.2476,-67.0048,São Gabriel da Cachoeira,3.7,nominal,0.39,0.36,dia,FIRMS+INPE

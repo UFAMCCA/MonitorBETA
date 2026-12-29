@@ -420,3 +420,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-28T18:02:00Z,NOAA-20,-7.0495,-63.1576,Humaitá,15.58,nominal,0.46,0.39,dia,FIRMS+INPE
 2026-12-28T18:02:00Z,NOAA-20,-6.9893,-62.8981,Humaitá,7.71,nominal,0.47,0.4,dia,FIRMS+INPE
 2026-12-28T18:02:00Z,NOAA-20,-6.9772,-63.0623,Humaitá,4.19,nominal,0.46,0.39,dia,FIRMS+INPE
+2026-12-28T23:30:00Z,GOES-19,-8.4833,-62.6170,Porto Velho (RO),61.1,,2.2,2.2,noite,INPE
+2026-12-29T00:20:00Z,GOES-19,-9.9535,-65.2552,Porto Velho (RO),51.0,,2.2,2.2,noite,INPE
+2026-12-29T00:30:00Z,GOES-19,-9.9535,-65.2552,Porto Velho (RO),52.6,,2.2,2.2,noite,INPE
+2026-12-29T05:50:00Z,NOAA-21,-9.9516,-65.2526,Porto Velho (RO),1.83,nominal,0.43,0.38,noite,FIRMS

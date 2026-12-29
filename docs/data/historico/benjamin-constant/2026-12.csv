@@ -79,3 +79,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-28T18:02:00Z,NOAA-20,-3.1074,-67.1767,Jutaí,2.62,nominal,0.38,0.36,dia,FIRMS+INPE
 2026-12-28T18:04:00Z,NOAA-20,-0.2875,-66.1472,São Gabriel da Cachoeira,7.46,nominal,0.4,0.37,dia,FIRMS+INPE
 2026-12-28T18:04:00Z,NOAA-20,-0.2476,-67.0048,São Gabriel da Cachoeira,3.7,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-29T17:45:00Z,NOAA-20,1.0686,-67.5896,São Gabriel da Cachoeira,4.86,nominal,0.54,0.42,dia,FIRMS+INPE
+2026-12-29T18:28:00Z,NOAA-21,1.1143,-67.2424,São Gabriel da Cachoeira,2.77,nominal,0.36,0.57,dia,FIRMS+INPE

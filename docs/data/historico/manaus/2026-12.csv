@@ -445,3 +445,11 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-29T19:40:00Z,AQUA,-1.8195,-60.3641,Presidente Figueiredo,12.05,nominal,1.61,1.25,dia,FIRMS+INPE
 2026-12-29T19:40:00Z,AQUA,-1.8175,-60.3502,Presidente Figueiredo,11.23,nominal,1.6,1.25,dia,FIRMS+INPE
 2026-12-29T19:40:00Z,AQUA,-1.8149,-60.3573,Presidente Figueiredo,23.38,nominal,1.6,1.25,dia,FIRMS
+2026-12-30T00:07:00Z,METOP-B,-3.1146,-59.0878,Itacoatiara,,,1.1,1.1,noite,INPE
+2026-12-30T04:46:00Z,NOAA-20,-3.1121,-59.1145,Itacoatiara,0.56,nominal,0.46,0.64,noite,FIRMS+INPE
+2026-12-30T04:46:00Z,NOAA-20,-3.1114,-59.1187,Itacoatiara,0.56,nominal,0.46,0.64,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-3.1170,-59.1122,Itacoatiara,2.02,nominal,0.43,0.38,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-3.1164,-59.1160,Itacoatiara,2.02,nominal,0.43,0.38,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-3.1136,-59.1116,Itacoatiara,2.4,nominal,0.43,0.38,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-3.1130,-59.1155,Itacoatiara,2.4,nominal,0.43,0.38,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-2.9565,-60.0162,Manaus,0.9,nominal,0.4,0.37,noite,FIRMS

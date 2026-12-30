@@ -452,3 +452,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-29T18:25:00Z,NOAA-21,-7.9787,-61.2142,Novo Aripuanã,9.71,nominal,0.66,0.73,dia,FIRMS+INPE
 2026-12-29T18:25:00Z,NOAA-21,-7.9227,-63.3466,Humaitá,6.25,nominal,0.47,0.64,dia,FIRMS+INPE
 2026-12-29T18:25:00Z,NOAA-21,-7.6743,-63.2919,Humaitá,4.1,nominal,0.48,0.65,dia,FIRMS+INPE
+2026-12-29T23:40:00Z,GOES-19,-7.5360,-63.6311,Canutama,48.0,,2.2,2.2,noite,INPE
+2026-12-29T23:40:00Z,GOES-19,-7.5544,-63.6305,Canutama,53.2,,2.2,2.2,noite,INPE
+2026-12-30T05:29:00Z,NOAA-21,-2.9565,-60.0162,Manaus,0.9,nominal,0.4,0.37,noite,FIRMS
+2026-12-30T05:29:00Z,NOAA-21,-7.9783,-61.3265,Manicoré,1.56,nominal,0.4,0.37,noite,FIRMS

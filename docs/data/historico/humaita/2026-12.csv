@@ -460,3 +460,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-29T19:38:00Z,AQUA,-7.4505,-60.4592,Apuí,11.41,nominal,2.02,1.39,dia,FIRMS+INPE
 2026-12-29T19:38:00Z,AQUA,-6.8445,-59.2916,Apuí,11.09,nominal,1.6,1.25,dia,FIRMS+INPE
 2026-12-29T19:38:00Z,AQUA,-6.8336,-59.2931,Apuí,10.44,nominal,1.6,1.25,dia,FIRMS+INPE
+2026-12-29T23:40:00Z,GOES-19,-7.5360,-63.6311,Canutama,48.0,,2.2,2.2,noite,INPE
+2026-12-29T23:40:00Z,GOES-19,-7.5544,-63.6305,Canutama,53.2,,2.2,2.2,noite,INPE
+2026-12-30T05:29:00Z,NOAA-21,-7.9783,-61.3265,Manicoré,1.56,nominal,0.4,0.37,noite,FIRMS

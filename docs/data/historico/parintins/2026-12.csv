@@ -25525,3 +25525,5 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-30T07:30:00Z,GOES-19,-3.5135,-54.4361,Placas (PA),49.2,,2.2,2.2,noite,INPE
 2026-12-30T07:30:00Z,GOES-19,-3.5136,-54.4161,Placas (PA),44.1,,2.2,2.2,noite,INPE
 2026-12-30T07:40:00Z,GOES-19,-3.5135,-54.4361,Placas (PA),49.0,,2.2,2.2,noite,INPE
+2026-12-30T07:50:00Z,GOES-19,-3.5135,-54.4361,Placas (PA),52.6,,2.2,2.2,noite,INPE
+2026-12-30T07:50:00Z,GOES-19,-3.5136,-54.4161,Placas (PA),47.0,,2.2,2.2,noite,INPE

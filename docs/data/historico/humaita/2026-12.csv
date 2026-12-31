@@ -496,3 +496,9 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-31T05:10:00Z,NOAA-21,-7.6313,-61.0441,Novo Aripuanã,2.98,nominal,0.47,0.4,noite,FIRMS+INPE
 2026-12-31T05:12:00Z,NOAA-21,-9.9526,-65.2496,Porto Velho (RO),2.29,nominal,0.52,0.5,noite,FIRMS+INPE
 2026-12-31T06:09:00Z,NOAA-20,-9.9514,-65.2507,Porto Velho (RO),0.8,nominal,0.42,0.45,noite,FIRMS+INPE
+2026-12-31T17:04:00Z,NOAA-20,-7.8291,-61.3928,Manicoré,5.62,nominal,0.41,0.6,dia,FIRMS+INPE
+2026-12-31T17:04:00Z,NOAA-20,-7.8290,-61.3937,Manicoré,8.79,nominal,0.41,0.6,dia,FIRMS
+2026-12-31T17:04:00Z,NOAA-20,-7.8285,-61.3900,Manicoré,7.73,nominal,0.41,0.6,dia,FIRMS
+2026-12-31T17:04:00Z,NOAA-20,-7.8236,-61.3934,Manicoré,5.62,nominal,0.41,0.6,dia,FIRMS+INPE
+2026-12-31T17:04:00Z,NOAA-20,-7.8230,-61.3907,Manicoré,2.17,nominal,0.41,0.6,dia,FIRMS
+2026-12-31T17:47:00Z,NOAA-21,-8.2238,-62.9422,Porto Velho (RO),72.7,nominal,0.4,0.37,dia,FIRMS+INPE

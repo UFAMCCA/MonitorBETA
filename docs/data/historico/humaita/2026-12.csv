@@ -495,3 +495,4 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-30T20:16:00Z,AQUA,-7.6379,-61.0469,Novo Aripuanã,5.72,nominal,1.27,1.12,dia,FIRMS+INPE
 2026-12-31T05:10:00Z,NOAA-21,-7.6313,-61.0441,Novo Aripuanã,2.98,nominal,0.47,0.4,noite,FIRMS+INPE
 2026-12-31T05:12:00Z,NOAA-21,-9.9526,-65.2496,Porto Velho (RO),2.29,nominal,0.52,0.5,noite,FIRMS+INPE
+2026-12-31T06:09:00Z,NOAA-20,-9.9514,-65.2507,Porto Velho (RO),0.8,nominal,0.42,0.45,noite,FIRMS+INPE

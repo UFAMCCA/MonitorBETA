@@ -26521,6 +26521,11 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-31T06:00:00Z,GOES-19,-3.3285,-54.7610,Santarém (PA),87.4,,2.2,2.2,noite,INPE
 2026-12-31T06:00:00Z,GOES-19,-3.3286,-54.7410,Santarém (PA),46.4,,2.2,2.2,noite,INPE
 2026-12-31T06:00:00Z,GOES-19,-3.3469,-54.7605,Santarém (PA),48.7,,2.2,2.2,noite,INPE
+2026-12-31T06:05:00Z,NOAA-20,-2.3037,-56.4896,Parintins,3.58,nominal,0.65,0.73,noite,FIRMS+INPE
+2026-12-31T06:05:00Z,NOAA-20,-2.3005,-56.4852,Parintins,1.96,nominal,0.65,0.73,noite,FIRMS+INPE
+2026-12-31T06:05:00Z,NOAA-20,-2.2996,-56.4910,Parintins,1.83,nominal,0.65,0.73,noite,FIRMS
+2026-12-31T06:07:00Z,NOAA-20,-4.5458,-55.7976,Itaituba (PA),1.96,nominal,0.78,0.78,noite,FIRMS+INPE
+2026-12-31T06:07:00Z,NOAA-20,-4.5385,-55.7972,Itaituba (PA),3.63,nominal,0.78,0.78,noite,FIRMS+INPE
 2026-12-31T06:10:00Z,GOES-19,-3.3285,-54.7610,Santarém (PA),134.6,,2.2,2.2,noite,INPE
 2026-12-31T06:10:00Z,GOES-19,-3.3286,-54.7410,Santarém (PA),58.9,,2.2,2.2,noite,INPE
 2026-12-31T06:10:00Z,GOES-19,-3.3469,-54.7605,Santarém (PA),46.2,,2.2,2.2,noite,INPE
@@ -26538,3 +26543,6 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-31T06:40:00Z,GOES-19,-3.3286,-54.7410,Santarém (PA),53.2,,2.2,2.2,noite,INPE
 2026-12-31T07:20:00Z,GOES-19,-1.4747,-55.0941,Alenquer (PA),57.4,,2.2,2.2,noite,INPE
 2026-12-31T07:20:00Z,GOES-19,-3.3285,-54.7610,Santarém (PA),71.8,,2.2,2.2,noite,INPE
+2026-12-31T08:20:00Z,GOES-19,-1.4747,-55.0941,Alenquer (PA),55.6,,2.2,2.2,noite,INPE
+2026-12-31T08:30:00Z,GOES-19,-1.4747,-55.0941,Alenquer (PA),55.8,,2.2,2.2,noite,INPE
+2026-12-31T08:30:00Z,GOES-19,-1.4931,-55.0939,Alenquer (PA),57.4,,2.2,2.2,noite,INPE

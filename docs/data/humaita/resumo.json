@@ -31,18 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-29T05:50:21Z",
-    "pct": 90.1
-   },
-   {
-    "hora": "2026-12-29T08:50:21Z",
-    "pct": 94.9
-   },
-   {
-    "hora": "2026-12-29T11:50:21Z",
-    "pct": 90.8
-   },
-   {
     "hora": "2026-12-29T14:50:21Z",
     "pct": 81.2
    },
@@ -97,9 +85,21 @@
    {
     "hora": "2026-12-31T05:50:21Z",
     "pct": 82.6
+   },
+   {
+    "hora": "2026-12-31T08:50:21Z",
+    "pct": 88.1
+   },
+   {
+    "hora": "2026-12-31T11:50:21Z",
+    "pct": 87.3
+   },
+   {
+    "hora": "2026-12-31T14:50:21Z",
+    "pct": 90.7
    }
   ],
-  "media_48h": 82.4,
+  "media_48h": 81.8,
   "cego_48h_pct": 41.3,
   "extintos": 35,
   "extintos_incertos": 33,
@@ -132,10 +132,10 @@
   "50": 0,
   "100": 0
  },
- "gerado_em": "2026-12-31T08:08:48Z",
+ "gerado_em": "2026-12-31T16:06:48Z",
  "dados_de_teste": false,
- "atualizacao": "04h",
- "atualizacao_descricao": "Passagem noturna do VIIRS (~01h30) + GOES-19",
+ "atualizacao": "12h",
+ "atualizacao_descricao": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
  "proximas_atualizacoes": [
   "04h",
   "12h",
@@ -146,12 +146,12 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-29T08:08:48Z",
+ "janela_inicio": "2026-12-29T16:06:48Z",
  "eventos_ativos": 2,
  "eventos_extintos": 35,
  "eventos_total": 37,
- "deteccoes_total": 71,
- "deteccoes_ativas": 3,
+ "deteccoes_total": 72,
+ "deteccoes_ativas": 4,
  "por_municipio": {
   "Porto Velho (RO)": 10,
   "Humaitá": 8,
@@ -167,8 +167,8 @@
   "Novo Aripuanã": 1
  },
  "por_satelite": {
+  "NOAA-20": 33,
   "NOAA-21": 33,
-  "NOAA-20": 32,
   "AQUA": 4,
   "GOES-19": 2
  },
@@ -276,6 +276,14 @@
    "fim": "2026-12-31T05:12:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 2
+  },
+  {
+   "satelite": "NOAA-20",
+   "sensor": "VIIRS",
+   "inicio": "2026-12-31T06:07:00Z",
+   "fim": "2026-12-31T06:09:00Z",
+   "resolucao_km": 0.375,
+   "deteccoes_na_area": 1
   }
  ],
  "goes_ultima_deteccao_regional": "2026-12-30T21:10:00Z",
@@ -362,9 +370,9 @@
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
   "FIRMS MODIS_NRT": "ok (842 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (5918 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (6302 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (5944 detecções)",
-  "GOES-19 nuvens": "ok (53 imagens)"
+  "GOES-19 nuvens": "ok (52 imagens)"
  },
  "temperatura_superficie": {
   "produto": "Temperatura da superfície terrestre (LST) — Landsat Coleção 2 Nível 2, banda ST_B10",

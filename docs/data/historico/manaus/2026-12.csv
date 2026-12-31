@@ -453,3 +453,14 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-30T05:29:00Z,NOAA-21,-3.1136,-59.1116,Itacoatiara,2.4,nominal,0.43,0.38,noite,FIRMS
 2026-12-30T05:29:00Z,NOAA-21,-3.1130,-59.1155,Itacoatiara,2.4,nominal,0.43,0.38,noite,FIRMS
 2026-12-30T05:29:00Z,NOAA-21,-2.9565,-60.0162,Manaus,0.9,nominal,0.4,0.37,noite,FIRMS
+2026-12-30T17:24:00Z,NOAA-20,-3.6729,-61.2846,Manacapuru,8.57,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-30T17:24:00Z,NOAA-20,-3.5902,-60.4000,Manaquiri,5.07,nominal,0.46,0.39,dia,FIRMS+INPE
+2026-12-30T17:24:00Z,NOAA-20,-3.4012,-59.7326,Careiro,2.54,nominal,0.43,0.38,dia,FIRMS+INPE
+2026-12-30T17:24:00Z,NOAA-20,-3.2656,-58.2173,Itacoatiara,3.15,nominal,0.39,0.36,dia,FIRMS+INPE
+2026-12-30T17:26:00Z,NOAA-20,-2.0330,-59.7099,Presidente Figueiredo,10.36,nominal,0.41,0.37,dia,FIRMS+INPE
+2026-12-30T17:26:00Z,NOAA-20,-1.7287,-60.5640,Presidente Figueiredo,5.13,nominal,0.44,0.39,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-3.7239,-61.2418,Beruri,3.14,nominal,0.37,0.58,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-3.7047,-61.6766,Anori,2.36,nominal,0.34,0.56,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-3.6717,-61.2853,Manacapuru,4.13,nominal,0.36,0.58,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-1.3416,-60.2240,Presidente Figueiredo,20.16,alta,0.47,0.64,dia,FIRMS+INPE
+2026-12-31T05:10:00Z,NOAA-21,-2.7001,-59.5267,Rio Preto da Eva,1.02,nominal,0.45,0.39,noite,FIRMS+INPE

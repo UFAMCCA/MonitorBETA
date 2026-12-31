@@ -81,3 +81,12 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2026-12-28T18:04:00Z,NOAA-20,-0.2476,-67.0048,São Gabriel da Cachoeira,3.7,nominal,0.39,0.36,dia,FIRMS+INPE
 2026-12-29T17:45:00Z,NOAA-20,1.0686,-67.5896,São Gabriel da Cachoeira,4.86,nominal,0.54,0.42,dia,FIRMS+INPE
 2026-12-29T18:28:00Z,NOAA-21,1.1143,-67.2424,São Gabriel da Cachoeira,2.77,nominal,0.36,0.57,dia,FIRMS+INPE
+2026-12-30T17:26:00Z,NOAA-20,-3.4510,-66.9036,Juruá,0.79,nominal,0.39,0.6,dia,FIRMS+INPE
+2026-12-30T17:26:00Z,NOAA-20,-0.0969,-67.0788,São Gabriel da Cachoeira,1.67,nominal,0.36,0.57,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-0.4271,-66.4022,São Gabriel da Cachoeira,3.15,nominal,0.56,0.43,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-0.3633,-66.3026,São Gabriel da Cachoeira,10.31,nominal,0.57,0.43,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,-0.1987,-67.0251,São Gabriel da Cachoeira,6.12,nominal,0.51,0.41,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,0.2328,-69.5222,São Gabriel da Cachoeira,2.92,nominal,0.4,0.37,dia,FIRMS+INPE
+2026-12-30T18:08:00Z,NOAA-21,0.2334,-69.5186,São Gabriel da Cachoeira,4.0,nominal,0.4,0.37,dia,FIRMS
+2026-12-30T18:10:00Z,NOAA-21,1.7299,-69.4132,São Gabriel da Cachoeira,7.1,nominal,0.42,0.37,dia,FIRMS+INPE
+2026-12-30T18:10:00Z,NOAA-21,1.7301,-69.4136,São Gabriel da Cachoeira,8.0,nominal,0.42,0.38,dia,FIRMS

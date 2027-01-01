@@ -1,0 +1,9 @@
+hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
+2027-01-01T16:45:00Z,NOAA-20,-3.1089,-58.6554,Itacoatiara,2.71,nominal,0.48,0.65,dia,FIRMS
+2027-01-01T16:47:00Z,NOAA-20,-2.3133,-56.5041,Parintins,9.23,alta,0.33,0.55,dia,FIRMS
+2027-01-01T16:47:00Z,NOAA-20,-2.3078,-56.5019,Parintins,10.06,nominal,0.33,0.55,dia,FIRMS
+2027-01-01T16:47:00Z,NOAA-20,-2.3073,-56.4990,Parintins,10.06,baixa,0.33,0.55,dia,FIRMS
+2027-01-01T17:30:00Z,NOAA-21,-3.0675,-58.5689,Itacoatiara,8.32,nominal,0.43,0.38,dia,FIRMS
+2027-01-01T17:30:00Z,NOAA-21,-2.4386,-57.2580,Parintins,7.07,nominal,0.5,0.41,dia,FIRMS
+2027-01-01T17:30:00Z,NOAA-21,-2.3106,-57.0366,Nhamundá,4.56,nominal,0.51,0.41,dia,FIRMS
+2027-01-01T17:30:00Z,NOAA-21,-2.2921,-56.9924,Nhamundá,16.91,nominal,0.52,0.41,dia,FIRMS

@@ -1,0 +1,2 @@
+hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
+2027-01-01T18:25:00Z,NOAA-20,-8.4481,-63.8267,Porto Velho (RO),0.69,nominal,0.32,0.55,dia,FIRMS

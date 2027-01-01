@@ -31,10 +31,6 @@
   ],
   "serie": [
    {
-    "hora": "2026-12-30T17:50:21Z",
-    "pct": 60.0
-   },
-   {
     "hora": "2026-12-30T20:50:21Z",
     "pct": 85.4
    },
@@ -97,12 +93,16 @@
    {
     "hora": "2027-01-01T17:50:21Z",
     "pct": 88.1
+   },
+   {
+    "hora": "2027-01-01T20:50:21Z",
+    "pct": 74.5
    }
   ],
-  "media_48h": 90.0,
+  "media_48h": 90.9,
   "cego_48h_pct": 78.7,
-  "extintos": 1,
-  "extintos_incertos": 1,
+  "extintos": 2,
+  "extintos_incertos": 2,
   "camada": {
    "arquivo": "nuvens.png",
    "bbox": [
@@ -122,7 +122,7 @@
  },
  "sensor": null,
  "ativos_perto_do_sensor": {},
- "gerado_em": "2027-01-01T20:09:34Z",
+ "gerado_em": "2027-01-01T22:07:28Z",
  "dados_de_teste": false,
  "atualizacao": "18h",
  "atualizacao_descricao": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)",
@@ -136,32 +136,25 @@
   "12h": "Terra manhã (~9h) e MetOp-B/C (~9h30) + GOES-19",
   "18h": "Passagem da tarde do VIIRS (~13h30) + GOES-19 + Aqua (referência INPE)"
  },
- "janela_inicio": "2026-12-30T20:09:34Z",
+ "janela_inicio": "2026-12-30T22:07:28Z",
  "eventos_ativos": 2,
- "eventos_extintos": 1,
- "eventos_total": 3,
- "deteccoes_total": 3,
- "deteccoes_ativas": 2,
+ "eventos_extintos": 2,
+ "eventos_total": 4,
+ "deteccoes_total": 5,
+ "deteccoes_ativas": 3,
  "por_municipio": {
-  "Itacoatiara": 2,
+  "Itacoatiara": 3,
   "Rio Preto da Eva": 1
  },
  "ativos_por_municipio": {
   "Itacoatiara": 2
  },
  "por_satelite": {
+  "AQUA": 2,
   "NOAA-21": 2,
   "NOAA-20": 1
  },
  "passagens": [
-  {
-   "satelite": "AQUA",
-   "sensor": "MODIS",
-   "inicio": "2026-12-30T20:18:00Z",
-   "fim": "2026-12-30T20:18:00Z",
-   "resolucao_km": 1.0,
-   "deteccoes_na_area": 0
-  },
   {
    "satelite": "NOAA-21",
    "sensor": "VIIRS",
@@ -233,6 +226,14 @@
    "fim": "2027-01-01T17:32:00Z",
    "resolucao_km": 0.375,
    "deteccoes_na_area": 1
+  },
+  {
+   "satelite": "AQUA",
+   "sensor": "MODIS",
+   "inicio": "2027-01-01T19:55:00Z",
+   "fim": "2027-01-01T19:57:00Z",
+   "resolucao_km": 1.0,
+   "deteccoes_na_area": 2
   }
  ],
  "goes_ultima_deteccao_regional": "2026-12-31T22:50:00Z",
@@ -318,8 +319,8 @@
  "fontes_status": {
   "INPE_10min": "ok (306 arquivos)",
   "INPE_diario": "ok (3 arquivos)",
-  "FIRMS MODIS_NRT": "ok (221 detecções)",
-  "FIRMS VIIRS_NOAA20_NRT": "ok (4741 detecções)",
+  "FIRMS MODIS_NRT": "ok (343 detecções)",
+  "FIRMS VIIRS_NOAA20_NRT": "ok (4763 detecções)",
   "FIRMS VIIRS_NOAA21_NRT": "ok (5640 detecções)",
   "GOES-19 nuvens": "ok (52 imagens)"
  },

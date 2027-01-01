@@ -7,3 +7,7 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2027-01-01T17:30:00Z,NOAA-21,-2.4386,-57.2580,Parintins,7.07,nominal,0.5,0.41,dia,FIRMS
 2027-01-01T17:30:00Z,NOAA-21,-2.3106,-57.0366,Nhamundá,4.56,nominal,0.51,0.41,dia,FIRMS
 2027-01-01T17:30:00Z,NOAA-21,-2.2921,-56.9924,Nhamundá,16.91,nominal,0.52,0.41,dia,FIRMS
+2027-01-01T19:55:00Z,AQUA,-3.2889,-58.2480,Itacoatiara,4.56,nominal,1.04,1.02,dia,FIRMS+INPE
+2027-01-01T19:55:00Z,AQUA,-3.2875,-58.2390,Itacoatiara,5.12,nominal,1.04,1.02,dia,FIRMS
+2027-01-01T19:55:00Z,AQUA,-2.9104,-58.5637,Silves,16.7,nominal,1.02,1.01,dia,FIRMS+INPE
+2027-01-01T19:55:00Z,AQUA,-2.9091,-58.5548,Silves,13.93,nominal,1.02,1.01,dia,FIRMS

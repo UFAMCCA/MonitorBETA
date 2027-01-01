@@ -1,3 +1,5 @@
 hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fontes
 2027-01-01T16:45:00Z,NOAA-20,-3.1089,-58.6554,Itacoatiara,2.71,nominal,0.48,0.65,dia,FIRMS
 2027-01-01T17:30:00Z,NOAA-21,-3.0675,-58.5689,Itacoatiara,8.32,nominal,0.43,0.38,dia,FIRMS
+2027-01-01T19:55:00Z,AQUA,-3.2889,-58.2480,Itacoatiara,4.56,nominal,1.04,1.02,dia,FIRMS+INPE
+2027-01-01T19:55:00Z,AQUA,-3.2875,-58.2390,Itacoatiara,5.12,nominal,1.04,1.02,dia,FIRMS

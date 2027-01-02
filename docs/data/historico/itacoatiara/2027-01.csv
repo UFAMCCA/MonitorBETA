@@ -11,3 +11,11 @@ hora_utc,satelite,lat,lon,municipio,frp_mw,confianca,scan_km,track_km,periodo,fo
 2027-01-01T19:55:00Z,AQUA,-3.2875,-58.2390,Itacoatiara,5.12,nominal,1.04,1.02,dia,FIRMS
 2027-01-01T19:55:00Z,AQUA,-2.9104,-58.5637,Silves,16.7,nominal,1.02,1.01,dia,FIRMS+INPE
 2027-01-01T19:55:00Z,AQUA,-2.9091,-58.5548,Silves,13.93,nominal,1.02,1.01,dia,FIRMS
+2027-01-01T22:40:00Z,GOES-19,-2.2046,-56.6026,Nhamundá,84.6,,2.2,2.2,noite,INPE
+2027-01-01T22:50:00Z,GOES-19,-2.2046,-56.6026,Nhamundá,70.4,,2.2,2.2,noite,INPE
+2027-01-02T04:31:00Z,NOAA-21,-2.1852,-56.7432,Nhamundá,1.86,nominal,0.41,0.61,noite,FIRMS+INPE
+2027-01-02T04:31:00Z,NOAA-21,-2.1846,-56.7469,Nhamundá,1.86,nominal,0.41,0.61,noite,FIRMS
+2027-01-02T04:31:00Z,NOAA-21,-2.1841,-56.7506,Nhamundá,1.93,nominal,0.42,0.61,noite,FIRMS+INPE
+2027-01-02T04:31:00Z,NOAA-21,-2.1835,-56.7543,Nhamundá,1.93,nominal,0.42,0.61,noite,FIRMS
+2027-01-02T04:31:00Z,NOAA-21,-2.1791,-56.7460,Nhamundá,1.86,nominal,0.41,0.61,noite,FIRMS+INPE
+2027-01-02T04:31:00Z,NOAA-21,-2.1779,-56.7534,Nhamundá,1.93,nominal,0.42,0.61,noite,FIRMS+INPE
